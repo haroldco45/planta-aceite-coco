@@ -98,7 +98,7 @@ if (todas.length) {
   salida.noticias = todas
     .filter(n => n.titulo && (n.grupo === "region"
         ? /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i.test(n.titulo + " " + n.fuente)
-          && !/asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient|sicari|explosiv|secuestr|amenaz|extorsi|desplaz|confinami|herid|cadáver|crimen|clan del golfo|elecci|candidat|fútbol|partido/i.test(n.titulo)
+          && !/asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient|sicari|explosiv|secuestr|amenaz|extorsi|desplaz|confinami|herid|cadáver|crimen|clan del golfo|elecci|candidat|fútbol|partido|clima en|pronóstico|motocicleta|robo|hurto|recuperan|policial|draga|corraleja|bomberos/i.test(n.titulo)
         : /\bcocos?\b|cocoteros?|coconuts?|copra|aceite de coco|láuric/i.test(n.titulo))
       && !/chanel|tipo de cambio|exchange rate|crypto|token|gauff|coco jones|coco bandicoot|cóctel|cocktail|receta|recipe|cocaína|coca\b/i.test(n.titulo)
       && !vistos.has(n.titulo.toLowerCase()) && vistos.add(n.titulo.toLowerCase()))
