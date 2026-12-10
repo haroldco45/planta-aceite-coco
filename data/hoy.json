@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T05:05:36-05:00",
+  "actualizado": "2026-12-10T05:36:46-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
@@ -7,6 +7,15 @@
       "fuente": "agronegocios",
       "fecha": "2026-12-09T21:14:14.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "Estudiantes de Unicórdoba desarrollan gaseosas a base de agua de coco, flor de jamaica, corozo y mango",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzlTN0tuQ1ZkeWNkc3NTbnc5ZmtnTlp1d0JiOVlrczczV3dKVWVsai0zV1VhalpLOTNoaGtzdjNycTJNRVJDMndJZ0ZHMEx3enRmU2lLR1htNm1tSWh0Z0VtR3lpM0NKRXFET0tQWFFweERPVFlta0llWEEzZUczQ0V1MGYwVG1XR0ZTYnAtVWlTenlaMFFWanktMmRzcks0RmE2eldrY1ZIRG5vd2gzdzhEUkRreFlfLVI5ZzZUY25GbHBDY0k5SUk2THM0TDM3Nld3QTh3Y0I5dWpvLWlZ?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "fecha": "2026-11-27T15:48:55.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -45,15 +54,6 @@
       "tema": "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores",
       "idioma": "es",
       "grupo": "region"
-    },
-    {
-      "titulo": "De Coco: la marca de Tumaco que lleva la tradición del Pacífico a la moda",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2NxeUM0UDRfYUs4bzZ4TEZSaFVUS2EyUTJYSzV2aTJuWEMtQWpsVzBEY1Z3R2ZZeDJrMWZfeUt4LWxPRFRDc1E5WjYycXJyQWlCcjEtc0J2LXpLUEFUUzFPaW8yQ1BVa3pnc192NWdwMEtMUXRaNVF0ODllQWNxczR5OUR3YUpKRW1xcHNRX3pOR2pEbUR0dDhTSWd6MzExOFZrd2Z0Z0s?oc=5",
-      "fuente": "HSB Noticias",
-      "fecha": "2026-11-18T00:31:27.000Z",
-      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
-      "idioma": "es",
-      "grupo": "colombia"
     },
     {
       "titulo": "Marca “De Coco” promueve la identidad cultural del Pacífico colombiano a través de moda inspirada en raíces ancestrales en Tumaco",
@@ -220,8 +220,8 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "Coconut Flour Market 2026: Top Suppliers & Trends",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SZG9RZTY3S0pPYW40SHhqa21LTkthMEQ3U3FING0wLUk2akZJalowbWpjeW43dmdBenZxVHV5NFZyTnJuM2pMZWt2aGkzNS03a2dtekx0SlZzS1FVd0RvZVpB?oc=5",
+      "titulo": "Crude Coconut Oil Prices & Trade in Zimbabwe — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VSEEyTThYb28ydmFzaklYSjJIOFdWUExHeFczc3AzVHhBaHhkeXpTclJhUndTZ1BrdklzQmYtRF9FbG5RdDJyWV92c2dULTNwTUtHMmdKZE1EYk5XMjhLTVJQQUtVSDI1VWNn?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-05T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
