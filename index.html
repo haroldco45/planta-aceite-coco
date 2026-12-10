@@ -372,6 +372,27 @@ h2{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:900;margin-bottom:14px}
 .eqLista ol{margin:10px 0 0 20px;font-size:.92rem;columns:2 260px}
 .eqLista li{margin-bottom:4px;break-inside:avoid}
 
+/* Beneficios */
+.cifras2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:22px}
+.cifras2 div{background:var(--crema);border-radius:14px;padding:14px 16px}
+@media(max-width:600px){.cifras2{grid-template-columns:1fr 1fr;gap:8px}.cifras2 div{padding:12px}.cifras2 b{font-size:1.35rem}.cifras2 span{font-size:.8rem}}
+.cifras2 b{display:block;font:900 1.7rem Fraunces;color:var(--cascara)}
+.cifras2 span{font-size:.86rem;color:var(--tinta)}
+.cifras2 small{display:block;font-size:.7rem;color:var(--gris);margin-top:6px}
+.benGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px}
+.ben{border-radius:16px;overflow:hidden;background:var(--pulpa);border:1px solid #ece2c8;animation:entra .4s ease both}
+.ben .ph{height:130px;background:linear-gradient(135deg,#c9a46a,#7a4a24);background-size:cover;background-position:center}
+.ben .t{padding:16px}
+.ben b{display:block;font-size:1.05rem}
+.ben p{font-size:.9rem;color:var(--gris);margin-top:5px}
+.ben.alerta2{background:#fff4ec;border-color:#f0c9a8}
+.ben.alerta2 b{color:#8c2f1d}
+.ben .quien{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.ben .quien span{font:700 .72rem Inter;background:var(--tierra);color:var(--oro);padding:4px 8px;border-radius:7px}
+.mito{margin-top:20px;padding:18px;border-radius:14px;background:var(--tierra);color:#fff}
+.mito b{color:var(--oro);font-size:1.05rem}
+.mito p{font-size:.92rem;color:#e3d7bd;margin-top:6px}
+
 /* Fuentes y pie */
 .fuentes{font-size:.88rem;color:var(--gris);columns:2 320px;column-gap:28px;margin-top:20px}
 .fuentes li{margin:0 0 8px 18px;break-inside:avoid}
@@ -390,6 +411,7 @@ footer .btns{justify-content:center;margin:18px 0}
     <a href="#bajocauca">Bajo Cauca</a>
     <a href="#abasto"><span class="es">El coco</span><span class="en">Supply</span></a>
     <a href="#puertolibertador">Puerto Libertador</a>
+    <a href="#beneficios"><span class="es">Beneficios</span><span class="en">Benefits</span></a>
     <a href="#proceso"><span class="es">Proceso</span><span class="en">Process</span></a>
     <a href="#equipos"><span class="es">Maquinaria</span><span class="en">Machinery</span></a>
     <a href="#herramientas"><span class="es">Equipos</span><span class="en">Equipment</span></a>
@@ -503,6 +525,27 @@ footer .btns{justify-content:center;margin:18px 0}
         <ul class="en"><li>Refinery: high investment</li><li>Large industrial buyers</li><li>Phase 2, not to start with</li></ul>
       </div></article>
     </div>
+  </div>
+</section>
+
+
+<!-- BENEFICIOS Y USOS -->
+<section id="beneficios" style="background:#fff">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Beneficios y usos</span><span class="en">Benefits and uses</span></div>
+    <h2 class="reveal"><span class="es">Para qué sirve el aceite de coco</span><span class="en">What coconut oil is good for</span></h2>
+    <p class="lead reveal es">Sus beneficios más respaldados están en la piel y el cabello. En la cocina sirve, pero con moderación. Y en la industria tiene muchos compradores: eso es lo que le interesa a la planta.</p>
+    <p class="lead reveal en">Its best-supported benefits are for skin and hair. In the kitchen it works, but in moderation. And industry has many buyers for it: that is what matters to the plant.</p>
+    <div class="cifras2" id="benCifras"></div>
+    <div class="rutas filtros" id="benTabs"></div>
+    <div class="benGrid" id="benGrid"></div>
+    <div class="mito reveal">
+      <b><span class="es">Ojo con lo que se dice en redes</span><span class="en">Careful with social media claims</span></b>
+      <p class="es">Mucho de lo que se promete del aceite de coco viene de estudios con aceite MCT puro, que es otro producto. El aceite de coco común es casi la mitad ácido láurico, que el cuerpo absorbe más despacio, como las grasas de cadena larga. No es un aceite milagroso ni reemplaza al aceite de oliva.</p>
+      <p class="en">Much of what is promised for coconut oil comes from studies with pure MCT oil, a different product. Regular coconut oil is almost half lauric acid, which the body absorbs more slowly, like long-chain fats. It is not a miracle oil and does not replace olive oil.</p>
+    </div>
+    <p class="mini2 es">Información general, no reemplaza el consejo de un médico o nutricionista. Para la etiqueta del producto: no prometer curas; las declaraciones de salud en alimentos están reguladas por el INVIMA.</p>
+    <p class="mini2 en">General information, not a substitute for advice from a doctor or nutritionist. For the product label: promise no cures; health claims on food are regulated by INVIMA.</p>
   </div>
 </section>
 
@@ -832,6 +875,10 @@ footer .btns{justify-content:center;margin:18px 0}
       <li>Decreto 1469 de 2025 / Decreto 0159 de 2026 — salario mínimo 2026.</li>
       <li>Falabella y Farmatodo Colombia — precios al público, diciembre 2026.</li>
       <li>Semana — El Bajo Cauca, capital y municipios (2024).</li>
+      <li>Harvard T.H. Chan School of Public Health — The Nutrition Source: Coconut Oil.</li>
+      <li>Universidad de Florida, IFAS — Coconut Oil: A heart-healthy fat? (FS289), con datos del USDA.</li>
+      <li>Infobae — Cuáles son los beneficios del aceite de coco para la salud, enero de 2026.</li>
+      <li>Nutrition Reviews (2020) — Impact of coconut oil consumption on cardiovascular health: a systematic review and meta-analysis.</li>
       <li>Ministerio de Salud — Resolución 2674 de 2013 (BPM y plan de saneamiento).</li>
       <li>Ministerios de Protección Social y Ambiente — Resolución 2115 de 2007 (calidad del agua para consumo humano).</li>
       <li>Asian and Pacific Coconut Community — APCC Quality Standard for Virgin Coconut Oil (humedad, ácidos grasos libres, peróxidos).</li>
@@ -873,7 +920,7 @@ function aplicarIdioma() {
   document.documentElement.lang = L;
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
   $("#buscar").placeholder = t("Buscar en las noticias: precio, Córdoba, INVIMA…", "Search the news: price, Córdoba, INVIMA…");
-  pintarCinta(); pintarMunis(); pintarFases(); pintarPL(); pintarDocs(); pintarPlanillas(); pintarEquipos(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
+  pintarCinta(); pintarMunis(); pintarFases(); pintarPL(); pintarDocs(); pintarPlanillas(); pintarEquipos(); pintarBeneficios(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
 }
 document.querySelectorAll(".lang button").forEach(b => b.onclick = () => { L = b.dataset.l; try { localStorage.setItem("planta-lang", L); } catch (e) {} aplicarIdioma(); });
 
@@ -931,7 +978,7 @@ async function cargarFotos() {
   try { robot = (await (await fetch("data/fotos.json?t=" + Date.now(), { cache: "no-store" })).json()).fotos || []; } catch (e) {}
   try { campo = (await (await fetch("data/campo.json", { cache: "no-store" })).json()).fotos || []; } catch (e) {}
   FOTOS = [...robot.filter(f => f.tema !== "campo"), ...campo, ...robot.filter(f => f.tema === "campo")];
-  ponerFotos(); pintarPlanillas(); pintarEquipos(); pintarMunis(); pintarFases(); pintarPasos(); pintarSubs(); rotarHero();
+  ponerFotos(); pintarPlanillas(); pintarEquipos(); pintarBeneficios(); pintarMunis(); pintarFases(); pintarPasos(); pintarSubs(); rotarHero();
 }
 setInterval(rotarHero, 7000);
 
@@ -1644,6 +1691,44 @@ function pintarEqLista() {
     const txt = `*${t("Solicitud de cotización", "Quote request")}*\n${nombrePlanta() || "Planta de Aceite de Coco · Caucasia"}\n\n` + l.map((x, i) => `${i + 1}. ${x[1]} (${x[0]})`).join("\n") + `\n\n${t("Por favor enviar precio, capacidad, voltaje, tiempo de entrega y garantía.", "Please send price, capacity, voltage, delivery time and warranty.")}`;
     location.href = "https://wa.me/?text=" + encodeURIComponent(txt);
   };
+}
+
+
+/* ---------- Beneficios y usos ---------- */
+const BEN_CIFRAS = [
+  ["80–90 %", "de su grasa es saturada; el aceite de oliva tiene cerca de 14 %", "of its fat is saturated; olive oil has about 14%", "Harvard · Universidad de Florida (USDA)"],
+  ["≈ 121 kcal", "por cucharada, con 13,5 g de grasa", "per tablespoon, with 13.5 g of fat", "USDA, citado por Infobae"],
+  ["47 %", "es ácido láurico, su ácido graso principal", "is lauric acid, its main fatty acid", "Harvard T.H. Chan"],
+  ["24 °C", "se derrite: en la costa se ve líquido y es normal", "melting point: on the coast it looks liquid, which is normal", "Harvard (78 °F)"]
+];
+const BEN = [
+  { id: "piel", n: ["Piel y cabello", "Skin and hair"], items: [
+    ["aceite", "Hidrata la piel", "Moisturises skin", "Ayuda a retener la humedad y a reforzar la barrera de la piel; útil en piel seca o áspera.", "Helps hold moisture and support the skin barrier; useful for dry or rough skin."],
+    ["rallado", "Cuida el cabello", "Hair care", "Reduce la pérdida de proteína del cabello, controla el frizz y da brillo. Funciona como mascarilla antes del lavado o en gotas en las puntas.", "Reduces protein loss in hair, tames frizz and adds shine. Works as a pre-wash mask or a few drops on the ends."],
+    ["descascarado", "Acción antimicrobiana suave", "Mild antimicrobial action", "Su ácido láurico tiene propiedades antimicrobianas en uso externo.", "Its lauric acid has antimicrobial properties when applied externally."],
+    ["copra", "Con cautela en piel grasa", "Careful with oily skin", "En piel grasa, sensible o con acné puede tapar los poros: mejor probar primero en una zona pequeña.", "On oily, sensitive or acne-prone skin it can clog pores: test a small area first.", "alerta"]]},
+  { id: "cocina", n: ["En la cocina", "In the kitchen"], items: [
+    ["aceite", "Sabor y textura", "Flavour and texture", "Bueno para repostería, salteados y recetas con toque de coco. El virgen sabe y huele a coco; el refinado no.", "Good for baking, sautés and coconut-flavoured dishes. Virgin oil tastes and smells of coconut; refined does not."],
+    ["rallado", "Energía", "Energy", "Una cucharada aporta unas 121 calorías. Puede dar saciedad, pero no adelgaza por sí solo.", "A tablespoon gives about 121 calories. It can be filling, but does not slim you down by itself."],
+    ["prensa", "Para freír, el refinado", "For frying, use refined", "El virgen humea a menor temperatura; para fritos conviene el refinado.", "Virgin oil smokes at a lower temperature; refined oil is better for frying."],
+    ["copra", "Con moderación", "In moderation", "Infobae, citando a Healthline y a la Asociación Americana del Corazón, recomienda no pasar de dos cucharadas al día dentro de una dieta equilibrada.", "Infobae, citing Healthline and the American Heart Association, advises no more than two tablespoons a day within a balanced diet.", "alerta"]]},
+  { id: "precauciones", n: ["Precauciones", "Cautions"], items: [
+    ["aceite", "Colesterol", "Cholesterol", "Sube el colesterol HDL (bueno), pero también el LDL (malo). Quien tenga colesterol alto o problemas del corazón debe consultar al médico.", "It raises HDL (good) cholesterol but also LDL (bad). Anyone with high cholesterol or heart problems should ask their doctor.", "alerta"],
+    ["copra", "La Asociación Americana del Corazón", "The American Heart Association", "Desaconsejó su uso y recomendó limitar todas las grasas saturadas.", "Advised against using it and recommended limiting all saturated fats.", "alerta"],
+    ["prensa", "Evitar el hidrogenado", "Avoid hydrogenated", "El aceite de coco parcialmente hidrogenado tiene grasas trans. Mejor el virgen o prensado en frío.", "Partially hydrogenated coconut oil contains trans fats. Choose virgin or cold-pressed.", "alerta"]]},
+  { id: "industria", n: ["Quién lo compra", "Who buys it"], items: [
+    ["aceite", "Cosmética", "Cosmetics", "Jabones, cremas, champús, acondicionadores, bálsamos y aceites para masaje.", "Soaps, creams, shampoos, conditioners, balms and massage oils.", "", ["Spas", "Peluquerías", "Fábricas de jabón", "Tiendas naturistas"]],
+    ["rallado", "Alimentos", "Food", "Panaderías, repostería, heladerías, confites y comidas de mar con coco.", "Bakeries, pastry shops, ice-cream makers, sweets and coconut seafood dishes.", "", ["Panaderías", "Heladerías", "Restaurantes", "Supermercados"]],
+    ["planta", "Oleoquímica", "Oleochemicals", "El aceite crudo es materia prima para detergentes, glicerina y otros químicos.", "Crude oil is raw material for detergents, glycerine and other chemicals.", "", ["Industria química", "Jabonería"]],
+    ["subproductos", "Alimento animal", "Animal feed", "La torta que sale de la prensa se vende para alimento de ganado y cerdos.", "Press cake sells as cattle and pig feed.", "", ["Ganaderos", "Porcicultores", "Concentrados"]]]}
+];
+let benTab = 0;
+function pintarBeneficios() {
+  $("#benCifras").innerHTML = BEN_CIFRAS.map(c => `<div><b>${c[0]}</b><span>${t(c[1], c[2])}</span><small>${c[3]}</small></div>`).join("");
+  $("#benTabs").innerHTML = BEN.map((b, i) => `<button data-i="${i}" class="${i === benTab ? "on" : ""}">${t(b.n[0], b.n[1])}</button>`).join("");
+  document.querySelectorAll("#benTabs button").forEach(b => b.onclick = () => { benTab = +b.dataset.i; pintarBeneficios(); });
+  $("#benGrid").innerHTML = BEN[benTab].items.map((x, i) => { const f = fotoDe(x[0], i + benTab);
+    return `<div class="ben ${x[5] === "alerta" ? "alerta2" : ""}" style="animation-delay:${i * 50}ms"><div class="ph" style="${f ? `background-image:url('${f.archivo}')` : ""}"></div><div class="t"><b>${t(x[1], x[2])}</b><p>${t(x[3], x[4])}</p>${x[6] ? `<div class="quien">${x[6].map(q => `<span>${q}</span>`).join("")}</div>` : ""}</div></div>`; }).join("");
 }
 
 /* ---------- Pie ---------- */
