@@ -110,6 +110,17 @@ h2{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:900;margin-bottom:14px}
 @keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .vacio{padding:22px;border-radius:16px;background:var(--crema);color:var(--gris)}
 
+/* El negocio en el mundo */
+.mundo{margin-top:30px;background:linear-gradient(160deg,var(--tierra),var(--noche));color:#fff;border-radius:var(--radio);padding:22px}
+.mundoTop{display:grid;grid-template-columns:1fr 1.4fr;gap:16px;align-items:end;margin-bottom:12px}
+@media(max-width:700px){.mundoTop{grid-template-columns:1fr}}
+.mundo h3{font-size:1.5rem}
+.mundoTop p{font-size:.9rem;color:#d9cdb5}
+.mundo a{display:block;text-decoration:none;padding:12px 0;border-top:1px solid rgba(255,255,255,.12)}
+.mundo a small{display:block;font:700 .7rem Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--oro);margin-bottom:3px}
+.mundo a span{font:600 .95rem/1.35 Inter;color:#f3ead4}
+.mundo a:hover span{color:#fff;text-decoration:underline}
+
 /* Tipos de aceite */
 .tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:30px}
 .tarjeta{position:relative;border-radius:var(--radio);overflow:hidden;background:var(--tierra);color:#fff;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 14px 30px rgba(31,24,16,.2);transition:transform .3s}
@@ -306,14 +317,21 @@ footer .btns{justify-content:center;margin:18px 0}
     <div class="hoyTop">
       <div>
         <div class="kicker"><span class="es">Hoy</span><span class="en">Today</span></div>
-        <h2><span class="es">El aceite de coco, al día</span><span class="en">Coconut oil, up to date</span></h2>
+        <h2><span class="es">Colombia y la región, al día</span><span class="en">Colombia and the region, up to date</span></h2>
         <div class="estado"><span class="pulso"></span><span id="estado">…</span></div>
       </div>
       <button class="btn cafe" id="btnAct"><span class="es">Actualizar</span><span class="en">Refresh</span></button>
     </div>
-    <div class="rutas filtros" id="filtros"><button data-f="todo" class="on"><span class="es">Todo</span><span class="en">All</span></button><button data-f="region">Bajo Cauca</button><button data-f="coco"><span class="es">Coco y aceite</span><span class="en">Coconut and oil</span></button></div>
+    <div class="rutas filtros" id="filtros"><button data-f="todo" class="on"><span class="es">Todo Colombia</span><span class="en">All Colombia</span></button><button data-f="region"><span class="es">Bajo Cauca y vecinos</span><span class="en">Lower Cauca and neighbours</span></button><button data-f="colombia"><span class="es">Coco en Colombia</span><span class="en">Coconut in Colombia</span></button></div>
     <input class="buscar" id="buscar" type="search" placeholder="Buscar en las noticias: precio, Córdoba, INVIMA…">
     <div class="noticias" id="noticias"></div>
+    <div class="mundo reveal">
+      <div class="mundoTop"><div><div class="kicker" style="color:var(--oro)"><span class="es">Casilla aparte</span><span class="en">Side box</span></div>
+        <h3><span class="es">El negocio en el mundo</span><span class="en">The business worldwide</span></h3></div>
+        <p class="es">Filipinas, Indonesia, India, Vietnam y Sri Lanka marcan el precio del aceite de coco. Lo que pasa allá llega al precio que se paga en Colombia.</p>
+        <p class="en">The Philippines, Indonesia, India, Vietnam and Sri Lanka set coconut oil prices. What happens there reaches the price paid in Colombia.</p></div>
+      <div id="mundo"></div>
+    </div>
   </div>
 </section>
 
@@ -738,10 +756,16 @@ function pintarEstado() {
     ? t("Robot activo · actualizado ", "Robot on · updated ") + "<b>" + horaBog(HOY.actualizado) + "</b> " + t("(hora Colombia) · revisa cada 30 minutos", "(Colombia time) · checks every 30 minutes")
     : t("El robot traerá las primeras noticias en su próxima vuelta (cada 30 minutos).", "The robot will bring the first stories on its next run (every 30 minutes).");
 }
+function pintarMundo() {
+  const m = HOY.mundo || [];
+  $("#mundo").innerHTML = m.length ? m.slice(0, 8).map(n => `<a href="${n.enlace}" target="_blank" rel="noopener"><small>${n.fuente || ""} · ${horaBog(n.fecha)}</small><span>${n.titulo}</span></a>`).join("")
+    : `<p style="color:#bfae8c;font-size:.9rem">${t("El robot llena esta casilla en su próxima vuelta.", "The robot fills this box on its next run.")}</p>`;
+}
 function pintarNoticias() {
+  pintarMundo();
   const q = ($("#buscar").value || "").toLowerCase().trim();
-  const lista = (HOY.noticias || []).filter(n => (filtro === "todo" || (filtro === "region") === (n.grupo === "region")) && (!q || (n.titulo + " " + n.fuente).toLowerCase().includes(q)));
-  $("#noticias").innerHTML = lista.length ? lista.map((n, i) => `<a class="nota-n ${vistas.has(n.enlace) ? "" : "nueva"}" style="animation-delay:${Math.min(i, 12) * 40}ms" href="${n.enlace}" target="_blank" rel="noopener"><small class="${n.grupo === "region" ? "reg" : ""}">${n.grupo === "region" ? "Bajo Cauca · " : ""}${n.fuente || ""} · ${horaBog(n.fecha)}${vistas.has(n.enlace) ? "" : " · " + t("nueva", "new")}</small><h4>${n.titulo}</h4></a>`).join("")
+  const lista = (HOY.noticias || []).filter(n => n.grupo !== "mundo" && (filtro === "todo" || filtro === (n.grupo === "region" ? "region" : "colombia")) && (!q || (n.titulo + " " + n.fuente).toLowerCase().includes(q)));
+  $("#noticias").innerHTML = lista.length ? lista.map((n, i) => `<a class="nota-n ${vistas.has(n.enlace) ? "" : "nueva"}" style="animation-delay:${Math.min(i, 12) * 40}ms" href="${n.enlace}" target="_blank" rel="noopener"><small class="${n.grupo === "region" ? "reg" : ""}">${n.grupo === "region" ? t("Región · ", "Region · ") : "Colombia · "}${n.fuente || ""} · ${horaBog(n.fecha)}${vistas.has(n.enlace) ? "" : " · " + t("nueva", "new")}</small><h4>${n.titulo}</h4></a>`).join("")
     : `<div class="vacio">${q ? t("No hay noticias con esa palabra.", "No stories with that word.") : (filtro === "region" ? t("Aún no hay noticias del Bajo Cauca en esta vuelta. El robot vuelve a buscar cada 30 minutos.", "No Lower Cauca stories in this run yet. The robot searches again every 30 minutes.") : t("Todavía no hay noticias guardadas. El robot de GitHub las trae cada 30 minutos.", "No stories saved yet. The GitHub robot brings them every 30 minutes."))}</div>`;
 }
 async function cargarHoy() {

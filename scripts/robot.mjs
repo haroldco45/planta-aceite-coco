@@ -1,24 +1,32 @@
 // Robot de Planta de Aceite de Coco (Vibras Positivas HM)
-// Cada 30 minutos: noticias reales del aceite de coco y del coco en Colombia (Google News).
+// Cada 30 minutos: noticias de Colombia (coco, aceite y Bajo Cauca con sus vecinos) y una casilla aparte con el negocio en el mundo (Google News).
 // Cada 7 días (o la primera vez): fotos reales de Wikimedia Commons (proceso, prensas, copra, aceite) con su crédito.
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import { execSync } from "node:child_process";
 
+// grupo: "region" = Bajo Cauca y vecinos · "colombia" = coco y aceite en Colombia · "mundo" = el negocio en el mundo
 const BUSQUEDAS = [
-  { q: "\"aceite de coco\"", idioma: "es" },
-  { q: "\"aceite de coco\" Colombia planta OR fábrica OR empresa", idioma: "es" },
-  { q: "coco Córdoba OR Urabá OR Sucre OR Tumaco productores", idioma: "es" },
-  { q: "Fedecoco OR \"cadena del coco\" OR \"productores de coco\"", idioma: "es" },
-  { q: "\"precio del coco\" OR \"precio del aceite de coco\"", idioma: "es" },
-  { q: "\"coconut oil\" prices market", idioma: "en" },
-  { q: "\"virgin coconut oil\" production", idioma: "en" },
-  // Bajo Cauca antioqueño: agro, proyectos productivos, reconversión y emprendimiento
+  // Coco y aceite de coco en Colombia (lo principal)
+  { q: "coco Colombia productores OR cultivo OR cosecha OR precio", idioma: "es", grupo: "colombia" },
+  { q: "\"aceite de coco\" Colombia", idioma: "es", grupo: "colombia" },
+  { q: "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos", idioma: "es", grupo: "colombia" },
+  { q: "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi", idioma: "es", grupo: "colombia" },
+  { q: "cocoteros OR \"palma de coco\" OR Fedecoco OR \"cadena del coco\" Colombia", idioma: "es", grupo: "colombia" },
+  { q: "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia", idioma: "es", grupo: "colombia" },
+  { q: "agroindustria Colombia planta transformación campesinos asociación", idioma: "es", grupo: "colombia" },
+  // Regional: Bajo Cauca antioqueño y vecinos
   { q: "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"", idioma: "es", grupo: "region" },
   { q: "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta", idioma: "es", grupo: "region" },
-  { q: "\"Bajo Cauca\" reconversión OR sustitución OR \"minería\" alternativas", idioma: "es", grupo: "region" },
+  { q: "\"Bajo Cauca\" reconversión OR sustitución OR minería alternativas", idioma: "es", grupo: "region" },
   { q: "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores", idioma: "es", grupo: "region" },
   { q: "\"Bajo Cauca\" Antioquia", idioma: "es", grupo: "region" },
-  { q: "Caucasia Antioquia", idioma: "es", grupo: "region" }
+  { q: "Caucasia Antioquia", idioma: "es", grupo: "region" },
+  { q: "Córdoba campesinos productores agroindustria Montería OR Sahagún OR Montelíbano", idioma: "es", grupo: "region" },
+  { q: "Urabá OR Sucre productores agro proyecto productivo", idioma: "es", grupo: "region" },
+  // El negocio en el mundo (casilla aparte)
+  { q: "\"coconut oil\" prices market", idioma: "en", grupo: "mundo" },
+  { q: "\"virgin coconut oil\" production OR export", idioma: "en", grupo: "mundo" },
+  { q: "\"precio del coco\" OR \"aceite de coco\" mercado mundial", idioma: "es", grupo: "mundo" }
 ];
 
 // tema = la sección de la app donde se usa la foto
@@ -45,7 +53,7 @@ const limpiar = s => (s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+
 const tag = (xml, t) => { const m = xml.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)); return m ? limpiar(m[1]) : ""; };
 const UA = { "User-Agent": "PlantaAceiteCocoBot/1.0 (Vibras Positivas HM; github.com/haroldco45/planta-aceite-coco)" };
 
-async function noticias({ q, idioma, grupo = "coco" }) {
+async function noticias({ q, idioma, grupo = "colombia" }) {
   const en = idioma === "en";
   const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:30d")}&hl=${en ? "en-US" : "es-419"}&gl=${en ? "US" : "CO"}&ceid=${en ? "US:en" : "CO:es-419"}`;
   const r = await fetch(url, { headers: UA });
@@ -88,22 +96,39 @@ async function bajar(url, destino) {
 
 // ---------- Noticias ----------
 const previo = existsSync("data/hoy.json") ? JSON.parse(readFileSync("data/hoy.json", "utf8")) : {};
-const salida = { actualizado: hora(), noticias: previo.noticias || [] };
+const salida = { actualizado: hora(), noticias: previo.noticias || [], mundo: previo.mundo || [] };
 const todas = [];
 for (const b of BUSQUEDAS) {
   try { todas.push(...await noticias(b)); } catch (e) { console.error("Noticias:", e.message); }
 }
+const COCO = /\bcocos?\b|cocoteros?|coconuts?|copra|aceite de coco|agua de coco|láuric/i;
+const BASURA = /chanel|tipo de cambio|exchange rate|crypto|token|gauff|coco jones|coco bandicoot|cóctel|cocktail|receta|recipe|cocaína|coca\b|cocodrilo/i;
+const VIOLENCIA = /asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient|sicari|explosiv|secuestr|amenaz|extorsi|desplaz|confinami|herid|cadáver|crimen|clan del golfo|elecci|candidat|fútbol|partido|clima en|pronóstico|motocicleta|robo|hurto|recuperan|policial|draga|corraleja|bomberos|accidente/i;
+const BAJO_CAUCA = /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i;
+const VECINOS = /córdoba|montería|sahagún|montelíbano|planeta rica|lorica|moñitos|urabá|apartadó|turbo|necoclí|arboletes|sucre|sincelejo|tolú|coveñas|morrosquillo/i;
+const AGRO = /agro|campo|campesin|cultiv|siembr|cosech|productiv|productor|emprend|empresa|empleo|planta|industria|reconversi|sustituci|asociaci|cooperativ|coco|cacao|arroz|maíz|ñame|plátano|yuca|ganad|pesca|feria|mercado|exporta/i;
+const COLOMBIA = /colombia|colombian|antioquia|córdoba|urabá|sucre|bolívar|cartagena|barranquilla|santa marta|magdalena|guajira|nariño|tumaco|cauca|chocó|valle|buenaventura|san andrés|providencia|guapi|cesar|atlántico|montería|sincelejo|medellín|bogotá|fedecoco|invima|sena\b|ica\b|agrosavia|minagricultura/i;
+const MEDIOS_CO = /el tiempo|el colombiano|el heraldo|el universal|el meridiano|la razón|semana|portafolio|la república|el espectador|caracol|rcn|blu radio|agronegocios|contexto ganadero|teleantioquia|telecaribe|diario del sur|el pilón|hoy diario del magdalena|chicanoticias|la chiva|valora analitik|infobae.*colombia|minuto30|q'hubo|vanguardia|el nuevo siglo|pulzo|canal 1|teleamiga|noticias rcn|noticias caracol|cm&|la opinión|el informador|zona cero|proclama|90 minutos|alerta|larazon\.co/i;
+
+function clasificar(n) {
+  const t = n.titulo, tf = n.titulo + " " + n.fuente;
+  if (!t || BASURA.test(t)) return null;
+  if (BAJO_CAUCA.test(tf) && !VIOLENCIA.test(t)) return "region";
+  if (VECINOS.test(t) && AGRO.test(t) && !VIOLENCIA.test(t)) return "region";
+  if (COCO.test(t) || (n.grupo === "colombia" && AGRO.test(t))) {
+    const esCo = COLOMBIA.test(t) || (n.idioma === "es" && MEDIOS_CO.test(n.fuente));
+    if (esCo && (COCO.test(t) || /coco|aceite|agroindustri|transformaci/i.test(t)) && !VIOLENCIA.test(t)) return "colombia";
+    if (COCO.test(t) && !esCo) return "mundo";
+  }
+  return null;
+}
 if (todas.length) {
   const vistos = new Set();
-  salida.noticias = todas
-    .filter(n => n.titulo && (n.grupo === "region"
-        ? /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i.test(n.titulo + " " + n.fuente)
-          && !/asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient|sicari|explosiv|secuestr|amenaz|extorsi|desplaz|confinami|herid|cadáver|crimen|clan del golfo|elecci|candidat|fútbol|partido|clima en|pronóstico|motocicleta|robo|hurto|recuperan|policial|draga|corraleja|bomberos/i.test(n.titulo)
-        : /\bcocos?\b|cocoteros?|coconuts?|copra|aceite de coco|láuric/i.test(n.titulo))
-      && !/chanel|tipo de cambio|exchange rate|crypto|token|gauff|coco jones|coco bandicoot|cóctel|cocktail|receta|recipe|cocaína|coca\b/i.test(n.titulo)
-      && !vistos.has(n.titulo.toLowerCase()) && vistos.add(n.titulo.toLowerCase()))
-    .sort((a, b) => b.fecha.localeCompare(a.fecha))
-    .slice(0, 40);
+  const limpias = todas.map(n => ({ ...n, grupo: clasificar(n) }))
+    .filter(n => n.grupo && !vistos.has(n.titulo.toLowerCase()) && vistos.add(n.titulo.toLowerCase()))
+    .sort((a, b) => b.fecha.localeCompare(a.fecha));
+  salida.noticias = limpias.filter(n => n.grupo !== "mundo").slice(0, 40);
+  salida.mundo = limpias.filter(n => n.grupo === "mundo").slice(0, 10);
 }
 writeFileSync("data/hoy.json", JSON.stringify(salida, null, 2));
 console.log(`Noticias listas ${salida.actualizado}: ${salida.noticias.length}`);
