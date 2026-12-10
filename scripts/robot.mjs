@@ -55,11 +55,11 @@ const UA = { "User-Agent": "PlantaAceiteCocoBot/1.0 (Vibras Positivas HM; github
 
 async function noticias({ q, idioma, grupo = "colombia" }) {
   const en = idioma === "en";
-  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:30d")}&hl=${en ? "en-US" : "es-419"}&gl=${en ? "US" : "CO"}&ceid=${en ? "US:en" : "CO:es-419"}`;
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + (grupo === "mundo" ? " when:30d" : " when:90d"))}&hl=${en ? "en-US" : "es-419"}&gl=${en ? "US" : "CO"}&ceid=${en ? "US:en" : "CO:es-419"}`;
   const r = await fetch(url, { headers: UA });
   if (!r.ok) throw new Error(q + " " + r.status);
   const xml = await r.text();
-  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 8).map(([, it]) => {
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 12).map(([, it]) => {
     const fuente = tag(it, "source");
     let titulo = tag(it, "title");
     if (fuente && titulo.endsWith(" - " + fuente)) titulo = titulo.slice(0, -(fuente.length + 3));
