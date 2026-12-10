@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T04:50:51-05:00",
+  "actualizado": "2026-12-10T05:05:36-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
@@ -45,6 +45,15 @@
       "tema": "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores",
       "idioma": "es",
       "grupo": "region"
+    },
+    {
+      "titulo": "De Coco: la marca de Tumaco que lleva la tradición del Pacífico a la moda",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2NxeUM0UDRfYUs4bzZ4TEZSaFVUS2EyUTJYSzV2aTJuWEMtQWpsVzBEY1Z3R2ZZeDJrMWZfeUt4LWxPRFRDc1E5WjYycXJyQWlCcjEtc0J2LXpLUEFUUzFPaW8yQ1BVa3pnc192NWdwMEtMUXRaNVF0ODllQWNxczR5OUR3YUpKRW1xcHNRX3pOR2pEbUR0dDhTSWd6MzExOFZrd2Z0Z0s?oc=5",
+      "fuente": "HSB Noticias",
+      "fecha": "2026-11-18T00:31:27.000Z",
+      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
+      "idioma": "es",
+      "grupo": "colombia"
     },
     {
       "titulo": "Marca “De Coco” promueve la identidad cultural del Pacífico colombiano a través de moda inspirada en raíces ancestrales en Tumaco",
@@ -139,6 +148,15 @@
   ],
   "mundo": [
     {
+      "titulo": "Copra MSP Raised to ₹12,428 for 2027, but Still Trails Kochi Market Price",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQS1yZHFGcFFuNmhSSjRXZFY0Z01UMWU4Y1ZGOEpXaFQzSVRpbTZHcGRfbVNrcnR4bGQyejRXSnl6VTBVbHI1NUlVSFNCeXE1bXhwd3BLZUpJY20wdUdlbFdSZ2Y4U2pLbldLUUpmLWd1eU1uRzRHSzF0SzUtTXBSNHp6Mk1Zcy1JdklUM0tqNExvUnF6d0UyZ0ZhbUF5UTVEZGRMbmNWN2tPUFZuVzFrOA?oc=5",
+      "fuente": "Industry Odisha",
+      "fecha": "2026-12-10T05:00:05.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "Coconut Prices Rise in India, 9 Dec 2026",
       "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzZIRTUyZk1DUlVPUTMwYWI5aUJPNWVqc0ZkOXpObnhpMzdVSHhBWkRGMWthRWZuXzNlR2o3YmljaUhRazMwY2xtYUt2YmI1UU8xZ3dTLWIwdmRPSU1lSHNVMUhpeHpuRjdMWk9RWllPR1liLWk5NUdLN20wUU9GQm4ydk93aG9Ob0FrSVlSRE0?oc=5",
       "fuente": "CMB News",
@@ -163,15 +181,6 @@
       "fecha": "2026-12-09T11:37:23.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "La organización Peta pide boicotear la leche de coco enlatada de Tailandia por el uso de monos encadenados en la cosecha",
-      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdk5IZXhNT3ZHRjJiRTZnc2dHTy1MM0g3UjVvTnZFVVNJTXFWTHViZGNNNUlSWllwSUhRYU1jNkVtZVZzOE9iaWFPRzBYRG1oVDVyQUFTell4cG9JWUp6VnIzQkEyWHRwWWZXQlNMT3lyTkE0WnNYOUtFMXJpcE4zY1kwMFdQZ1Bja1dLcHdpaEpicV9ZMlpuS3NjYTczQkNxWjVOdWZvZHhKbHdlYTQ2X3VKcGxpUkxRNjV0ZUlWMy1WQ3BCb0dUeXU3VlRxb0FEN01RZFU2VlROV1g2MzFXN1RVdVAwREJhLVpvNDhST3g3bm1NTEtjZU1UbHdHVUXSAZoCQVVfeXFMTW9tY0hZeDF3OFpFUHpQRUpiUlRQa0R1SUg3aEhZODdvVUJEckZ6U3lEVC1jX3RaakF0S291c3VVemtXYW1mVjlZaEF4MHNFUzJjZjVISmJ4QU8zOGM4T1Z2cERrRVUwZnJCMFlVeUxiQVF1bHFubEtEb0xKQ0VTa0dWTmhyZ0F0Sm00MTRRaWFlbUs1aGZQbllvdVJiaWsyYmxsZTJRUVJvSGZwTWEyVHNYaUJXdmpkVjRQTlN3aVMxMFBQNDdzR1lxRE15clNhVHlfd0ZFVFV0b1gyaTJ0YUpkVVh6UkY2c25XU3VQeUxoUFV6LTkyN2NDU1Y3cGwzRGxiTGJGa0VaaHZfQllzMHAxTUR2T3hLMmVn?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-08T10:43:00.000Z",
-      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
-      "idioma": "es",
       "grupo": "mundo"
     },
     {
@@ -202,17 +211,8 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "Virgin Coconut Oil Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+      "titulo": "Virgin Coconut Oil Suppliers, Trade & Prices — Market Overview 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRzZlV29BRzVaWTNhSW5BT3dvYlZQbkVsTlhzbnNtY3djNTAzWXA5RWxzOVBNeDVFLTBFMFo0YzFmZFdMcGhuVkxEN09HeHdSNU9fdVFCdkxCVTR5S2lfa1ppLU5BUVdU?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Crude Coconut Oil Prices & Trade in Zimbabwe — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VSEEyTThYb28ydmFzaklYSjJIOFdWUExHeFczc3AzVHhBaHhkeXpTclJhUndTZ1BrdklzQmYtRF9FbG5RdDJyWV92c2dULTNwTUtHMmdKZE1EYk5XMjhLTVJQQUtVSDI1VWNn?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-05T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
@@ -222,6 +222,15 @@
     {
       "titulo": "Coconut Flour Market 2026: Top Suppliers & Trends",
       "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SZG9RZTY3S0pPYW40SHhqa21LTkthMEQ3U3FING0wLUk2akZJalowbWpjeW43dmdBenZxVHV5NFZyTnJuM2pMZWt2aGkzNS03a2dtekx0SlZzS1FVd0RvZVpB?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Coconut Water Prices 2026: Weekly Export Prices",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfX21MODJtSTREbnIxbjRRQl9teTROQjRqZTRrbjh1a0NrME8wc0ItX3dJUmdWZWZIbGtfVFdCTE1GdGhxQjY5dEtpWW55WHI3NjlsQ3FoN2NzeDg5eXhETkxR?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-05T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
