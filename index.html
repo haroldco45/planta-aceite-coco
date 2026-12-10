@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>/* datos-desde-github: los datos y fotos del robot se leen directo de GitHub para no gastar créditos de Netlify */
+(function(){var R="https://raw.githubusercontent.com/haroldco45/planta-aceite-coco/main/",P=["data/","img/fotos/"];if(location.hostname.indexOf('github.io')>=0)return;function m(p){p=decodeURIComponent(p).replace(/^\/+/,'');for(var i=0;i<P.length;i++){var x=P[i];if(x.slice(-1)==='/'?p.indexOf(x)===0:p===x)return p}return null}function g(a){try{var u=new URL(typeof a==='string'||a instanceof URL?String(a):a.url,location.href);if(u.origin!==location.origin)return null;var p=m(u.pathname);return p?R+p+u.search:null}catch(e){return null}}var F=window.fetch;if(F){window.fetch=function(a,o){var met=((o&&o.method)||(a&&a.method)||'GET').toUpperCase();var r=met==='GET'?g(a):null;if(!r)return F.apply(this,arguments);var s=this,A=arguments;return F.call(window,r,{cache:'no-store'}).then(function(x){return x.ok?x:F.apply(s,A)},function(){return F.apply(s,A)})}}addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG'||t.getAttribute('data-gh'))return;var r=g(t.getAttribute('src')||'');if(r){t.setAttribute('data-gh','1');t.src=r}},true);})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Planta de Aceite de Coco · Fábrica y montaje, paso a paso</title>
+<meta name="description" content="Cómo montar una planta industrial de aceite de coco en Colombia: proceso, maquinaria, normas INVIMA, costos, calculadora y noticias al día. Vibras Positivas HM.">
+<meta name="theme-color" content="#1f1810">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+
+<!-- Vista previa al compartir el enlace (foto real) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Planta de Aceite de Coco · Vibras Positivas HM">
+<meta property="og:title" content="Fábrica de aceite de coco: cómo montarla en Colombia, paso a paso">
+<meta property="og:description" content="Proceso, maquinaria, normas INVIMA, costos y una calculadora para tu planta. Del cocotero a la botella.">
+<meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/planta-aceite-coco/main/img/fotos/og-planta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://planta-aceite-coco.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/haroldco45/planta-aceite-coco/main/img/fotos/og-planta.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --noche:#14100a; --tierra:#1f1810; --cafe:#3a2a18; --cascara:#7a4a24; --ambar:#e0a526; --oro:#f2c65c;
+  --pulpa:#fbf6ea; --crema:#f3ead4; --hoja:#4f8a2b; --tinta:#1b160e; --gris:#655d4e; --rojo:#b8442f;
+  --radio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--pulpa);color:var(--tinta);line-height:1.55;overflow-x:hidden}
+body.en .es{display:none!important}
+body:not(.en) .en{display:none!important}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;letter-spacing:-.01em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.kicker{font:800 .74rem Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--cascara);margin-bottom:10px}
+h2{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:900;margin-bottom:14px}
+.lead{font-size:1.08rem;color:var(--gris);max-width:700px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.oscuro{background:linear-gradient(170deg,var(--tierra) 0%,var(--noche) 100%);color:#fff}
+.oscuro .kicker{color:var(--oro)}
+.oscuro .lead{color:#d9cdb5}
+
+/* Barra */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;transition:background .3s,box-shadow .3s}
+.top.solid{background:rgba(20,16,10,.93);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.marca{font-family:Fraunces,serif;font-weight:900;color:#fff;font-size:1.1rem;text-decoration:none;white-space:nowrap}
+.marca span{color:var(--oro)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:#f3ead4;text-decoration:none;font:700 .78rem Inter;padding:7px 10px;border-radius:99px;white-space:nowrap}
+.nav a:hover{background:rgba(255,255,255,.12)}
+@media(max-width:860px){.nav{display:none}}
+.lang{display:flex;background:rgba(255,255,255,.16);border-radius:99px;padding:3px;flex-shrink:0}
+.lang button{border:0;background:none;color:#fff;font:700 .8rem Inter;padding:6px 12px;border-radius:99px;cursor:pointer}
+.lang button.on{background:var(--oro);color:var(--noche)}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:radial-gradient(ellipse at 70% 20%,#6b4a1f 0%,#1f1810 55%,#14100a 100%)}
+.hero .bg{position:absolute;inset:0;background-position:center 45%;background-size:cover;opacity:0;transition:opacity 1.4s;animation:ken 24s ease-in-out infinite alternate}
+.hero .bg.on{opacity:1}
+@keyframes ken{from{transform:scale(1.04)}to{transform:scale(1.18) translate(-3%,-2%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4) 0%,rgba(0,0,0,0) 30%,rgba(20,16,10,.97) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 22px 64px;max-width:860px}
+.chip{display:inline-block;background:var(--oro);color:var(--noche);font:800 .72rem Inter;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:99px;margin-bottom:16px}
+.hero h1{font-size:clamp(2.5rem,9.5vw,5.2rem);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--oro)}
+.hero p{font-size:1.12rem;margin:16px 0 26px;max-width:620px;color:#efe6d2}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;text-decoration:none;font:800 .98rem Inter;padding:15px 22px;border-radius:14px;transition:transform .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn.oro{background:var(--oro);color:var(--noche);box-shadow:0 10px 24px rgba(242,198,92,.35)}
+.btn.claro{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn.cafe{background:var(--cascara);color:#fff}
+.credito{position:absolute;left:12px;bottom:8px;z-index:3;font-size:.68rem;color:rgba(255,255,255,.65);max-width:60%;text-align:left}
+
+/* Cinta */
+.cinta{background:var(--noche);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}
+.cinta .mov{display:inline-block;animation:mov 44s linear infinite}
+.cinta span{font:700 .95rem Inter;margin:0 26px}
+.cinta b{color:var(--oro)}
+@keyframes mov{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Hoy */
+.hoy{background:#fff}
+.hoyTop{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.estado{font-size:.85rem;color:var(--gris);margin-top:6px}
+.estado b{color:var(--hoja)}
+.pulso{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--hoja);margin-right:6px;animation:pulso 1.6s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(79,138,43,.6)}100%{box-shadow:0 0 0 12px rgba(79,138,43,0)}}
+.buscar{margin-top:22px;width:100%;padding:14px 16px;border-radius:14px;border:1px solid #e2d6b8;font:500 1rem Inter;background:var(--pulpa)}
+.noticias{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:18px}
+.nota-n{display:block;text-decoration:none;background:var(--pulpa);border:1px solid #ece2c8;border-radius:16px;padding:16px 18px;transition:transform .2s,box-shadow .2s;animation:entra .5s ease both}
+.nota-n:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(58,42,24,.12)}
+.nota-n small{display:block;font:700 .72rem Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--cascara);margin-bottom:6px}
+.nota-n h4{font:700 1rem/1.35 Inter}
+.nota-n.nueva{border-color:var(--ambar);background:#fff8e3}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.vacio{padding:22px;border-radius:16px;background:var(--crema);color:var(--gris)}
+
+/* Tipos de aceite */
+.tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:30px}
+.tarjeta{position:relative;border-radius:var(--radio);overflow:hidden;background:var(--tierra);color:#fff;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 14px 30px rgba(31,24,16,.2);transition:transform .3s}
+.tarjeta:hover{transform:translateY(-4px)}
+.tarjeta .foto{position:absolute;inset:0;background:linear-gradient(135deg,#6b4a1f,#1f1810);background-size:cover;background-position:center;transition:transform 6s}
+.tarjeta:hover .foto{transform:scale(1.08)}
+.tarjeta::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 10%,rgba(20,16,10,.95) 68%)}
+.tarjeta .tx{position:relative;z-index:2;padding:22px}
+.tarjeta .big{font-family:Fraunces,serif;font-size:1.05rem;font-weight:800;color:var(--oro);letter-spacing:.08em;text-transform:uppercase}
+.tarjeta h3{font-size:1.45rem;margin:6px 0 8px}
+.tarjeta p{font-size:.93rem;color:#efe3c9}
+.tarjeta ul{margin:10px 0 0 18px;font-size:.88rem;color:#e0d3b5}
+
+/* Proceso */
+.rutas{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.rutas button{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff;font:700 .9rem Inter;padding:10px 16px;border-radius:99px;cursor:pointer}
+.rutas button.on{background:var(--oro);color:var(--noche);border-color:var(--oro)}
+.pasos{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 2px 12px;margin-top:6px}
+.pasos::-webkit-scrollbar{height:8px}.pasos::-webkit-scrollbar-thumb{background:rgba(255,255,255,.25);border-radius:9px}
+.paso{flex:0 0 270px;scroll-snap-align:start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radio);overflow:hidden;animation:entra .5s ease both}
+.paso .ph{height:150px;background:linear-gradient(135deg,#6b4a1f,#3a2a18);background-size:cover;background-position:center;position:relative}
+.paso .n{position:absolute;left:12px;bottom:-22px;width:52px;height:52px;border-radius:50%;background:var(--oro);color:var(--noche);display:flex;align-items:center;justify-content:center;font:900 1.3rem Fraunces;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.paso .cuerpo{padding:30px 16px 18px}
+.paso h4{font:800 1.02rem Inter;margin-bottom:6px;color:#fff}
+.paso p{font-size:.88rem;color:#d9cdb5}
+.paso .dato{display:inline-block;margin-top:10px;font:700 .75rem Inter;background:rgba(242,198,92,.15);color:var(--oro);padding:5px 9px;border-radius:8px}
+.desliza{font-size:.8rem;color:#bfae8c;margin-top:4px}
+
+/* Equipos */
+.niveles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:30px}
+.nivel{background:#fff;border:1px solid #ece2c8;border-radius:var(--radio);padding:24px;position:relative;overflow:hidden}
+.nivel.dest{background:var(--tierra);color:#fff;border:0}
+.nivel .et{font:800 .72rem Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--cascara)}
+.nivel.dest .et{color:var(--oro)}
+.nivel h3{font-size:1.6rem;margin:6px 0 4px}
+.nivel .cap{font:800 1.9rem Fraunces;color:var(--ambar)}
+.nivel ul{margin:14px 0 0 18px;font-size:.92rem}
+.nivel li{margin-bottom:5px}
+.nivel .src{display:block;font-size:.74rem;color:var(--gris);margin-top:12px}
+.nivel.dest .src{color:#bfae8c}
+.maquinas{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+@media(max-width:600px){.maquinas{grid-template-columns:1fr 1fr;gap:8px}.maq{padding:12px}.maq b{font-size:.88rem}.maq span{font-size:.78rem}}
+.maq{background:var(--crema);border-radius:14px;padding:16px;border-left:5px solid var(--ambar)}
+.maq b{display:block;font-size:.98rem}
+.maq span{font-size:.86rem;color:var(--gris)}
+
+/* Plano */
+.plano{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:86px;gap:8px;margin-top:30px}
+.zona{border-radius:12px;padding:10px 12px;font:700 .82rem/1.25 Inter;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:transform .25s}
+.zona:hover{transform:scale(1.03);z-index:2}
+.zona small{font-weight:500;opacity:.85;font-size:.72rem}
+.z-sucia{background:#7a4a24}.z-limpia{background:#4f8a2b}.z-envase{background:#c98a17}.z-lab{background:#2f6a8a}.z-bod{background:#5b4a36}.z-serv{background:#6f6658}
+.flecha{grid-column:1/-1;height:auto;background:none;color:var(--gris);font-size:.85rem;padding:0;align-items:center;justify-content:center;text-align:center}
+@media(max-width:700px){.plano{grid-template-columns:repeat(2,1fr);grid-auto-rows:92px}.plano .zona{grid-column:auto!important;grid-row:auto!important}}
+.leyenda{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:.82rem;color:var(--gris)}
+.leyenda i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+
+/* Normas */
+.normas{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:28px}
+.norma{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px}
+.norma b{display:block;font:800 1.05rem Inter;color:var(--oro);margin-bottom:6px}
+.norma p{font-size:.9rem;color:#e3d7bd}
+.aviso{margin-top:20px;padding:16px 18px;border-left:5px solid var(--oro);background:rgba(242,198,92,.1);border-radius:12px;color:#f3e6c4;font-size:.92rem}
+
+/* Calculadora */
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.presets button{border:1px solid #d9c99f;background:#fff;color:var(--tinta);font:700 .9rem Inter;padding:10px 16px;border-radius:99px;cursor:pointer}
+.presets button.on{background:var(--tierra);color:#fff;border-color:var(--tierra)}
+.panel{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;margin-top:22px}
+@media(max-width:860px){.panel{grid-template-columns:1fr}}
+.caja{background:#fff;border:1px solid #ece2c8;border-radius:var(--radio);padding:22px}
+.campo{margin-bottom:16px}
+.campo label{display:flex;justify-content:space-between;gap:10px;font:700 .9rem Inter;margin-bottom:6px}
+.campo label output{color:var(--cascara);font-weight:800;white-space:nowrap}
+.campo input[type=range]{width:100%;accent-color:var(--ambar)}
+.campo .ayuda{font-size:.76rem;color:var(--gris);margin-top:3px}
+.res{background:var(--tierra);color:#fff;border:0;position:sticky;top:76px;align-self:start}
+.fila{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}
+.fila b{white-space:nowrap}
+.fila.neg b{color:#f0a48f}
+.total{margin-top:14px;padding:16px;border-radius:14px;background:rgba(242,198,92,.14)}
+.total small{display:block;color:#e8d9b4;font-weight:700}
+.total b{font:900 2.2rem Fraunces;color:var(--oro)}
+.barra{height:12px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin-top:12px}
+.barra i{display:block;height:100%;background:linear-gradient(90deg,var(--ambar),var(--oro));width:0;transition:width .6s}
+.mini{font-size:.78rem;color:#cdbf9f;margin-top:10px}
+
+/* Subproductos */
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:28px}
+.sub{border-radius:16px;overflow:hidden;background:#fff;border:1px solid #ece2c8}
+.sub .ph{height:140px;background:linear-gradient(135deg,#c9a46a,#7a4a24);background-size:cover;background-position:center}
+.sub div.t{padding:14px 16px}
+.sub b{display:block;font-size:1rem}
+.sub span{font-size:.86rem;color:var(--gris)}
+
+/* Dónde */
+.donde{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:28px}
+.lugar{background:#fff;border-radius:16px;padding:20px;border-top:6px solid var(--hoja);box-shadow:0 8px 20px rgba(58,42,24,.07)}
+.lugar h3{font-size:1.25rem;margin-bottom:6px}
+.lugar p{font-size:.9rem;color:var(--gris)}
+
+/* Mercado */
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px}
+.cifra{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px}
+.cifra b{display:block;font:900 2rem Fraunces;color:var(--oro)}
+.cifra span{font-size:.88rem;color:#e3d7bd}
+.cifra small{display:block;font-size:.72rem;color:#bfae8c;margin-top:8px}
+
+/* Ruta */
+.ruta{margin-top:30px;position:relative;padding-left:30px}
+.ruta::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--ambar),var(--hoja));border-radius:3px}
+.hito{position:relative;margin-bottom:18px;background:#fff;border:1px solid #ece2c8;border-radius:14px;padding:14px 16px}
+.hito::before{content:"";position:absolute;left:-26px;top:18px;width:15px;height:15px;border-radius:50%;background:var(--oro);border:3px solid var(--pulpa)}
+.hito b{font-size:1rem}
+.hito .mes{float:right;font:800 .75rem Inter;color:var(--cascara);background:var(--crema);padding:4px 8px;border-radius:8px}
+.hito p{font-size:.9rem;color:var(--gris);margin-top:4px;clear:both}
+
+/* Galería */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:26px}
+.gal figure{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#3a2a18}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.07)}
+.gal figcaption{position:absolute;inset:auto 0 0 0;padding:20px 8px 6px;font-size:.64rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+
+/* Fuentes y pie */
+.fuentes{font-size:.88rem;color:var(--gris);columns:2 320px;column-gap:28px;margin-top:20px}
+.fuentes li{margin:0 0 8px 18px;break-inside:avoid}
+footer{background:var(--noche);color:#d9cdb5;padding:46px 0 90px;text-align:center}
+footer h3{font-size:1.6rem;color:#fff;margin-bottom:8px}
+footer .btns{justify-content:center;margin:18px 0}
+.flotante{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--oro);color:var(--noche);font:800 .9rem Inter;padding:13px 16px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="marca" href="#inicio">Planta de Aceite <span>de Coco</span></a>
+  <nav class="nav">
+    <a href="#hoy"><span class="es">Hoy</span><span class="en">Today</span></a>
+    <a href="#proceso"><span class="es">Proceso</span><span class="en">Process</span></a>
+    <a href="#equipos"><span class="es">Maquinaria</span><span class="en">Machinery</span></a>
+    <a href="#montaje"><span class="es">Montaje</span><span class="en">Layout</span></a>
+    <a href="#normas"><span class="es">Normas</span><span class="en">Rules</span></a>
+    <a href="#calculadora"><span class="es">Calculadora</span><span class="en">Calculator</span></a>
+  </nav>
+  <div class="lang"><button data-l="es" class="on">ES</button><button data-l="en">EN</button></div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="bg" id="bg1"></div><div class="bg" id="bg2"></div>
+  <div class="in">
+    <span class="chip"><span class="es">Fábrica y montaje · Colombia 2026</span><span class="en">Factory and setup · Colombia 2026</span></span>
+    <h1><span class="es">Del cocotero <em>a la botella</em></span><span class="en">From the palm <em>to the bottle</em></span></h1>
+    <p class="es">Todo lo que hace falta para montar una planta industrial de aceite de coco en el Caribe y Urabá: el proceso, la maquinaria, el plano de la planta, las normas del INVIMA, los costos y una calculadora para hacer las cuentas.</p>
+    <p class="en">Everything you need to set up an industrial coconut oil plant in Colombia's Caribbean and Urabá: the process, the machinery, the floor plan, INVIMA rules, costs and a calculator to run the numbers.</p>
+    <div class="btns">
+      <a class="btn oro" href="#calculadora"><span class="es">Hacer las cuentas</span><span class="en">Run the numbers</span></a>
+      <a class="btn claro" href="#proceso"><span class="es">Ver el proceso</span><span class="en">See the process</span></a>
+    </div>
+  </div>
+  <div class="credito" id="cred"></div>
+</section>
+
+<div class="cinta"><div class="mov" id="cinta"></div></div>
+
+<!-- HOY -->
+<section class="hoy" id="hoy">
+  <div class="wrap">
+    <div class="hoyTop">
+      <div>
+        <div class="kicker"><span class="es">Hoy</span><span class="en">Today</span></div>
+        <h2><span class="es">El aceite de coco, al día</span><span class="en">Coconut oil, up to date</span></h2>
+        <div class="estado"><span class="pulso"></span><span id="estado">…</span></div>
+      </div>
+      <button class="btn cafe" id="btnAct"><span class="es">Actualizar</span><span class="en">Refresh</span></button>
+    </div>
+    <input class="buscar" id="buscar" type="search" placeholder="Buscar en las noticias: precio, Córdoba, INVIMA…">
+    <div class="noticias" id="noticias"></div>
+  </div>
+</section>
+
+<!-- TIPOS -->
+<section id="tipos">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Qué se fabrica</span><span class="en">What you make</span></div>
+    <h2 class="reveal"><span class="es">Tres aceites, tres negocios</span><span class="en">Three oils, three businesses</span></h2>
+    <p class="lead reveal es">Antes de comprar una sola máquina hay que decidir qué aceite se va a vender. Cada uno pide un proceso, una inversión y un cliente distinto.</p>
+    <p class="lead reveal en">Before buying a single machine you must decide which oil you will sell. Each one needs a different process, investment and customer.</p>
+    <div class="tipos">
+      <article class="tarjeta reveal"><div class="foto" data-tema="aceite"></div><div class="tx">
+        <div class="big"><span class="es">Virgen (VCO)</span><span class="en">Virgin (VCO)</span></div>
+        <h3><span class="es">El premium</span><span class="en">The premium one</span></h3>
+        <p class="es">Sale de la pulpa fresca del coco maduro, sin químicos ni refinación y sin calor alto. Conserva olor y sabor a coco. Va a cocina saludable, cosmética, spas y exportación.</p>
+        <p class="en">Made from fresh mature coconut meat, with no chemicals, no refining and no high heat. Keeps the coconut aroma. Goes to healthy cooking, cosmetics, spas and export.</p>
+        <ul class="es"><li>Mayor precio por litro</li><li>Inversión de pequeña a mediana</li><li>Ideal para arrancar con marca propia</li></ul>
+        <ul class="en"><li>Highest price per litre</li><li>Small to medium investment</li><li>Ideal to start with your own brand</li></ul>
+      </div></article>
+      <article class="tarjeta reveal"><div class="foto" data-tema="copra"></div><div class="tx">
+        <div class="big"><span class="es">Crudo de copra</span><span class="en">Crude copra oil</span></div>
+        <h3><span class="es">El de volumen</span><span class="en">The volume one</span></h3>
+        <p class="es">Se saca prensando copra (pulpa seca). Es materia prima para jabonería, oleoquímica y refinadoras. Precio internacional de commodity, gana el que mueve mucho volumen.</p>
+        <p class="en">Pressed from copra (dried meat). Raw material for soap, oleochemicals and refineries. Commodity pricing: volume wins.</p>
+        <ul class="es"><li>Margen bajo por litro</li><li>Pide mucho coco y secaderos grandes</li><li>Torta de copra para alimento animal</li></ul>
+        <ul class="en"><li>Low margin per litre</li><li>Needs lots of coconuts and big dryers</li><li>Copra cake for animal feed</li></ul>
+      </div></article>
+      <article class="tarjeta reveal"><div class="foto" data-tema="planta"></div><div class="tx">
+        <div class="big"><span class="es">Refinado (RBD)</span><span class="en">Refined (RBD)</span></div>
+        <h3><span class="es">El industrial</span><span class="en">The industrial one</span></h3>
+        <p class="es">Crudo refinado, blanqueado y desodorizado: sin olor ni sabor. Lo compran panaderías, fábricas de alimentos, heladerías y cosmética masiva.</p>
+        <p class="en">Crude oil that is refined, bleached and deodorised: no smell, no taste. Bought by bakeries, food factories, ice-cream makers and mass cosmetics.</p>
+        <ul class="es"><li>Planta de refinación: inversión alta</li><li>Clientes industriales grandes</li><li>Fase 2, no para arrancar</li></ul>
+        <ul class="en"><li>Refinery: high investment</li><li>Large industrial buyers</li><li>Phase 2, not to start with</li></ul>
+      </div></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="oscuro" id="proceso">
+  <div class="wrap">
+    <div class="kicker"><span class="es">El proceso</span><span class="en">The process</span></div>
+    <h2 class="reveal"><span class="es">Paso a paso dentro de la planta</span><span class="en">Step by step inside the plant</span></h2>
+    <p class="lead reveal es">El manual de procesamiento de la Comunidad del Pacífico (Bawalan, 2011) agrupa los métodos de aceite virgen en dos familias: la <b>ruta seca</b> (se seca la pulpa rallada y se prensa) y la <b>ruta húmeda</b> (se saca leche de coco y se separa el aceite). Escoge una ruta:</p>
+    <p class="lead reveal en">The Pacific Community processing manual (Bawalan, 2011) groups virgin oil methods into two families: the <b>dry route</b> (grated meat is dried and pressed) and the <b>wet route</b> (coconut milk is extracted and the oil separated). Pick a route:</p>
+    <div class="rutas" id="rutas">
+      <button data-r="seca" class="on"><span class="es">Ruta seca · prensado en frío</span><span class="en">Dry route · cold press</span></button>
+      <button data-r="humeda"><span class="es">Ruta húmeda · centrífuga</span><span class="en">Wet route · centrifuge</span></button>
+      <button data-r="copra"><span class="es">Copra · aceite crudo</span><span class="en">Copra · crude oil</span></button>
+    </div>
+    <div class="pasos" id="pasos"></div>
+    <div class="desliza"><span class="es">Desliza a un lado para ver todos los pasos</span><span class="en">Swipe sideways to see every step</span></div>
+  </div>
+</section>
+
+<!-- EQUIPOS -->
+<section id="equipos">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Maquinaria</span><span class="en">Machinery</span></div>
+    <h2 class="reveal"><span class="es">¿De qué tamaño la planta?</span><span class="en">How big a plant?</span></h2>
+    <p class="lead reveal es">Tres escalas de referencia tomadas de proyectos reales de Filipinas e India, los países que más saben de esto. En Colombia hay que sumar importación, IVA y flete.</p>
+    <p class="lead reveal en">Three reference scales taken from real projects in the Philippines and India, the countries that know this best. In Colombia add import duties, VAT and freight.</p>
+    <div class="niveles">
+      <div class="nivel reveal">
+        <div class="et"><span class="es">Escala 1 · micro</span><span class="en">Scale 1 · micro</span></div>
+        <h3><span class="es">Módulo asociativo</span><span class="en">Community module</span></h3>
+        <div class="cap">500 <small style="font-size:1rem"><span class="es">cocos / turno</span><span class="en">nuts / shift</span></small></div>
+        <ul class="es"><li>25 a 30 litros de aceite virgen por turno de 8 horas</li><li>625 a 750 litros al mes</li><li>2 ralladoras, extractor de leche de tornillo en acero inoxidable, tanques y filtro</li></ul>
+        <ul class="en"><li>25 to 30 litres of virgin oil per 8-hour shift</li><li>625 to 750 litres per month</li><li>2 graters, stainless screw milk extractor, tanks and filter</li></ul>
+        <span class="src">ITDI–DOST, Filipinas</span>
+      </div>
+      <div class="nivel dest reveal">
+        <div class="et"><span class="es">Escala 2 · pequeña</span><span class="en">Scale 2 · small</span></div>
+        <h3><span class="es">Planta pyme</span><span class="en">SME plant</span></h3>
+        <div class="cap">550 <small style="font-size:1rem"><span class="es">litros / día</span><span class="en">litres / day</span></small></div>
+        <ul class="es"><li>165.000 litros al año en 300 días</li><li>9 personas</li><li>Maquinaria ≈ ₹75 lakh (unos US$85.000); proyecto total ≈ ₹172 lakh</li></ul>
+        <ul class="en"><li>165,000 litres a year over 300 days</li><li>9 people</li><li>Machinery ≈ ₹7.5 million (about US$85,000); total project ≈ ₹17.2 million</li></ul>
+        <span class="src">NIIR Project Consultancy, India (2027-28)</span>
+      </div>
+      <div class="nivel reveal">
+        <div class="et"><span class="es">Escala 3 · integrada</span><span class="en">Scale 3 · integrated</span></div>
+        <h3><span class="es">Complejo del coco</span><span class="en">Coconut complex</span></h3>
+        <div class="cap">2.000–20.000 <small style="font-size:1rem"><span class="es">cocos / día</span><span class="en">nuts / day</span></small></div>
+        <ul class="es"><li>100 a 1.000 litros de aceite virgen al día</li><li>Además 200 a 2.000 kg diarios de coco deshidratado</li><li>Aprovecha agua, cáscara y concha</li></ul>
+        <ul class="en"><li>100 to 1,000 litres of virgin oil a day</li><li>Plus 200 to 2,000 kg a day of desiccated coconut</li><li>Uses water, husk and shell too</li></ul>
+        <span class="src">Alratech · Integrated Coconut Plant</span>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="margin-top:44px;font-size:1.6rem"><span class="es">La lista de máquinas</span><span class="en">The machine list</span></h3>
+    <div class="maquinas" id="maquinas"></div>
+  </div>
+</section>
+
+<!-- MONTAJE -->
+<section id="montaje" style="background:var(--crema)">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Montaje</span><span class="en">Plant layout</span></div>
+    <h2 class="reveal"><span class="es">El plano de la planta</span><span class="en">The floor plan</span></h2>
+    <p class="lead reveal es">Regla de oro de las Buenas Prácticas de Manufactura (Resolución 2674 de 2013): el coco entra sucio por un lado y el aceite sale limpio por el otro, <b>sin que los flujos se crucen</b>. Toca cada zona.</p>
+    <p class="lead reveal en">Golden rule of Good Manufacturing Practice (Resolution 2674 of 2013): coconuts come in dirty on one side and oil leaves clean on the other, <b>without the flows ever crossing</b>. Tap each zone.</p>
+    <div class="plano reveal" id="plano">
+      <div class="zona z-sucia" style="grid-column:1/3;grid-row:1/3" data-z="recepcion"><span class="es">Recepción y patio de cocos</span><span class="en">Receiving and coconut yard</span><small class="es">zona sucia</small><small class="en">dirty zone</small></div>
+      <div class="zona z-sucia" style="grid-column:3/4;grid-row:1/2" data-z="descascarado"><span class="es">Descascarado</span><span class="en">Dehusking</span><small class="es">zona sucia</small><small class="en">dirty zone</small></div>
+      <div class="zona z-sucia" style="grid-column:3/4;grid-row:2/3" data-z="lavado"><span class="es">Partido y lavado</span><span class="en">Splitting and washing</span><small class="es">transición</small><small class="en">transition</small></div>
+      <div class="zona z-limpia" style="grid-column:4/6;grid-row:1/2" data-z="rallado"><span class="es">Pelado, rallado y secado</span><span class="en">Paring, grating and drying</span><small class="es">zona limpia</small><small class="en">clean zone</small></div>
+      <div class="zona z-limpia" style="grid-column:4/6;grid-row:2/3" data-z="prensa"><span class="es">Prensado y filtración</span><span class="en">Pressing and filtration</span><small class="es">zona limpia</small><small class="en">clean zone</small></div>
+      <div class="zona z-envase" style="grid-column:6/7;grid-row:1/3" data-z="envasado"><span class="es">Envasado y rotulado</span><span class="en">Filling and labelling</span><small class="es">zona más limpia</small><small class="en">cleanest zone</small></div>
+      <div class="zona z-lab" style="grid-column:4/5;grid-row:3/4" data-z="lab"><span class="es">Laboratorio</span><span class="en">Lab</span><small class="es">calidad</small><small class="en">quality</small></div>
+      <div class="zona z-bod" style="grid-column:5/7;grid-row:3/4" data-z="bodega"><span class="es">Bodega de producto terminado</span><span class="en">Finished goods store</span><small class="es">despacho</small><small class="en">dispatch</small></div>
+      <div class="zona z-serv" style="grid-column:1/3;grid-row:3/4" data-z="subproductos"><span class="es">Subproductos: cáscara, concha, torta</span><span class="en">By-products: husk, shell, cake</span><small class="es">aparte</small><small class="en">separate</small></div>
+      <div class="zona z-serv" style="grid-column:3/4;grid-row:3/4" data-z="servicios"><span class="es">Vestieres, baños, caldera</span><span class="en">Changing rooms, toilets, boiler</span><small class="es">servicios</small><small class="en">services</small></div>
+    </div>
+    <div class="leyenda">
+      <span><i style="background:#7a4a24"></i><span class="es">Zona sucia</span><span class="en">Dirty zone</span></span>
+      <span><i style="background:#4f8a2b"></i><span class="es">Zona limpia</span><span class="en">Clean zone</span></span>
+      <span><i style="background:#c98a17"></i><span class="es">Envasado</span><span class="en">Filling</span></span>
+      <span><i style="background:#2f6a8a"></i><span class="es">Laboratorio</span><span class="en">Lab</span></span>
+      <span><i style="background:#5b4a36"></i><span class="es">Bodega</span><span class="en">Store</span></span>
+      <span><i style="background:#6f6658"></i><span class="es">Servicios</span><span class="en">Services</span></span>
+    </div>
+    <div class="caja" style="margin-top:18px" id="zonaInfo"></div>
+  </div>
+</section>
+
+<!-- NORMAS -->
+<section class="oscuro" id="normas">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Papeles en regla</span><span class="en">Paperwork</span></div>
+    <h2 class="reveal"><span class="es">Las normas que aplican</span><span class="en">The rules that apply</span></h2>
+    <div class="normas">
+      <div class="norma reveal"><b>Resolución 2154 de 2012</b>
+        <p class="es">Reglamento técnico del Ministerio de Salud para aceites y grasas de consumo humano. Define el aceite de coco como el que se obtiene de la nuez del Cocos nucifera y fija límites de acidez, peróxidos, impurezas y metales.</p>
+        <p class="en">Ministry of Health technical regulation for edible oils and fats. Defines coconut oil as oil from the Cocos nucifera nut and sets limits for acidity, peroxides, impurities and metals.</p></div>
+      <div class="norma reveal"><b>Resolución 2674 de 2013</b>
+        <p class="es">Buenas Prácticas de Manufactura para fábricas de alimentos: diseño de la planta, pisos, paredes, agua potable, manejo de residuos, capacitación del personal y control de plagas.</p>
+        <p class="en">Good Manufacturing Practice for food plants: building design, floors, walls, drinking water, waste, staff training and pest control.</p></div>
+      <div class="norma reveal"><b><span class="es">Registro sanitario INVIMA</span><span class="en">INVIMA sanitary registration</span></b>
+        <p class="es">Para vender el aceite como alimento se necesita notificación, permiso o registro sanitario según el nivel de riesgo del producto. Confirmar la categoría exacta con el INVIMA antes de diseñar la etiqueta.</p>
+        <p class="en">To sell the oil as food you need a notification, permit or sanitary registration depending on the product's risk level. Confirm the exact category with INVIMA before designing the label.</p></div>
+      <div class="norma reveal"><b><span class="es">Ruta cosmética</span><span class="en">Cosmetic route</span></b>
+        <p class="es">Si el aceite se vende para piel y cabello va por Notificación Sanitaria Obligatoria de cosméticos (norma andina) y con Buenas Prácticas de Manufactura cosmética.</p>
+        <p class="en">If sold for skin and hair it goes through the Andean cosmetics Mandatory Sanitary Notification, with cosmetic GMP.</p></div>
+      <div class="norma reveal"><b><span class="es">Municipio y ambiente</span><span class="en">Municipal and environmental</span></b>
+        <p class="es">Uso de suelo, concepto sanitario de la secretaría de salud, bomberos y permiso de vertimientos ante la corporación autónoma regional (CVS en Córdoba, Corpourabá o Corantioquia en Antioquia).</p>
+        <p class="en">Land-use permit, health department sanitary inspection, fire department and wastewater permit from the regional environmental authority (CVS in Córdoba, Corpourabá or Corantioquia in Antioquia).</p></div>
+      <div class="norma reveal"><b><span class="es">Empresa formal</span><span class="en">Formal company</span></b>
+        <p class="es">Cámara de Comercio, RUT con DIAN, facturación electrónica y marca registrada ante la SIC para proteger el nombre del aceite.</p>
+        <p class="en">Chamber of Commerce, tax ID with DIAN, e-invoicing and a trademark registered with the SIC to protect the oil's brand.</p></div>
+    </div>
+    <div class="aviso"><span class="es">Calidad que hay que medir en el laboratorio de la planta: humedad, acidez libre (ácidos grasos libres) e índice de peróxidos. La referencia internacional para el aceite virgen es el estándar de la Comunidad Internacional del Coco (APCC/ICC) y la norma filipina PNS.</span><span class="en">Quality to measure in the plant lab: moisture, free fatty acids and peroxide value. The international reference for virgin oil is the International Coconut Community (APCC/ICC) standard and the Philippine PNS standard.</span></div>
+  </div>
+</section>
+
+<!-- CALCULADORA -->
+<section id="calculadora">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Calculadora</span><span class="en">Calculator</span></div>
+    <h2 class="reveal"><span class="es">Haz las cuentas de tu planta</span><span class="en">Run your plant's numbers</span></h2>
+    <p class="lead reveal es">Mueve los valores. Los de fábrica son referencias para arrancar: cámbialos por lo que te cobren y te paguen de verdad. Mano de obra calculada con el salario mínimo 2026 de $1.750.905.</p>
+    <p class="lead reveal en">Move the values. Defaults are starting references: swap them for what you are really charged and paid. Labour uses Colombia's 2026 minimum wage of COP 1,750,905.</p>
+    <div class="presets" id="presets">
+      <button data-p="micro"><span class="es">Micro · 500 cocos/día</span><span class="en">Micro · 500 nuts/day</span></button>
+      <button data-p="pyme" class="on"><span class="es">Pyme · 2.000 cocos/día</span><span class="en">SME · 2,000 nuts/day</span></button>
+      <button data-p="mediana"><span class="es">Mediana · 6.000 cocos/día</span><span class="en">Medium · 6,000 nuts/day</span></button>
+    </div>
+    <div class="panel">
+      <div class="caja" id="campos"></div>
+      <div class="caja res">
+        <div class="fila"><span class="es">Aceite al mes</span><span class="en">Oil per month</span><b id="rLitros">–</b></div>
+        <div class="fila"><span class="es">Ventas de aceite</span><span class="en">Oil sales</span><b id="rVentas">–</b></div>
+        <div class="fila"><span class="es">Ventas de subproductos</span><span class="en">By-product sales</span><b id="rSubs">–</b></div>
+        <div class="fila neg"><span class="es">Compra de cocos</span><span class="en">Coconut purchase</span><b id="rCocos">–</b></div>
+        <div class="fila neg"><span class="es">Nómina con prestaciones</span><span class="en">Payroll with benefits</span><b id="rNomina">–</b></div>
+        <div class="fila neg"><span class="es">Envases y etiquetas</span><span class="en">Bottles and labels</span><b id="rEnv">–</b></div>
+        <div class="fila neg"><span class="es">Energía, gas, agua, mantenimiento</span><span class="en">Power, gas, water, upkeep</span><b id="rServ">–</b></div>
+        <div class="fila neg"><span class="es">Administración, ventas y transporte</span><span class="en">Admin, sales and transport</span><b id="rAdm">–</b></div>
+        <div class="total"><small><span class="es">Utilidad operativa al mes</span><span class="en">Operating profit per month</span></small><b id="rUtil">–</b>
+          <div class="barra"><i id="rBarra"></i></div>
+          <div class="mini" id="rMargen"></div></div>
+        <div class="fila" style="border:0;margin-top:8px"><span class="es">Recuperas la inversión en</span><span class="en">Payback in</span><b id="rPay">–</b></div>
+        <p class="mini es">Cálculo de orientación, antes de impuestos y depreciación. Pregunta clave: ¿a quién le vas a vender todos esos litros cada mes? No reemplaza un estudio de factibilidad.</p>
+        <p class="mini en">Indicative estimate, before taxes and depreciation. Key question: who will buy all those litres every month? Not a substitute for a feasibility study.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBPRODUCTOS -->
+<section style="background:#fff" id="subproductos">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Nada se bota</span><span class="en">Zero waste</span></div>
+    <h2 class="reveal"><span class="es">El coco entero es plata</span><span class="en">The whole coconut is money</span></h2>
+    <p class="lead reveal es">El aceite es apenas una parte del coco. La planta que vende lo demás es la que aguanta cuando el precio baja.</p>
+    <p class="lead reveal en">Oil is only part of the coconut. The plant that sells the rest is the one that survives when prices drop.</p>
+    <div class="subs" id="subs"></div>
+  </div>
+</section>
+
+<!-- DÓNDE -->
+<section id="donde">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Dónde montarla</span><span class="en">Where to build it</span></div>
+    <h2 class="reveal"><span class="es">Cerca del coco, cerca de la vía</span><span class="en">Near the coconuts, near the road</span></h2>
+    <p class="lead reveal es">Según la UPRA, Antioquia, Córdoba y Sucre juntan el 16,5 % de la producción nacional de coco, con zonas fuertes en el norte de Urabá, el Morrosquillo, la Costanera y el Sinú medio.</p>
+    <p class="lead reveal en">According to UPRA, Antioquia, Córdoba and Sucre together grow 16.5% of Colombia's coconuts, with strongholds in northern Urabá, Morrosquillo, the Córdoba coast and the middle Sinú.</p>
+    <div class="donde">
+      <div class="lugar reveal"><h3><span class="es">Costanera de Córdoba</span><span class="en">Córdoba coast</span></h3><p class="es">Moñitos, San Bernardo del Viento, Puerto Escondido y Los Córdobas son los municipios de mayor producción del departamento, con ganaderos sumándose al cultivo.</p><p class="en">Moñitos, San Bernardo del Viento, Puerto Escondido and Los Córdobas lead the department, with cattle ranchers joining in.</p></div>
+      <div class="lugar reveal"><h3><span class="es">Norte de Urabá</span><span class="en">Northern Urabá</span></h3><p class="es">San Juan de Urabá, Necoclí y Arboletes: cocotales tradicionales y salida al mar y a Medellín.</p><p class="en">San Juan de Urabá, Necoclí and Arboletes: traditional groves with access to the sea and to Medellín.</p></div>
+      <div class="lugar reveal"><h3><span class="es">Golfo de Morrosquillo</span><span class="en">Gulf of Morrosquillo</span></h3><p class="es">La UPRA reporta allí, junto con la Costanera, los rendimientos más altos de la región.</p><p class="en">UPRA reports the region's highest yields there and on the Córdoba coast.</p></div>
+      <div class="lugar reveal"><h3><span class="es">Caucasia como centro</span><span class="en">Caucasia as a hub</span></h3><p class="es">No es zona cocotera, pero está en la Troncal y conecta Córdoba, Urabá, Sucre y Antioquia: sirve para bodega, envasado y distribución.</p><p class="en">Not a coconut zone, but it sits on the main highway linking Córdoba, Urabá, Sucre and Antioquia: good for storage, bottling and distribution.</p></div>
+    </div>
+    <div class="caja reveal" style="margin-top:18px;border-left:6px solid var(--ambar)">
+      <p class="es"><b>Ya hay ejemplos en la región:</b> en Puerto Libertador, sur de Córdoba, se inauguró una planta de transformación de coco en aceite y deshidratado operada por 13 familias víctimas de la violencia.</p>
+      <p class="en"><b>There are already examples in the region:</b> in Puerto Libertador, southern Córdoba, a coconut-to-oil and desiccated coconut plant run by 13 families who were victims of violence was opened.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MERCADO -->
+<section class="oscuro" id="mercado">
+  <div class="wrap">
+    <div class="kicker"><span class="es">El mercado</span><span class="en">The market</span></div>
+    <h2 class="reveal"><span class="es">Las cifras que importan</span><span class="en">The numbers that matter</span></h2>
+    <div class="cifras">
+      <div class="cifra reveal"><b>119.100 t</b><span class="es">de coco produjo Colombia en 2024, 1,2 % más que en 2023</span><span class="en">of coconuts produced by Colombia in 2024, up 1.2% on 2023</span><small>Our World in Data / NextMSC</small></div>
+      <div class="cifra reveal"><b>50.413 t</b><span class="es">aporta Nariño, el primer departamento productor; Tumaco es el municipio líder</span><span class="en">come from Nariño, the top department; Tumaco leads among towns</span><small>MinAgricultura / Agronegocios</small></div>
+      <div class="cifra reveal"><b>US$1.853</b><span class="es">por tonelada de aceite de coco en agosto de 2026 (Banco Mundial), tras un pico de US$2.841 en julio de 2025</span><span class="en">per tonne of coconut oil in August 2026 (World Bank), after a US$2,841 peak in July 2025</span><small>TheGlobalEconomy / World Bank</small></div>
+      <div class="cifra reveal"><b>US$2.000–2.300</b><span class="es">por tonelada: rango anual que proyecta la Comunidad Internacional del Coco</span><span class="en">per tonne: annual range projected by the International Coconut Community</span><small>ICC Outlook</small></div>
+      <div class="cifra reveal"><b>US$2.960 M</b><span class="es">vale el mercado mundial del aceite virgen en 2026; crecería a US$4.320 M en 2031</span><span class="en">is the 2026 world virgin coconut oil market; expected to reach US$4.32 bn by 2031</span><small>Mordor Intelligence</small></div>
+      <div class="cifra reveal"><b>$47.000–$64.000</b><span class="es">cuesta al público medio litro (o 430 ml) de aceite virgen colombiano en grandes tiendas</span><span class="en">is the retail price of half a litre (or 430 ml) of Colombian virgin oil in big stores</span><small>Falabella, Farmatodo · dic 2026</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- RUTA -->
+<section id="ruta">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Hoja de ruta</span><span class="en">Roadmap</span></div>
+    <h2 class="reveal"><span class="es">De la idea a la primera botella</span><span class="en">From idea to first bottle</span></h2>
+    <div class="ruta" id="hitos"></div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section style="background:#fff;padding-top:50px">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Fotos reales</span><span class="en">Real photos</span></div>
+    <h2><span class="es">Galería</span><span class="en">Gallery</span></h2>
+    <p class="lead es">Fotos con licencia libre de Wikimedia Commons; el robot las renueva cada semana.</p>
+    <p class="lead en">Freely licensed photos from Wikimedia Commons; the robot refreshes them every week.</p>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<!-- FUENTES -->
+<section style="padding-top:40px">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Fuentes</span><span class="en">Sources</span></div>
+    <ul class="fuentes">
+      <li>Ministerio de Salud — Resolución 2154 de 2012 (normograma INVIMA).</li>
+      <li>INVIMA — Concepto 145 de 2022 sobre Resoluciones 2154 de 2012 y 2674 de 2013.</li>
+      <li>Bawalan, D. — Processing Manual for Virgin Coconut Oil, its Products and By-products. Secretaría de la Comunidad del Pacífico, 2011.</li>
+      <li>ITDI–DOST Filipinas — Virgin Coconut Oil, livelihood technology brochure.</li>
+      <li>NIIR Project Consultancy — Virgin Coconut Oil sample project report, 550 L/día.</li>
+      <li>Alratech — Integrated Coconut Process Plant (GlobalLinker).</li>
+      <li>UPRA — Costos de producción de coco (Antioquia, Córdoba, Sucre).</li>
+      <li>Las2orillas — Córdoba, gran productor de coco.</li>
+      <li>El Heraldo — Planta de transformación de coco en Puerto Libertador.</li>
+      <li>Agronegocios — Nariño lidera la producción de coco.</li>
+      <li>NextMSC / Our World in Data — Colombia coconut production 2024.</li>
+      <li>Banco Mundial vía TheGlobalEconomy — precio del aceite de coco, ago 2026.</li>
+      <li>International Coconut Community — Outlook y Market Review 2026.</li>
+      <li>Mordor Intelligence — Virgin Coconut Oil Market 2026–2031.</li>
+      <li>Wikipedia — Coconut oil (rutas seca y húmeda).</li>
+      <li>Decreto 1469 de 2025 / Decreto 0159 de 2026 — salario mínimo 2026.</li>
+      <li>Falabella y Farmatodo Colombia — precios al público, diciembre 2026.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h3>Vibras Positivas HM</h3>
+    <p class="es">¿Quieres esta app con la marca de tu planta, tu propio inventario o tu tienda en línea? Hablemos.</p>
+    <p class="en">Want this app with your plant's brand, your own inventory or online store? Let's talk.</p>
+    <div class="btns">
+      <a class="btn oro" href="https://wa.me/573117700431?text=Hola%20Harold,%20vi%20la%20app%20Planta%20de%20Aceite%20de%20Coco" target="_blank" rel="noopener">WhatsApp 311 770 0431</a>
+      <a class="btn claro" href="https://www.instagram.com/vibraspositivashm_oficial/" target="_blank" rel="noopener">Instagram</a>
+      <button class="btn claro" id="btnCompartir"><span class="es">Compartir</span><span class="en">Share</span></button>
+    </div>
+    <small>Caucasia, Antioquia · <span id="horaCol"></span></small>
+  </div>
+</footer>
+<button class="flotante" onclick="location.hash='#calculadora'"><span class="es">Calculadora</span><span class="en">Calculator</span></button>
+
+<script>
+const $ = s => document.querySelector(s);
+let L = "es"; try { L = localStorage.getItem("planta-lang") || "es"; } catch (e) {}
+const t = (es, en) => L === "en" ? en : es;
+const COP = n => "$" + Math.round(n).toLocaleString("es-CO");
+const NUM = n => Math.round(n).toLocaleString(L === "en" ? "en-US" : "es-CO");
+
+/* ---------- Idioma ---------- */
+function aplicarIdioma() {
+  document.body.classList.toggle("en", L === "en");
+  document.documentElement.lang = L;
+  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
+  $("#buscar").placeholder = t("Buscar en las noticias: precio, Córdoba, INVIMA…", "Search the news: price, Córdoba, INVIMA…");
+  pintarCinta(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
+}
+document.querySelectorAll(".lang button").forEach(b => b.onclick = () => { L = b.dataset.l; try { localStorage.setItem("planta-lang", L); } catch (e) {} aplicarIdioma(); });
+
+/* ---------- Barra y animaciones ---------- */
+addEventListener("scroll", () => $("#top").classList.toggle("solid", scrollY > 60), { passive: true });
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+/* ---------- Cinta ---------- */
+function pintarCinta() {
+  const items = L === "en" ? [
+    ["119,100 t", "coconuts grown in Colombia in 2024"], ["US$1,853/t", "coconut oil, Aug 2026 (World Bank)"],
+    ["25–30 L", "virgin oil from 500 nuts per shift"], ["16.5%", "of national coconuts: Antioquia, Córdoba and Sucre"],
+    ["US$2.96 bn", "world virgin oil market 2026"], ["24 °C", "the temperature at which coconut oil melts"]
+  ] : [
+    ["119.100 t", "de coco produjo Colombia en 2024"], ["US$1.853/t", "aceite de coco, ago 2026 (Banco Mundial)"],
+    ["25–30 L", "de aceite virgen salen de 500 cocos por turno"], ["16,5 %", "del coco nacional: Antioquia, Córdoba y Sucre"],
+    ["US$2.960 M", "mercado mundial del aceite virgen 2026"], ["24 °C", "temperatura a la que se derrite el aceite de coco"]
+  ];
+  const h = items.map(([b, s]) => `<span><b>${b}</b> ${s}</span>`).join("");
+  $("#cinta").innerHTML = h + h;
+}
+
+/* ---------- Fotos ---------- */
+let FOTOS = [];
+const fotoDe = (tema, i = 0) => {
+  const delTema = FOTOS.filter(f => f.tema === tema);
+  const lista = delTema.length ? delTema : FOTOS;
+  return lista.length ? lista[i % lista.length] : null;
+};
+function ponerFotos() {
+  const cont = {};
+  document.querySelectorAll("[data-tema]").forEach(el => {
+    const tm = el.dataset.tema; cont[tm] = (cont[tm] || 0);
+    const f = fotoDe(tm, cont[tm]++ + Object.keys(cont).length);
+    if (f) el.style.backgroundImage = `url('${f.archivo}')`;
+  });
+  $("#gal").innerHTML = FOTOS.map(f => `<figure><img loading="lazy" src="${f.archivo}" alt="${(f.descripcion || f.titulo).replace(/"/g, "")}"><figcaption>${f.autor} · ${f.licencia} · <a href="${f.pagina}" target="_blank" rel="noopener">Commons</a></figcaption></figure>`).join("");
+}
+let heroI = 0, heroCapa = 1;
+function rotarHero() {
+  if (!FOTOS.length) return;
+  const f = FOTOS[heroI++ % FOTOS.length];
+  const img = new Image();
+  img.onload = () => {
+    const a = $("#bg" + heroCapa), b = $("#bg" + (heroCapa === 1 ? 2 : 1));
+    a.style.backgroundImage = `url('${img.src}')`; a.classList.add("on"); b.classList.remove("on");
+    heroCapa = heroCapa === 1 ? 2 : 1;
+    $("#cred").textContent = `${t("Foto", "Photo")}: ${f.autor} · ${f.licencia} · Wikimedia Commons`;
+  };
+  img.src = f.archivo;
+}
+async function cargarFotos() {
+  try {
+    const r = await fetch("data/fotos.json?t=" + Date.now(), { cache: "no-store" });
+    FOTOS = (await r.json()).fotos || [];
+  } catch (e) { FOTOS = []; }
+  ponerFotos(); pintarPasos(); pintarSubs(); rotarHero();
+}
+setInterval(rotarHero, 7000);
+
+/* ---------- Hoy (robot) ---------- */
+let HOY = { actualizado: null, noticias: [] }, vistas = new Set(), estadoTxt = "cargando";
+try { vistas = new Set(JSON.parse(localStorage.getItem("planta-vistas") || "[]")); } catch (e) {}
+const horaBog = iso => new Date(iso).toLocaleString(L === "en" ? "en-US" : "es-CO", { timeZone: "America/Bogota", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+function pintarEstado() {
+  const e = $("#estado");
+  if (estadoTxt === "cargando") e.textContent = t("Buscando noticias nuevas…", "Looking for new stories…");
+  else if (estadoTxt === "error") e.textContent = t("Sin conexión: mostrando lo último guardado.", "Offline: showing the last saved stories.");
+  else e.innerHTML = HOY.actualizado
+    ? t("Robot activo · actualizado ", "Robot on · updated ") + "<b>" + horaBog(HOY.actualizado) + "</b> " + t("(hora Colombia) · revisa cada 30 minutos", "(Colombia time) · checks every 30 minutes")
+    : t("El robot traerá las primeras noticias en su próxima vuelta (cada 30 minutos).", "The robot will bring the first stories on its next run (every 30 minutes).");
+}
+function pintarNoticias() {
+  const q = ($("#buscar").value || "").toLowerCase().trim();
+  const lista = (HOY.noticias || []).filter(n => !q || (n.titulo + " " + n.fuente).toLowerCase().includes(q));
+  $("#noticias").innerHTML = lista.length ? lista.map((n, i) => `<a class="nota-n ${vistas.has(n.enlace) ? "" : "nueva"}" style="animation-delay:${Math.min(i, 12) * 40}ms" href="${n.enlace}" target="_blank" rel="noopener"><small>${n.fuente || ""} · ${horaBog(n.fecha)}${vistas.has(n.enlace) ? "" : " · " + t("nueva", "new")}</small><h4>${n.titulo}</h4></a>`).join("")
+    : `<div class="vacio">${q ? t("No hay noticias con esa palabra.", "No stories with that word.") : t("Todavía no hay noticias guardadas. El robot de GitHub las trae cada 30 minutos.", "No stories saved yet. The GitHub robot brings them every 30 minutes.")}</div>`;
+}
+async function cargarHoy() {
+  estadoTxt = "cargando"; pintarEstado();
+  try {
+    const r = await fetch("data/hoy.json?t=" + Date.now(), { cache: "no-store" });
+    HOY = await r.json(); estadoTxt = "ok";
+  } catch (e) { estadoTxt = "error"; }
+  pintarEstado(); pintarNoticias();
+  setTimeout(() => { (HOY.noticias || []).forEach(n => vistas.add(n.enlace)); try { localStorage.setItem("planta-vistas", JSON.stringify([...vistas].slice(-300))); } catch (e) {} }, 4000);
+}
+$("#btnAct").onclick = cargarHoy;
+$("#buscar").oninput = pintarNoticias;
+document.addEventListener("visibilitychange", () => { if (!document.hidden) cargarHoy(); });
+
+/* ---------- Proceso ---------- */
+const RUTAS = {
+  seca: [
+    ["campo", "Cosecha de coco maduro", "Harvest mature coconuts", "Cocos de 11 a 12 meses, con la pulpa gruesa y dura. El coco biche da menos aceite.", "Nuts of 11 to 12 months, with thick hard meat. Immature nuts give less oil.", "11–12 meses", "11–12 months"],
+    ["descascarado", "Descascarado", "Dehusking", "Se quita la estopa (fibra) en la finca o en el patio de la planta. La estopa se vende aparte.", "The husk is removed at the farm or in the plant yard. The fibre is sold separately.", "estopa = fibra", "husk = coir"],
+    ["descascarado", "Partido y desagüe", "Splitting and draining", "Se parte la concha y se recoge el agua de coco limpia: también se vende.", "The shell is cracked and the coconut water collected cleanly: it sells too.", "agua aprovechable", "sellable water"],
+    ["rallado", "Desconchado y pelado de la testa", "Deshelling and paring", "Se saca la pulpa entera y se le quita la piel café (testa) para que el aceite salga claro.", "The meat is removed whole and the brown skin (testa) pared off so the oil comes out clear.", "aceite más claro", "clearer oil"],
+    ["rallado", "Lavado y rallado", "Washing and grating", "La pulpa se lava con agua potable y se ralla o desintegra en trozos finos.", "Meat is washed with potable water and grated or disintegrated finely.", "acero inoxidable", "stainless steel"],
+    ["copra", "Secado suave", "Gentle drying", "La pulpa rallada se seca rápido a 40–50 °C hasta quedar con 2 a 5 % de humedad.", "Grated meat is dried quickly at 40–50 °C down to 2–5% moisture.", "40–50 °C", "40–50 °C"],
+    ["prensa", "Prensado en frío", "Cold pressing", "Una prensa de tornillo (expeller) exprime el aceite sin calor alto.", "A screw press (expeller) squeezes out the oil without high heat.", "sin químicos", "no chemicals"],
+    ["aceite", "Sedimentación y filtración", "Settling and filtering", "El aceite reposa y pasa por filtro prensa hasta quedar transparente como el agua.", "The oil settles and goes through a filter press until it is water-clear.", "filtro prensa", "filter press"],
+    ["aceite", "Control de calidad y envasado", "Quality check and filling", "Se mide humedad, acidez y peróxidos; se envasa en vidrio o PET y se rotula según el INVIMA.", "Moisture, acidity and peroxides are checked; it is bottled in glass or PET and labelled per INVIMA.", "lote y vencimiento", "batch and expiry"]
+  ],
+  humeda: [
+    ["campo", "Coco maduro y fresco", "Fresh mature coconut", "Mismo inicio: coco maduro, descascarado, partido y pelado.", "Same start: mature coconut, dehusked, split and pared.", "", ""],
+    ["rallado", "Rallado fino", "Fine grating", "Ralladoras de motor de ½ HP procesan unos 100 cocos por hora cada una.", "½ HP grating machines handle about 100 nuts an hour each.", "100 cocos/h", "100 nuts/h"],
+    ["prensa", "Extracción de leche de coco", "Coconut milk extraction", "Un extractor de tornillo en acero inoxidable saca la leche de la pulpa rallada.", "A stainless screw extractor presses milk from the grated meat.", "150–200 cocos/h", "150–200 nuts/h"],
+    ["planta", "Separación del aceite", "Oil separation", "La leche se separa por centrífuga, o por fermentación natural, dejándola reposar en tanques.", "Milk is split by centrifuge, or by natural fermentation, left to settle in tanks.", "centrífuga", "centrifuge"],
+    ["aceite", "Secado del aceite", "Oil drying", "Se le quita la humedad que queda para que no se ponga rancio.", "Remaining moisture is removed so it does not go rancid.", "vida útil", "shelf life"],
+    ["aceite", "Filtrado y envasado", "Filtering and filling", "Filtro a presión con ayuda filtrante, control de calidad y envasado.", "Pressure filter with filter aid, quality control and bottling.", "aceite claro", "clear oil"]
+  ],
+  copra: [
+    ["campo", "Coco maduro", "Mature coconut", "Para copra sirve coco maduro; el inmaduro da menos y de peor calidad.", "Copra needs mature nuts; immature ones give lower, poorer yields.", "", ""],
+    ["copra", "Secado a copra", "Drying into copra", "La pulpa partida se seca al sol, en horno o secador de aire caliente hasta quedar dura.", "Split meat is dried by sun, kiln or hot-air dryer until hard.", "copra", "copra"],
+    ["prensa", "Picado y prensado", "Chopping and pressing", "La copra se pica y pasa por expeller de alta presión.", "Copra is chopped and fed to a high-pressure expeller.", "expeller", "expeller"],
+    ["aceite", "Aceite crudo + torta", "Crude oil + cake", "Sale aceite crudo para industria y torta de copra para alimento animal.", "Out come crude oil for industry and copra cake for animal feed.", "2 productos", "2 products"],
+    ["planta", "Refinación (fase 2)", "Refining (phase 2)", "Para vender RBD: neutralizar, blanquear y desodorizar en planta aparte.", "To sell RBD: neutralise, bleach and deodorise in a separate plant.", "RBD", "RBD"]
+  ]
+};
+let rutaActual = "seca";
+function pintarPasos() {
+  const usados = {};
+  $("#pasos").innerHTML = RUTAS[rutaActual].map((p, i) => {
+    usados[p[0]] = (usados[p[0]] || 0) + 1;
+    const f = fotoDe(p[0], usados[p[0]] - 1 + i);
+    return `<div class="paso" style="animation-delay:${i * 60}ms"><div class="ph" style="${f ? `background-image:url('${f.archivo}')` : ""}"><div class="n">${i + 1}</div></div><div class="cuerpo"><h4>${t(p[1], p[2])}</h4><p>${t(p[3], p[4])}</p>${p[5] ? `<span class="dato">${t(p[5], p[6])}</span>` : ""}</div></div>`;
+  }).join("");
+}
+document.querySelectorAll("#rutas button").forEach(b => b.onclick = () => {
+  rutaActual = b.dataset.r;
+  document.querySelectorAll("#rutas button").forEach(x => x.classList.toggle("on", x === b));
+  pintarPasos(); $("#pasos").scrollLeft = 0;
+});
+
+/* ---------- Maquinaria ---------- */
+const MAQ = [
+  ["Descascaradora de coco", "Coconut dehusker", "Quita la estopa; manual o mecánica.", "Removes the husk; manual or powered."],
+  ["Partidora y bandejas de desagüe", "Splitter and draining trays", "Abre el coco y recoge el agua limpia.", "Opens the nut and collects clean water."],
+  ["Desconchadora y peladora", "Deshelling and paring tools", "Saca la pulpa y le quita la testa.", "Removes meat and the brown testa."],
+  ["Lavadora de pulpa", "Meat washer", "Tanque o túnel en acero inoxidable con agua potable.", "Stainless tank or tunnel with potable water."],
+  ["Ralladora o desintegrador", "Grater or disintegrator", "Motor de ½ HP: unos 100 cocos por hora.", "½ HP motor: about 100 nuts per hour."],
+  ["Secador de bandejas o de lecho", "Tray or bed dryer", "Aire caliente a 40–50 °C; con biomasa de concha baja el costo.", "Hot air at 40–50 °C; shell-fired biomass cuts cost."],
+  ["Prensa de tornillo (expeller)", "Screw press (expeller)", "El corazón de la planta; en India hay de 100–120 kg por hora.", "The heart of the plant; Indian units run 100–120 kg per hour."],
+  ["Extractor de leche", "Milk extractor", "Para la ruta húmeda: tornillo de 2 HP en inoxidable.", "For the wet route: 2 HP stainless screw."],
+  ["Centrífuga", "Centrifuge", "Separa aceite de la leche en minutos en vez de horas.", "Splits oil from milk in minutes instead of hours."],
+  ["Tanques de sedimentación", "Settling tanks", "Acero inoxidable con válvula de fondo.", "Stainless steel with bottom valve."],
+  ["Filtro prensa", "Filter press", "Deja el aceite transparente.", "Makes the oil crystal clear."],
+  ["Envasadora y selladora", "Filler and sealer", "Semiautomática al inicio; etiquetadora aparte.", "Semi-automatic at first; separate labeller."],
+  ["Laboratorio básico", "Basic lab", "Balanza, estufa de humedad y material para acidez y peróxidos.", "Scale, moisture oven and kit for acidity and peroxides."],
+  ["Planta de agua y caldera", "Water plant and boiler", "Agua potable garantizada; caldera de biomasa opcional.", "Guaranteed potable water; optional biomass boiler."]
+];
+function pintarMaquinas() { $("#maquinas").innerHTML = MAQ.map(m => `<div class="maq reveal in"><b>${t(m[0], m[1])}</b><span>${t(m[2], m[3])}</span></div>`).join(""); }
+
+/* ---------- Plano ---------- */
+const ZONAS = {
+  recepcion: ["Recepción y patio", "Receiving and yard", "Báscula, registro de proveedor y lote, cocos bajo techo y sobre estibas. Aquí llegan las volquetas y se pesa lo que se compra.", "Weighbridge, supplier and batch records, coconuts under roof on pallets. Trucks arrive and purchases are weighed here."],
+  descascarado: ["Descascarado", "Dehusking", "Zona ruidosa y sucia: la estopa sale directo al área de subproductos, nunca pasa a la zona limpia.", "Noisy, dirty zone: husk goes straight to by-products and never enters the clean zone."],
+  lavado: ["Partido y lavado", "Splitting and washing", "Frontera entre lo sucio y lo limpio: el agua de coco se recoge aquí y la pulpa se lava con agua potable.", "Border between dirty and clean: coconut water is collected here and meat washed with potable water."],
+  rallado: ["Pelado, rallado y secado", "Paring, grating and drying", "Personal con dotación completa, lavamanos de pedal, pisos lavables y sanitarios con desnivel hacia el sifón.", "Staff in full gear, pedal hand-wash, washable floors sloping to the drain."],
+  prensa: ["Prensado y filtración", "Pressing and filtration", "Prensas, tanques y filtro prensa en acero inoxidable. Ventilación para sacar el calor.", "Presses, tanks and filter press in stainless steel. Ventilation to remove heat."],
+  envasado: ["Envasado y rotulado", "Filling and labelling", "El área más limpia: acceso restringido, envases desinfectados, lote y fecha de vencimiento en cada botella.", "The cleanest area: restricted access, sanitised bottles, batch and expiry on every bottle."],
+  lab: ["Laboratorio", "Lab", "Muestra de cada lote: humedad, acidez y peróxidos. Contramuestras guardadas hasta el vencimiento.", "Sample from every batch: moisture, acidity, peroxides. Retained samples kept until expiry."],
+  bodega: ["Bodega de producto terminado", "Finished goods store", "Fresca y seca. Ojo: el aceite de coco se derrite a 24 °C; en la costa va líquido y eso es normal.", "Cool and dry. Note: coconut oil melts at 24 °C; on the coast it stays liquid and that is normal."],
+  subproductos: ["Subproductos", "By-products", "Estopa, concha y torta se guardan lejos de la zona limpia. La concha puede alimentar el secador o la caldera.", "Husk, shell and cake are kept away from the clean zone. Shells can fuel the dryer or boiler."],
+  servicios: ["Servicios", "Services", "Vestieres con casilleros, baños separados de la producción, caldera y cuarto eléctrico.", "Lockers, toilets separate from production, boiler and electrical room."]
+};
+let zonaActual = "recepcion";
+function pintarZona(z) { zonaActual = z; const d = ZONAS[z]; $("#zonaInfo").innerHTML = `<b style="font-size:1.1rem">${t(d[0], d[1])}</b><p style="color:var(--gris);margin-top:4px">${t(d[2], d[3])}</p>`; }
+document.querySelectorAll(".zona").forEach(el => el.onclick = () => pintarZona(el.dataset.z));
+
+/* ---------- Calculadora ---------- */
+const SMMLV = 1750905, FACTOR = 1.52; // salario mínimo 2026 (Decreto 1469 de 2025) y factor prestacional aproximado
+const PRESETS = {
+  micro: { cocos: 500, cxl: 18, precioCoco: 1500, precioL: 45000, subCoco: 200, operarios: 4, envL: 3500, serv: 1500000, adm: 15, dias: 24, inversion: 120000000 },
+  pyme: { cocos: 2000, cxl: 12, precioCoco: 1500, precioL: 38000, subCoco: 250, operarios: 9, envL: 3500, serv: 4500000, adm: 15, dias: 24, inversion: 450000000 },
+  mediana: { cocos: 6000, cxl: 11, precioCoco: 1400, precioL: 30000, subCoco: 250, operarios: 18, envL: 3000, serv: 11000000, adm: 15, dias: 26, inversion: 1200000000 }
+};
+let V = { ...PRESETS.pyme };
+const CAMPOS = [
+  ["cocos", "Cocos procesados al día", "Coconuts processed per day", 200, 12000, 100, v => NUM(v), "", ""],
+  ["cxl", "Cocos para sacar 1 litro", "Coconuts per litre of oil", 8, 25, 1, v => NUM(v), "Ruta seca 10–12; ruta húmeda artesanal 17–20 (DOST: 500 cocos → 25–30 L)", "Dry route 10–12; artisanal wet route 17–20 (DOST: 500 nuts → 25–30 L)"],
+  ["precioCoco", "Precio del coco puesto en planta", "Coconut price delivered", 500, 4000, 50, v => COP(v), "Negócialo con los productores; en Bogotá el kilo mayorista llegó a $5.440 (jul 2026)", "Negotiate with growers; Bogotá wholesale reached COP 5,440/kg (Jul 2026)"],
+  ["precioL", "Precio de venta del litro (al por mayor)", "Wholesale price per litre", 20000, 120000, 1000, v => COP(v), "Al público medio litro de virgen va de $47.000 a $64.000; al por mayor y en volumen se vende bastante más barato", "Retail half-litre of virgin oil goes for COP 47,000–64,000; wholesale and in volume it sells for much less"],
+  ["subCoco", "Subproductos vendidos por coco", "By-product sales per coconut", 0, 1000, 25, v => COP(v), "Agua, estopa, concha, torta o harina de coco", "Water, husk, shell, cake or coconut flour"],
+  ["operarios", "Personas en nómina", "People on payroll", 2, 40, 1, v => NUM(v), "Salario mínimo 2026 × 1,52 de prestaciones aprox.", "2026 minimum wage × approx. 1.52 for benefits"],
+  ["envL", "Envase y etiqueta por litro", "Bottle and label per litre", 0, 12000, 250, v => COP(v), "", ""],
+  ["serv", "Energía, gas, agua y mantenimiento al mes", "Power, gas, water and upkeep per month", 300000, 30000000, 100000, v => COP(v), "", ""],
+  ["adm", "Administración, ventas y transporte (% de las ventas)", "Admin, sales and transport (% of sales)", 0, 40, 1, v => v + " %", "Fletes, vendedores, contador, publicidad, comisiones", "Freight, sales staff, accountant, advertising, commissions"],
+  ["dias", "Días de trabajo al mes", "Working days per month", 15, 30, 1, v => NUM(v), "", ""],
+  ["inversion", "Inversión total (máquinas, obra, capital)", "Total investment (machines, building, capital)", 30000000, 3000000000, 10000000, v => COP(v), "", ""]
+];
+function pintarCampos() {
+  $("#campos").innerHTML = CAMPOS.map(([k, es, en, min, max, step, f, aes, aen]) =>
+    `<div class="campo"><label for="c-${k}">${t(es, en)}<output id="o-${k}">${f(V[k])}</output></label><input type="range" id="c-${k}" min="${min}" max="${max}" step="${step}" value="${V[k]}">${aes ? `<div class="ayuda">${t(aes, aen)}</div>` : ""}</div>`).join("");
+  CAMPOS.forEach(([k, , , , , , f]) => { $("#c-" + k).oninput = e => { V[k] = +e.target.value; $("#o-" + k).textContent = f(V[k]); calcular(); }; });
+  calcular();
+}
+function calcular() {
+  const cocosMes = V.cocos * V.dias;
+  const litros = cocosMes / V.cxl;
+  const ventas = litros * V.precioL, subs = cocosMes * V.subCoco;
+  const cCocos = cocosMes * V.precioCoco, nomina = V.operarios * SMMLV * FACTOR, env = litros * V.envL, serv = V.serv, adm = (ventas + subs) * V.adm / 100;
+  const util = ventas + subs - cCocos - nomina - env - serv - adm;
+  const margen = (ventas + subs) ? util / (ventas + subs) : 0;
+  $("#rLitros").textContent = NUM(litros) + " L";
+  $("#rVentas").textContent = COP(ventas); $("#rSubs").textContent = COP(subs);
+  $("#rCocos").textContent = "−" + COP(cCocos); $("#rNomina").textContent = "−" + COP(nomina);
+  $("#rEnv").textContent = "−" + COP(env); $("#rServ").textContent = "−" + COP(serv); $("#rAdm").textContent = "−" + COP(adm);
+  $("#rUtil").textContent = (util < 0 ? "−" : "") + COP(Math.abs(util));
+  $("#rUtil").style.color = util < 0 ? "#f0a48f" : "";
+  $("#rBarra").style.width = Math.max(0, Math.min(100, margen * 100)) + "%";
+  $("#rMargen").textContent = t("Margen operativo: ", "Operating margin: ") + (margen * 100).toFixed(1) + " %. " + t("Costo del coco por litro: ", "Coconut cost per litre: ") + COP(V.cxl * V.precioCoco);
+  $("#rPay").textContent = util > 0 ? (V.inversion / util).toFixed(1) + t(" meses", " months") : t("no se recupera así", "not with these numbers");
+}
+document.querySelectorAll("#presets button").forEach(b => b.onclick = () => {
+  V = { ...PRESETS[b.dataset.p] };
+  document.querySelectorAll("#presets button").forEach(x => x.classList.toggle("on", x === b));
+  pintarCampos();
+});
+
+/* ---------- Subproductos ---------- */
+const SUBS = [
+  ["campo", "Agua de coco", "Coconut water", "Se recoge limpia al partir el coco: bebida o vinagre.", "Collected cleanly when splitting: drink or vinegar."],
+  ["descascarado", "Estopa y fibra", "Husk and coir", "Fibra para colchones, cuerdas y sustrato para viveros.", "Fibre for mattresses, rope and nursery substrate."],
+  ["subproductos", "Concha", "Shell", "Combustible para el secador, o carbón activado.", "Fuel for the dryer, or activated charcoal."],
+  ["rallado", "Torta y harina de coco", "Cake and coconut flour", "Lo que sale de la prensa: harina sin gluten o alimento animal.", "What comes out of the press: gluten-free flour or animal feed."],
+  ["aceite", "Cosméticos", "Cosmetics", "Jabones, cremas y aceite para el cabello con el mismo aceite virgen.", "Soaps, creams and hair oil from the same virgin oil."]
+];
+function pintarSubs() {
+  $("#subs").innerHTML = SUBS.map((s, i) => { const f = fotoDe(s[0], i); return `<div class="sub reveal in"><div class="ph" style="${f ? `background-image:url('${f.archivo}')` : ""}"></div><div class="t"><b>${t(s[1], s[2])}</b><span>${t(s[3], s[4])}</span></div></div>`; }).join("");
+}
+
+/* ---------- Hoja de ruta ---------- */
+const HITOS = [
+  ["Mes 1", "Month 1", "Asegurar el coco", "Secure the coconuts", "Cartas de intención con productores de la Costanera o Urabá: cuántos cocos por semana, a qué precio y en qué temporadas.", "Letters of intent with growers on the coast or in Urabá: how many nuts per week, at what price, in which seasons."],
+  ["Mes 1–2", "Month 1–2", "Escoger producto y ruta", "Choose product and route", "Aceite virgen por ruta seca para arrancar; probar con un lote piloto y llevar muestras a clientes.", "Virgin oil by the dry route to start; run a pilot batch and take samples to customers."],
+  ["Mes 2", "Month 2", "Crear la empresa", "Set up the company", "Cámara de Comercio, RUT, cuenta bancaria y solicitud de marca ante la SIC.", "Chamber of Commerce, tax ID, bank account and trademark filing with the SIC."],
+  ["Mes 2–3", "Month 2–3", "Lote y diseño de la planta", "Site and plant design", "Uso de suelo, agua potable, energía trifásica y plano con flujo sucio → limpio.", "Land-use permit, potable water, three-phase power and a dirty → clean flow plan."],
+  ["Mes 3", "Month 3", "Financiación", "Financing", "Plan de negocio, cotizaciones de maquinaria y crédito o convocatorias para agroindustria.", "Business plan, machinery quotes and loans or agro-industry grant calls."],
+  ["Mes 3–6", "Month 3–6", "Obra y compra de equipos", "Building and equipment", "Adecuación con pisos y paredes sanitarias; importación de prensa, filtro y secador.", "Sanitary floors and walls; importing press, filter and dryer."],
+  ["Mes 6", "Month 6", "Montaje y pruebas", "Installation and trials", "Instalación, capacitación en BPM y lotes de prueba con análisis de laboratorio.", "Installation, GMP training and trial batches with lab tests."],
+  ["Mes 6–8", "Month 6–8", "Permisos sanitarios", "Sanitary approvals", "Concepto sanitario, vertimientos y trámite ante el INVIMA.", "Sanitary inspection, wastewater permit and INVIMA filing."],
+  ["Mes 8", "Month 8", "Primera botella", "First bottle", "Etiqueta aprobada, catálogo digital y venta por WhatsApp, tiendas naturistas y distribuidores.", "Approved label, digital catalogue and sales via WhatsApp, health shops and distributors."]
+];
+function pintarHitos() { $("#hitos").innerHTML = HITOS.map(h => `<div class="hito reveal in"><span class="mes">${t(h[0], h[1])}</span><b>${t(h[2], h[3])}</b><p>${t(h[4], h[5])}</p></div>`).join(""); }
+
+/* ---------- Pie ---------- */
+function pintarHora() { $("#horaCol").textContent = t("Hora Colombia: ", "Colombia time: ") + new Date().toLocaleString(L === "en" ? "en-US" : "es-CO", { timeZone: "America/Bogota", dateStyle: "medium", timeStyle: "short" }); }
+setInterval(pintarHora, 30000);
+$("#btnCompartir").onclick = async () => {
+  const url = "https://planta-aceite-coco.netlify.app/";
+  const txt = t("Cómo montar una planta de aceite de coco en Colombia, paso a paso", "How to set up a coconut oil plant in Colombia, step by step");
+  if (navigator.share) { try { await navigator.share({ title: document.title, text: txt, url }); } catch (e) {} }
+  else location.href = "https://wa.me/?text=" + encodeURIComponent(txt + " " + url);
+};
+
+/* ---------- Arranque ---------- */
+aplicarIdioma();
+cargarFotos();
+cargarHoy();
+if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+</script>
+</body>
+</html>
