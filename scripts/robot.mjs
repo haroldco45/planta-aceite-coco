@@ -106,6 +106,9 @@ const BASURA = /chanel|tipo de cambio|exchange rate|crypto|token|gauff|coco jone
 const VIOLENCIA = /asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient|sicari|explosiv|secuestr|amenaz|extorsi|desplaz|confinami|herid|cadáver|crimen|clan del golfo|elecci|candidat|fútbol|partido|clima en|pronóstico|motocicleta|robo|hurto|recuperan|policial|draga|corraleja|bomberos|accidente/i;
 const DEPORTE = /fútbol|futbol|\bcf\b|\bud\b|\bliga\b|\bgol\b|goles|rival|partido|jornada|entrenador|selección|\bcopa\b|oviedo|segunda parte|primera parte|campeonato|torneo|concierto|cantante|reguetón|película|serie\b/i;
 const MEDIOS_ESPANA = /el día de córdoba|diario córdoba|cordópolis|tinta amarilla|interempresas|\babc\b|el país|20minutos|la vanguardia|el mundo\b|\bmarca\b|\bas\b|europa press|el confidencial|okdiario|la razón \(es\)|el español|heraldo de aragón|la voz de|diario de sevilla|huelva|málaga|cadena ser|cope\b|onda cero/i;
+const ECONOMIA = /econom|pobreza|minería|minero|ordenamiento|\bpot\b|vía|vial|obras por impuestos|inversi|regalías|comercio|comerciantes|negocio|formaliz|ingresos|desarrollo|sena\b|capacitaci|innovaci|seguridad alimentaria/i;
+const SUCESOS = /cuatrillizos|fuga|presos|detenid|cárcel|juegos departamentales|indeportes|rayo|incendio|inundaci|emergencia|tragedia|clima|lluvias|aguacero/i;
+const EXTRANJERO = /venezuel|paria|ecuador|perú|brasil|méxico|india|filipinas|indonesia|sri lanka|vietnam|tailandia|españa|china/i;
 const BAJO_CAUCA = /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i;
 const VECINOS = /córdoba|montería|sahagún|montelíbano|planeta rica|lorica|moñitos|urabá|apartadó|turbo|necoclí|arboletes|sucre|sincelejo|tolú|coveñas|morrosquillo/i;
 const AGRO = /agro|campo|campesin|cultiv|siembr|cosech|productiv|productor|emprend|empresa|empleo|planta|industria|reconversi|sustituci|asociaci|cooperativ|cacao|arroz|maíz|ñame|plátano|yuca|ganad|pesca|feria|mercado|exporta/i;
@@ -115,10 +118,10 @@ const MEDIOS_CO = /el tiempo|el colombiano|el heraldo|el universal|el meridiano|
 function clasificar(n) {
   const t = n.titulo, tf = n.titulo + " " + n.fuente;
   if (!t || BASURA.test(t) || DEPORTE.test(t) || MEDIOS_ESPANA.test(n.fuente)) return null;
-  if (BAJO_CAUCA.test(tf) && !VIOLENCIA.test(t)) return "region";
-  if (VECINOS.test(t) && AGRO.test(t) && !VIOLENCIA.test(t)) return "region";
+  if (BAJO_CAUCA.test(tf) && (AGRO.test(t) || ECONOMIA.test(t)) && !VIOLENCIA.test(t) && !SUCESOS.test(t)) return "region";
+  if (VECINOS.test(t) && AGRO.test(t) && !VIOLENCIA.test(t) && !SUCESOS.test(t) && !EXTRANJERO.test(t)) return "region";
   if (COCO.test(t) || (n.grupo === "colombia" && AGRO.test(t))) {
-    const esCo = COLOMBIA.test(t) || (n.idioma === "es" && MEDIOS_CO.test(n.fuente));
+    const esCo = !EXTRANJERO.test(t) && (COLOMBIA.test(t) || (n.idioma === "es" && MEDIOS_CO.test(n.fuente)));
     if (esCo && (COCO.test(t) || /coco|aceite|agroindustri|transformaci/i.test(t)) && !VIOLENCIA.test(t)) return "colombia";
     if (COCO.test(t) && !esCo) return "mundo";
   }
