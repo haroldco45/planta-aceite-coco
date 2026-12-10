@@ -14,6 +14,9 @@ const BUSQUEDAS = [
   { q: "cocoteros OR \"palma de coco\" OR Fedecoco OR \"cadena del coco\" Colombia", idioma: "es", grupo: "colombia" },
   { q: "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia", idioma: "es", grupo: "colombia" },
   { q: "agroindustria Colombia planta transformación campesinos asociación", idioma: "es", grupo: "colombia" },
+  { q: "\"Puerto Libertador\" coco OR Asoagro OR \"aceite de coco\"", idioma: "es", grupo: "colombia" },
+  { q: "Aceluz OR \"San Bernardo del Viento\" coco aceite", idioma: "es", grupo: "colombia" },
+  { q: "\"Puerto Libertador\" OR \"San José de Uré\" OR Montelíbano productores asociación", idioma: "es", grupo: "region" },
   // Regional: Bajo Cauca antioqueño y vecinos
   { q: "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"", idioma: "es", grupo: "region" },
   { q: "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta", idioma: "es", grupo: "region" },
@@ -110,9 +113,9 @@ const ECONOMIA = /econom|pobreza|minería|minero|ordenamiento|\bpot\b|vía|vial|
 const SUCESOS = /cuatrillizos|fuga|presos|detenid|cárcel|juegos departamentales|indeportes|rayo|descarga eléctrica|incendio|inundaci|emergencia|tragedia|clima|lluvias|aguacero/i;
 const EXTRANJERO = /venezuel|paria|ecuador|perú|brasil|méxico|india|filipinas|indonesia|sri lanka|vietnam|tailandia|españa|china/i;
 const BAJO_CAUCA = /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i;
-const VECINOS = /córdoba|montería|sahagún|montelíbano|planeta rica|lorica|moñitos|urabá|apartadó|turbo|necoclí|arboletes|sucre|sincelejo|tolú|coveñas|morrosquillo/i;
+const VECINOS = /córdoba|montería|puerto libertador|san josé de uré|ayapel|san bernardo del viento|sahagún|montelíbano|planeta rica|lorica|moñitos|urabá|apartadó|turbo|necoclí|arboletes|sucre|sincelejo|tolú|coveñas|morrosquillo/i;
 const AGRO = /agro|campo|campesin|cultiv|siembr|cosech|productiv|productor|emprend|empresa|empleo|planta|industria|reconversi|sustituci|asociaci|cooperativ|cacao|arroz|maíz|ñame|plátano|yuca|ganad|pesca|feria|mercado|exporta/i;
-const COLOMBIA = /colombia|colombian|antioquia|urabá|\bsucre\b|bolívar|cartagena|barranquilla|santa marta|magdalena|guajira|nariño|tumaco|\bcauca\b|chocó|valle del cauca|buenaventura|pacífico colombiano|san andrés|providencia|guapi|\bcesar\b|atlántico|montería|sincelejo|medellín|bogotá|fedecoco|invima|sena\b|ica\b|agrosavia|minagricultura/i;
+const COLOMBIA = /colombia|colombian|antioquia|urabá|\bsucre\b|bolívar|cartagena|barranquilla|santa marta|magdalena|guajira|nariño|tumaco|\bcauca\b|chocó|valle del cauca|buenaventura|pacífico colombiano|san andrés|providencia|guapi|\bcesar\b|atlántico|montería|sincelejo|medellín|bogotá|fedecoco|asoagro|aceluz|invima|sena\b|ica\b|agrosavia|minagricultura/i;
 const MEDIOS_CO = /el tiempo|el colombiano|el heraldo|el universal|el meridiano|la razón|semana|portafolio|la república|el espectador|caracol|rcn|blu radio|agronegocios|contexto ganadero|teleantioquia|telecaribe|diario del sur|el pilón|hoy diario del magdalena|chicanoticias|la chiva|valora analitik|infobae.*colombia|minuto30|q'hubo|vanguardia|el nuevo siglo|pulzo|canal 1|teleamiga|noticias rcn|noticias caracol|cm&|la opinión|el informador|zona cero|proclama|90 minutos|alerta|larazon\.co/i;
 
 function clasificar(n) {
