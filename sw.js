@@ -1,4 +1,4 @@
-const CACHE = "planta-aceite-coco-v5";
+const CACHE = "planta-aceite-coco-v6";
 const BASE = ["./", "index.html", "manifest.webmanifest", "img/icon-192.png", "img/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE))); self.skipWaiting(); });
 self.addEventListener("activate", e => {

@@ -608,12 +608,13 @@ footer .btns{justify-content:center;margin:18px 0}
     <div class="docGrupo" id="docGrupo"></div>
 
     <h3 class="plSub reveal"><span class="es">Planillas digitales</span><span class="en">Digital logs</span></h3>
-    <p class="lead es">Escoge una planilla, llénala y guárdala. Se queda guardada en este celular, se puede bajar en Excel (CSV), imprimir el formato en blanco o mandar el registro por WhatsApp. Si un valor se sale del límite, la app avisa.</p>
-    <p class="lead en">Pick a log, fill it in and save it. It stays on this phone and can be downloaded as Excel (CSV), printed as a blank form or sent by WhatsApp. If a value is out of range, the app warns you.</p>
+    <p class="lead es">Hay dos juegos: las de producción y BPM, y las administrativas (órdenes, compras, inventario, costos, pagos, pedidos, cartera, caja menor, personal, indicadores y actas). Escoge una planilla, llénala y guárdala. Se queda guardada en este celular, se puede bajar en Excel (CSV), imprimir el formato en blanco o mandar el registro por WhatsApp. Si un valor se sale del límite, la app avisa.</p>
+    <p class="lead en">There are two sets: production and GMP, and administrative (orders, purchasing, inventory, costs, payments, sales orders, receivables, petty cash, staff, indicators and minutes). Pick a log, fill it in and save it. It stays on this phone and can be downloaded as Excel (CSV), printed as a blank form or sent by WhatsApp. If a value is out of range, the app warns you.</p>
     <div class="caja" style="margin-top:16px">
       <div class="campo"><label for="plantaNombre"><span class="es">Nombre de la planta (sale en los formatos)</span><span class="en">Plant name (printed on the forms)</span></label>
         <input id="plantaNombre" class="inp" placeholder="Planta de Aceite de Coco · Caucasia"></div>
     </div>
+    <div class="rutas filtros" id="plTabs"><button data-g="bpm" class="on"><span class="es">Producción y BPM</span><span class="en">Production and GMP</span></button><button data-g="adm"><span class="es">Administrativas</span><span class="en">Administrative</span></button></div>
     <div class="planillas" id="planillas"></div>
     <div class="formBox" id="formBox"></div>
   </div>
@@ -1189,6 +1190,22 @@ const DOCS = [
     ["Plan de retiro de producto", "Product recall plan", "Cómo recoger un lote del mercado si sale malo. Se ensaya una vez al año.", "How to pull a batch from the market if it fails. Drilled once a year.", "Anual", "Yearly", "BPM"],
     ["Listado de proveedores", "Supplier list", "Productores de coco y de insumos, con su evaluación.", "Coconut and input suppliers, with their evaluation.", "Semestral", "Every 6 months", "BPM"]
   ]},
+  { g: ["Administración y finanzas", "Admin and finance"], items: [
+    ["Organigrama y manual de funciones", "Org chart and job descriptions", "Quién manda a quién y qué hace cada cargo: gerente, jefe de producción, calidad, bodega, operarios, ventas.", "Who reports to whom and what each role does: manager, production head, quality, store, operators, sales.", "Al cambiar", "On change", "Gestión"],
+    ["Listado maestro de documentos", "Master document list", "Todos los formatos con su código, versión y fecha. Así nadie llena un formato viejo.", "Every form with its code, version and date, so nobody fills in an old form.", "Al cambiar", "On change", "Control documental"],
+    ["Procedimientos de operación (POE)", "Standard operating procedures", "Paso a paso escrito de cada proceso: recepción, secado, prensado, filtrado, envasado.", "Written step by step for each process: receiving, drying, pressing, filtering, filling.", "Al cambiar", "On change", "BPM"],
+    ["Órdenes de producción", "Production orders", "Qué se va a producir, cuánto, para qué pedido y para cuándo.", "What to produce, how much, for which order and by when.", "Cada lote", "Each batch", "Gestión", "orden"],
+    ["Compras e inventarios", "Purchasing and inventory", "Requisiciones, órdenes de compra y kárdex de materia prima, insumos y producto terminado.", "Requisitions, purchase orders and stock cards for raw materials, inputs and finished goods.", "Diario", "Daily", "Gestión", "kardex"],
+    ["Costos por lote", "Batch costing", "Cuánto costó producir cada litro y qué margen dejó.", "What each litre cost to make and the margin left.", "Cada lote", "Each batch", "Gestión", "costos"],
+    ["Contratos con productores de coco", "Coconut grower contracts", "Cantidad por semana, precio, calidad mínima, forma y plazo de pago.", "Weekly quantity, price, minimum quality, payment method and terms.", "Por temporada", "Per season", "Código Civil y de Comercio", "pagos"],
+    ["Facturación electrónica", "E-invoicing", "Toda venta con factura electrónica validada por la DIAN.", "Every sale with an e-invoice validated by DIAN.", "Cada venta", "Each sale", "DIAN"],
+    ["Contratos de trabajo y nómina electrónica", "Employment contracts and e-payroll", "Contrato escrito de cada trabajador y nómina electrónica reportada a la DIAN.", "Written contract for each worker and e-payroll reported to DIAN.", "Mensual", "Monthly", "CST · DIAN", "asistencia"],
+    ["Reglamento interno de trabajo", "Internal work rules", "Horarios, permisos, faltas y sanciones. Obligatorio según el número de trabajadores.", "Hours, leave, misconduct and sanctions. Mandatory depending on headcount.", "Al cambiar", "On change", "CST art. 104-105"],
+    ["Contabilidad y estados financieros", "Accounting and financial statements", "Libros, balance, estado de resultados y declaraciones tributarias.", "Books, balance sheet, income statement and tax returns.", "Mensual y anual", "Monthly and yearly", "Ley 1314/2009"],
+    ["Presupuesto y flujo de caja", "Budget and cash flow", "Cuánta plata entra y sale cada mes, para no quedarse sin con qué comprar coco.", "Money in and out each month, so you never run out of cash for coconuts.", "Mensual", "Monthly", "Gestión", "caja"],
+    ["Actas de reunión y asamblea", "Meeting and assembly minutes", "Comités de producción y calidad; asambleas si la planta es una asociación o cooperativa.", "Production and quality committees; assemblies if the plant is an association or co-op.", "Cada reunión", "Each meeting", "Estatutos", "acta"],
+    ["Indicadores de gestión", "Performance indicators", "Rendimiento, rechazo de coco, costo por litro, ventas y quejas, mes a mes.", "Yield, coconut rejection, cost per litre, sales and complaints, month by month.", "Mensual", "Monthly", "Gestión", "indicadores"]
+  ]},
   { g: ["Seguridad y salud en el trabajo", "Occupational safety"], items: [
     ["Sistema de gestión SG-SST", "OSH management system", "Política, matriz de peligros, plan de emergencias y reporte de accidentes.", "Policy, hazard matrix, emergency plan and accident reporting.", "Anual", "Yearly", "Decreto 1072/2015 · Res. 0312/2019"],
     ["Entrega de elementos de protección", "PPE delivery", "Guantes, botas, protección auditiva para la descascaradora y la prensa.", "Gloves, boots, hearing protection for the dehusker and press.", "Cada entrega", "Each delivery", "SG-SST"],
@@ -1263,11 +1280,91 @@ const PLANILLAS = {
   mantenimiento: { cod: "FT-MT-01", tema: "prensa", nom: ["Mantenimiento", "Maintenance"], campos: [
     ["fecha", "Fecha", "Date", "d"], ["equipo", "Equipo", "Equipment", "s", ["Descascaradora", "Ralladora", "Secador", "Prensa", "Extractor de leche", "Centrífuga", "Filtro prensa", "Envasadora", "Balanza", "Termómetro"]],
     ["tipo", "Tipo", "Type", "s", ["Preventivo", "Correctivo", "Calibración"]], ["desc", "Qué se hizo", "What was done", "t"], ["resp", "Responsable", "In charge", "t"], ["prox", "Próximo mantenimiento", "Next service", "d"]] },
+  orden: { g: "adm", cod: "AD-OP-01", tema: "planta", nom: ["Orden de producción", "Production order"], campos: [
+    ["num", "Número", "Number", "t", "num:OP"], ["fecha", "Fecha", "Date", "d"], ["producto", "Producto", "Product", "s", ["Aceite de coco virgen", "Coco deshidratado", "Harina de coco", "Aceite crudo"]],
+    ["litros", "Cantidad a producir (L o kg)", "Quantity (L or kg)", "n"], ["cxl", "Cocos por litro o kg", "Coconuts per L or kg", "n"],
+    ["cocos", "Cocos necesarios", "Coconuts needed", "c", v => (+v.litros && +v.cxl) ? NUM(+v.litros * +v.cxl) : "–"],
+    ["pedido", "Pedido o cliente", "Order or customer", "t"], ["entrega", "Fecha de entrega", "Delivery date", "d", "vacio"], ["autorizo", "Autorizó", "Authorised by", "t"]] },
+  requisicion: { g: "adm", cod: "AD-RQ-01", tema: "descascarado", nom: ["Requisición de materiales", "Material requisition"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["area", "Área que pide", "Requesting area", "s", ["Producción", "Calidad", "Envasado", "Bodega", "Mantenimiento", "Administración"]],
+    ["material", "Material", "Material", "s", ["Cocos", "Envases", "Tapas", "Etiquetas", "Cajas", "Desinfectante", "Ayuda filtrante", "Gas o combustible", "Repuestos", "Dotación", "Otro"]],
+    ["cant", "Cantidad", "Quantity", "n"], ["unidad", "Unidad", "Unit", "s", ["Unidades", "Kg", "Litros", "Cajas", "Galones"]],
+    ["op", "Orden de producción", "Production order", "t"], ["solicito", "Solicitó", "Requested by", "t"], ["autorizo", "Autorizó", "Authorised by", "t"]] },
+  compra: { g: "adm", cod: "AD-OC-01", tema: "planta", nom: ["Orden de compra", "Purchase order"], campos: [
+    ["num", "Número", "Number", "t", "num:OC"], ["fecha", "Fecha", "Date", "d"], ["proveedor", "Proveedor", "Supplier", "t"], ["nit", "NIT o cédula", "Tax ID", "t"],
+    ["item", "Producto o servicio", "Item", "t"], ["cant", "Cantidad", "Quantity", "n"], ["vu", "Valor unitario ($)", "Unit price", "n"],
+    ["iva", "IVA (%)", "VAT (%)", "s", ["0", "5", "19"]],
+    ["sub", "Subtotal", "Subtotal", "c", v => COP((+v.cant || 0) * (+v.vu || 0))],
+    ["total", "Total con IVA", "Total with VAT", "c", v => COP((+v.cant || 0) * (+v.vu || 0) * (1 + (+v.iva || 0) / 100))],
+    ["pago", "Forma de pago", "Payment", "s", ["Contado", "Crédito 15 días", "Crédito 30 días", "Anticipo"]], ["autorizo", "Autorizó", "Authorised by", "t"]] },
+  kardex: { g: "adm", cod: "AD-IN-01", tema: "aceite", nom: ["Kárdex de inventario", "Stock card"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["bodega", "Bodega", "Store", "s", ["Materia prima", "Insumos y empaques", "Producto terminado", "Subproductos"]],
+    ["producto", "Producto", "Item", "t"], ["mov", "Movimiento", "Movement", "s", ["Entrada", "Salida", "Ajuste +", "Ajuste −"]],
+    ["cant", "Cantidad", "Quantity", "n"], ["unidad", "Unidad", "Unit", "s", ["Unidades", "Kg", "Litros", "Cajas"]], ["soporte", "Documento soporte", "Supporting document", "t"],
+    ["saldo", "Saldo del producto", "Item balance", "c", v => { const p = (v.producto || "").trim().toLowerCase(); if (!p) return "–"; const sg = m => /Salida|−/.test(m) ? -1 : 1; const prev = leerReg("kardex").filter(r => (r.producto || "").trim().toLowerCase() === p).reduce((a, r) => a + sg(r.mov) * (+r.cant || 0), 0); return NUM(prev + sg(v.mov) * (+v.cant || 0)); }],
+    ["resp", "Responsable", "In charge", "t"]],
+    revisar: v => { const sd = PLANILLAS.kardex.campos.find(c => c[0] === "saldo")[4](v); return /^-/.test(sd.replace(/[^\d-]/g, "")) ? t("El saldo queda negativo: revisa el conteo o las entradas.", "Balance goes negative: check the count or receipts.") : ""; } },
+  costos: { g: "adm", cod: "AD-CO-01", tema: "prensa", nom: ["Costo por lote", "Batch cost"], campos: [
+    ["lote", "Lote", "Batch", "t", "auto"], ["litros", "Litros producidos", "Litres produced", "n"], ["ccocos", "Cocos ($)", "Coconuts", "n"], ["cflete", "Flete ($)", "Freight", "n"],
+    ["cmo", "Mano de obra ($)", "Labour", "n"], ["cenv", "Envases y etiquetas ($)", "Packaging", "n"], ["cener", "Energía y gas ($)", "Power and gas", "n"], ["cotros", "Otros ($)", "Other", "n"],
+    ["ctotal", "Costo total", "Total cost", "c", v => COP(["ccocos", "cflete", "cmo", "cenv", "cener", "cotros"].reduce((a, k) => a + (+v[k] || 0), 0))],
+    ["clitro", "Costo por litro", "Cost per litre", "c", v => { const tt = ["ccocos", "cflete", "cmo", "cenv", "cener", "cotros"].reduce((a, k) => a + (+v[k] || 0), 0); return +v.litros ? COP(tt / +v.litros) : "–"; }],
+    ["pventa", "Precio de venta por litro ($)", "Selling price per litre", "n"],
+    ["margen", "Margen", "Margin", "c", v => { const tt = ["ccocos", "cflete", "cmo", "cenv", "cener", "cotros"].reduce((a, k) => a + (+v[k] || 0), 0); const cl = +v.litros ? tt / +v.litros : 0; return (+v.pventa && cl) ? (((+v.pventa - cl) / +v.pventa) * 100).toFixed(1) + " %" : "–"; }]],
+    revisar: v => /^-/.test(PLANILLAS.costos.campos.find(c => c[0] === "margen")[4](v)) ? t("Este lote da pérdida: el costo por litro es mayor que el precio de venta.", "This batch loses money: cost per litre exceeds the selling price.") : "" },
+  pagos: { g: "adm", cod: "AD-PG-01", tema: "campo", nom: ["Pago a productores de coco", "Coconut grower payment"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["proveedor", "Productor", "Grower", "t"], ["cedula", "Cédula o NIT", "ID", "t"], ["vereda", "Vereda y municipio", "Village and town", "t"],
+    ["cocos", "Cocos aceptados", "Coconuts accepted", "n"], ["precio", "Precio por coco ($)", "Price per coconut", "n"], ["desc", "Anticipos o descuentos ($)", "Advances or deductions", "n"],
+    ["pagar", "Valor a pagar", "Amount to pay", "c", v => COP((+v.cocos || 0) * (+v.precio || 0) - (+v.desc || 0))],
+    ["medio", "Medio de pago", "Payment method", "s", ["Efectivo", "Transferencia", "Nequi o Daviplata"]], ["pago", "Pagó", "Paid by", "t"]] },
+  pedido: { g: "adm", cod: "AD-PD-01", tema: "aceite", nom: ["Pedido de cliente", "Customer order"], campos: [
+    ["num", "Número", "Number", "t", "num:PD"], ["fecha", "Fecha", "Date", "d"], ["cliente", "Cliente", "Customer", "t"], ["nit", "NIT o cédula", "Tax ID", "t"], ["tel", "Teléfono", "Phone", "t"],
+    ["municipio", "Municipio", "Town", "t"], ["pres", "Presentación", "Size", "s", ["200 ml", "250 ml", "500 ml", "1 L", "Galón", "Granel"]],
+    ["unid", "Unidades", "Units", "n"], ["vu", "Precio unitario ($)", "Unit price", "n"], ["total", "Total", "Total", "c", v => COP((+v.unid || 0) * (+v.vu || 0))],
+    ["entrega", "Fecha de entrega", "Delivery date", "d", "vacio"], ["vendedor", "Vendedor", "Salesperson", "t"]] },
+  cartera: { g: "adm", cod: "AD-CC-01", tema: "aceite", nom: ["Cartera por cobrar", "Accounts receivable"], campos: [
+    ["cliente", "Cliente", "Customer", "t"], ["factura", "Factura", "Invoice", "t"], ["ffact", "Fecha de la factura", "Invoice date", "d"], ["valor", "Valor de la factura ($)", "Invoice amount", "n"],
+    ["abonos", "Abonos ($)", "Payments received", "n"], ["saldo", "Saldo", "Balance", "c", v => COP((+v.valor || 0) - (+v.abonos || 0))],
+    ["dias", "Días desde la factura", "Days since invoice", "c", v => v.ffact ? Math.max(0, Math.floor((new Date(hoyBog()) - new Date(v.ffact)) / 864e5)) : "–"],
+    ["estado", "Estado", "Status", "c", v => { const sd = (+v.valor || 0) - (+v.abonos || 0); const d = v.ffact ? Math.floor((new Date(hoyBog()) - new Date(v.ffact)) / 864e5) : 0; return sd <= 0 ? t("Pagada", "Paid") : d > 60 ? t("Vencida +60 días", "Overdue 60+ days") : d > 30 ? t("Vencida +30 días", "Overdue 30+ days") : t("Al día", "Current"); }]],
+    revisar: v => { const sd = (+v.valor || 0) - (+v.abonos || 0); const d = v.ffact ? Math.floor((new Date(hoyBog()) - new Date(v.ffact)) / 864e5) : 0; return sd > 0 && d > 30 ? t("Factura con más de 30 días sin pagar: llamar al cliente.", "Invoice unpaid for over 30 days: call the customer.") : ""; } },
+  caja: { g: "adm", cod: "AD-CM-01", tema: "planta", nom: ["Caja menor", "Petty cash"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["concepto", "Concepto", "Concept", "s", ["Transporte", "Papelería", "Aseo", "Ferretería", "Alimentación", "Mensajería", "Otro"]],
+    ["detalle", "Detalle", "Details", "t"], ["benef", "Beneficiario", "Payee", "t"], ["valor", "Valor ($)", "Amount", "n"],
+    ["soporte", "Soporte", "Receipt", "s", ["Factura", "Recibo", "Sin soporte"]], ["autorizo", "Autorizó", "Authorised by", "t"]],
+    revisar: v => v.soporte === "Sin soporte" ? t("Gasto sin soporte: pedir recibo firmado para la contabilidad.", "Expense without receipt: get a signed receipt for accounting.") : "" },
+  asistencia: { g: "adm", cod: "AD-TH-02", tema: "campo", nom: ["Asistencia y horas", "Attendance and hours"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["trab", "Trabajador", "Worker", "t"], ["cargo", "Cargo", "Role", "s", ["Operario", "Supervisor", "Calidad", "Bodega", "Conductor", "Ventas", "Administrativo"]],
+    ["entra", "Hora de entrada", "Clock in", "h"], ["sale", "Hora de salida", "Clock out", "h", "vacio"], ["almuerzo", "Minutos de almuerzo", "Lunch minutes", "n"],
+    ["horas", "Horas trabajadas", "Hours worked", "c", v => { if (!v.entra || !v.sale) return "–"; const [a, b] = v.entra.split(":").map(Number), [c, d] = v.sale.split(":").map(Number); let m = (c * 60 + d) - (a * 60 + b) - (+v.almuerzo || 0); if (m < 0) m += 1440; return (m / 60).toFixed(2); }],
+    ["novedad", "Novedad", "Note", "s", ["Ninguna", "Permiso", "Incapacidad", "Llegada tarde", "Ausencia", "Vacaciones"]]] },
+  programa: { g: "adm", cod: "AD-PR-01", tema: "rallado", nom: ["Programación semanal", "Weekly schedule"], campos: [
+    ["semana", "Semana del (lunes)", "Week of (Monday)", "d"], ["dia", "Día", "Day", "s", ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"]],
+    ["turno", "Turno", "Shift", "s", ["Mañana", "Tarde", "Noche"]], ["op", "Orden de producción", "Production order", "t"],
+    ["cocos", "Cocos a procesar", "Coconuts to process", "n"], ["litros", "Litros esperados", "Expected litres", "n"], ["resp", "Responsable", "In charge", "t"]] },
+  evaluacion: { g: "adm", cod: "AD-EP-01", tema: "campo", nom: ["Evaluación de proveedores", "Supplier evaluation"], campos: [
+    ["proveedor", "Proveedor", "Supplier", "t"], ["periodo", "Periodo", "Period", "s", ["Enero–junio", "Julio–diciembre"]],
+    ["cal", "Calidad (1 a 5)", "Quality (1–5)", "n"], ["cumpl", "Cumplimiento (1 a 5)", "Reliability (1–5)", "n"], ["precio", "Precio (1 a 5)", "Price (1–5)", "n"], ["docs", "Papeles al día (1 a 5)", "Paperwork (1–5)", "n"],
+    ["punt", "Puntaje", "Score", "c", v => { const xs = ["cal", "cumpl", "precio", "docs"].map(k => +v[k]).filter(x => x); return xs.length ? (xs.reduce((a, b) => a + b, 0) / xs.length).toFixed(1) : "–"; }],
+    ["res", "Resultado", "Result", "c", v => { const xs = ["cal", "cumpl", "precio", "docs"].map(k => +v[k]).filter(x => x); if (!xs.length) return "–"; const m = xs.reduce((a, b) => a + b, 0) / xs.length; return m >= 4 ? t("Aprobado", "Approved") : m >= 3 ? t("Condicionado", "Conditional") : t("No aprobado", "Rejected"); }],
+    ["evaluo", "Evaluó", "Evaluated by", "t"]],
+    limites: { cal: [1, 5], cumpl: [1, 5], precio: [1, 5], docs: [1, 5] } },
+  indicadores: { g: "adm", cod: "AD-KPI-01", tema: "aceite", nom: ["Indicadores del mes", "Monthly indicators"], campos: [
+    ["mes", "Mes", "Month", "d"], ["comprados", "Cocos comprados", "Coconuts bought", "n"], ["rechazados", "Cocos rechazados", "Coconuts rejected", "n"],
+    ["procesados", "Cocos procesados", "Coconuts processed", "n"], ["litros", "Litros producidos", "Litres produced", "n"], ["vendidos", "Litros vendidos", "Litres sold", "n"],
+    ["ventas", "Ventas ($)", "Sales", "n"], ["costos", "Costos y gastos ($)", "Costs and expenses", "n"], ["quejas", "Quejas recibidas", "Complaints", "n"],
+    ["rend", "Cocos por litro", "Coconuts per litre", "c", v => +v.litros ? (+v.procesados / +v.litros).toFixed(1) : "–"],
+    ["rech", "Rechazo de coco", "Coconut rejection", "c", v => +v.comprados ? ((+v.rechazados / +v.comprados) * 100).toFixed(1) + " %" : "–"],
+    ["util", "Utilidad del mes", "Monthly profit", "c", v => COP((+v.ventas || 0) - (+v.costos || 0))]] },
+  acta: { g: "adm", cod: "AD-AC-01", tema: "planta", nom: ["Acta de reunión", "Meeting minutes"], campos: [
+    ["num", "Acta número", "Minutes no.", "t", "num:ACTA"], ["fecha", "Fecha", "Date", "d"], ["tipo", "Tipo de reunión", "Meeting type", "s", ["Comité de producción", "Comité de calidad", "Junta directiva", "Asamblea de asociados"]],
+    ["asist", "Asistentes", "Attendees", "t"], ["temas", "Temas tratados", "Topics", "t"], ["decis", "Decisiones", "Decisions", "t"], ["tareas", "Tareas, responsables y fechas", "Tasks, owners and dates", "t"]] },
   quejas: { cod: "FT-CO-02", tema: "aceite", nom: ["Quejas y reclamos", "Complaints"], campos: [
     ["fecha", "Fecha", "Date", "d"], ["cliente", "Cliente", "Customer", "t"], ["lote", "Lote", "Batch", "t"],
     ["motivo", "Motivo", "Reason", "s", ["Olor rancio", "Color o turbidez", "Envase dañado", "Etiqueta", "Entrega", "Otro"]], ["detalle", "Detalle", "Details", "t"], ["accion", "Acción tomada", "Action taken", "t"]] }
 };
-let plActual = null;
+let plActual = null, plGrupo = "bpm";
+document.querySelectorAll("#plTabs button").forEach(b => b.onclick = () => { plGrupo = b.dataset.g; plActual = null; $("#formBox").innerHTML = ""; pintarPlanillas(); });
 const hoyBog = () => new Date().toLocaleDateString("sv-SE", { timeZone: "America/Bogota" });
 const horaBogC = () => new Date().toLocaleTimeString("es-CO", { timeZone: "America/Bogota", hour: "2-digit", minute: "2-digit", hour12: false });
 function leerReg(k) { try { return JSON.parse(localStorage.getItem("planta-pl-" + k) || "[]"); } catch (e) { return []; } }
@@ -1276,6 +1373,11 @@ function loteNuevo() {
   const d = hoyBog().replace(/-/g, "");
   const n = leerReg("produccion").filter(r => (r.lote || "").includes(d)).length + 1;
   return `AC-${d}-${String(n).padStart(2, "0")}`;
+}
+function numNuevo(k, pref) {
+  const d = hoyBog().replace(/-/g, "");
+  const n = leerReg(k).filter(r => Object.values(r).some(x => typeof x === "string" && x.startsWith(`${pref}-${d}`))).length + 1;
+  return `${pref}-${d}-${String(n).padStart(2, "0")}`;
 }
 function fueraDe(k, campo, val) {
   const lim = (PLANILLAS[k].limites || {})[campo];
@@ -1287,7 +1389,8 @@ function nombrePlanta() { try { return localStorage.getItem("planta-nombre") || 
 
 function pintarPlanillas() {
   $("#plantaNombre").value = nombrePlanta();
-  $("#planillas").innerHTML = Object.entries(PLANILLAS).map(([k, p], i) => {
+  document.querySelectorAll("#plTabs button").forEach(b => b.classList.toggle("on", b.dataset.g === plGrupo));
+  $("#planillas").innerHTML = Object.entries(PLANILLAS).filter(([, p]) => (p.g || "bpm") === plGrupo).map(([k, p], i) => {
     const f = fotoDe(p.tema, i); const n = leerReg(k).length;
     return `<button class="pll ${k === plActual ? "on" : ""}" data-k="${k}"><div class="ph" style="${f ? `background-image:url('${f.archivo}')` : ""}"></div><small>${p.cod}</small><b>${t(p.nom[0], p.nom[1])}</b><em>${n} ${t(n === 1 ? "registro guardado" : "registros guardados", n === 1 ? "saved record" : "saved records")}</em></button>`;
   }).join("");
@@ -1312,6 +1415,7 @@ function refrescarForm(k) {
 }
 function abrirPlanilla(k, mover) {
   plActual = k; const p = PLANILLAS[k];
+  if ((p.g || "bpm") !== plGrupo) { plGrupo = p.g || "bpm"; pintarPlanillas(); return abrirPlanilla(k, mover); }
   document.querySelectorAll(".pll").forEach(b => b.classList.toggle("on", b.dataset.k === k));
   const campos = p.campos.map(c => {
     const [id, es, en, tipo, extra] = c; let input;
@@ -1319,7 +1423,8 @@ function abrirPlanilla(k, mover) {
     else if (tipo === "s") input = `<select class="inp" id="f-${id}">${extra.map(o => `<option>${o}</option>`).join("")}</select>`;
     else {
       const ty = tipo === "n" ? "number\" step=\"any\" inputmode=\"decimal" : tipo === "d" ? "date" : tipo === "h" ? "time" : "text";
-      const val = tipo === "d" && id !== "venc" && id !== "prox" ? hoyBog() : tipo === "h" ? horaBogC() : extra === "auto" ? (k === "produccion" ? loteNuevo() : (leerReg("produccion").slice(-1)[0] || {}).lote || "") : "";
+      const vacio = extra === "vacio" || id === "venc" || id === "prox";
+      const val = vacio ? "" : tipo === "d" ? hoyBog() : tipo === "h" ? horaBogC() : (typeof extra === "string" && extra.startsWith("num:")) ? numNuevo(k, extra.slice(4)) : extra === "auto" ? (k === "produccion" ? loteNuevo() : (leerReg("produccion").slice(-1)[0] || {}).lote || "") : "";
       input = `<input class="inp" id="f-${id}" type="${ty}" value="${val}">`;
     }
     return `<div><label for="f-${id}">${t(es, en)}</label>${input}</div>`;
@@ -1342,6 +1447,8 @@ function abrirPlanilla(k, mover) {
     al.textContent = ok ? t("Registro guardado en este celular.", "Record saved on this phone.") : t("No se pudo guardar en este navegador. Usa Enviar por WhatsApp.", "Could not save in this browser. Use Send via WhatsApp.");
     pintarTabla(k); const n = document.querySelector(`.pll[data-k="${k}"] em`); if (n) n.textContent = `${arr.length} ${t(arr.length === 1 ? "registro guardado" : "registros guardados", arr.length === 1 ? "saved record" : "saved records")}`;
     if (k === "produccion") $("#f-lote").value = loteNuevo();
+    p.campos.forEach(c => { if (typeof c[4] === "string" && c[4].startsWith("num:")) $("#f-" + c[0]).value = numNuevo(k, c[4].slice(4)); });
+    refrescarForm(k);
   };
   $("#fWa").onclick = () => {
     const v = valoresForm(k); p.campos.forEach(c => { if (c[3] === "c") v[c[0]] = c[4](v); });
