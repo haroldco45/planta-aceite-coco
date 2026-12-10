@@ -1,6 +1,7 @@
 {
   "v": 4,
-  "fecha": "2026-12-10T02:46:06.016Z",
+  "curadas": true,
+  "fecha": "2026-12-10T10:40:00.000Z",
   "fotos": [
     {
       "titulo": "File:Making Coconut Oil, Pam Island.jpg",
@@ -13,46 +14,7 @@
       "licencia": "CC BY-SA 4.0",
       "descripcion": "The villagers have a business making and selling extra virgin coconut oil at Kampung Saukabu, Pam Island, Raja Ampat, West Papua.  Here two ladies prepare the c",
       "archivo": "img/fotos/planta-1.jpg",
-      "tema": "aceite"
-    },
-    {
-      "titulo": "File:Pet shampoo virgin coconut oil Gliricidia sepium4.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pet_shampoo_virgin_coconut_oil_Gliricidia_sepium4.jpg/1920px-Pet_shampoo_virgin_coconut_oil_Gliricidia_sepium4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Pet_shampoo_virgin_coconut_oil_Gliricidia_sepium4.jpg",
-      "ancho": 2950,
-      "alto": 2323,
-      "mime": "image/jpeg",
-      "autor": "Wikimedia Commons",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "",
-      "archivo": "img/fotos/planta-2.jpg",
-      "tema": "aceite"
-    },
-    {
-      "titulo": "File:Coconut oil making Seychelles.jpg",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Coconut_oil_making_Seychelles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_oil_making_Seychelles.jpg",
-      "ancho": 1615,
-      "alto": 1035,
-      "mime": "image/jpeg",
-      "autor": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
-      "licencia": "Public domain",
-      "descripcion": "Traditional bullock-powered coconut oil mill. Dried coconuts are crushed and oil is squeezed out.",
-      "archivo": "img/fotos/planta-3.jpg",
-      "tema": "aceite"
-    },
-    {
-      "titulo": "File:Coconut kept to dry for making oil.JPG",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Coconut_kept_to_dry_for_making_oil.JPG/1920px-Coconut_kept_to_dry_for_making_oil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_kept_to_dry_for_making_oil.JPG",
-      "ancho": 4000,
-      "alto": 3000,
-      "mime": "image/jpeg",
-      "autor": "Vaikoovery",
-      "licencia": "CC BY 3.0",
-      "descripcion": "Coconut kept to dry for making oil",
-      "archivo": "img/fotos/planta-4.jpg",
-      "tema": "aceite"
+      "tema": "descascarado"
     },
     {
       "titulo": "File:Coconut tree from Kerala.jpg",
@@ -65,7 +27,7 @@
       "licencia": "CC BY-SA 2.0",
       "descripcion": "Traditional areas of coconut cultivation in India are the states of Kerala, Tamil Nadu, Karnataka, Goa, Andhra Pradesh, Orissa, West Bengal, Pondicherry, Mahara",
       "archivo": "img/fotos/planta-5.jpg",
-      "tema": "planta"
+      "tema": "campo"
     },
     {
       "titulo": "File:Copra crop basilan.JPG",
@@ -78,19 +40,6 @@
       "licencia": "Public domain",
       "descripcion": "photo of a coconut (copra)processing plant in Basilan",
       "archivo": "img/fotos/planta-6.jpg",
-      "tema": "planta"
-    },
-    {
-      "titulo": "File:Coconut Kingdom 02.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Coconut_Kingdom_02.jpg/1920px-Coconut_Kingdom_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_Kingdom_02.jpg",
-      "ancho": 4000,
-      "alto": 3000,
-      "mime": "image/jpeg",
-      "autor": "STW932",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "Coconut Kingdom is a food processing factory in Wenchang, China owned by Chun Guang. The factory is also a tourist attraction.",
-      "archivo": "img/fotos/planta-7.jpg",
       "tema": "planta"
     },
     {
@@ -107,19 +56,6 @@
       "tema": "prensa"
     },
     {
-      "titulo": "File:Cold press oil expeller Machine (Chekku) 04.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cold_press_oil_expeller_Machine_%28Chekku%29_04.jpg/1920px-Cold_press_oil_expeller_Machine_%28Chekku%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Cold_press_oil_expeller_Machine_(Chekku)_04.jpg",
-      "ancho": 4032,
-      "alto": 3024,
-      "mime": "image/jpeg",
-      "autor": "Jugraj Singh Sehri",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "cold press oil expeller Machine (Chekku)",
-      "archivo": "img/fotos/planta-9.jpg",
-      "tema": "prensa"
-    },
-    {
       "titulo": "File:Copra full.JPG",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Copra_full.JPG/1920px-Copra_full.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "pagina": "https://commons.wikimedia.org/wiki/File:Copra_full.JPG",
@@ -130,7 +66,7 @@
       "licencia": "CC BY 2.5",
       "descripcion": "Rajesh Dangi, Jul 2007, Ulsoor Market, Bangalore \"Dry Copra\"",
       "archivo": "img/fotos/planta-10.jpg",
-      "tema": "copra"
+      "tema": "descascarado"
     },
     {
       "titulo": "File:Copra - coconut oil mill.JPG",
@@ -143,7 +79,7 @@
       "licencia": "Public domain",
       "descripcion": "Cocunut oil extracted from Copra i.e. dried Coconut",
       "archivo": "img/fotos/planta-11.jpg",
-      "tema": "copra"
+      "tema": "aceite"
     },
     {
       "titulo": "File:Coprah HivaOa 20061112.jpg",
@@ -156,19 +92,6 @@
       "licencia": "CC BY-SA 3.0",
       "descripcion": "Copra drying in the village of Hanaiapa, island of Hiva Oa, Marquesas Islands, French Polynesia",
       "archivo": "img/fotos/planta-12.jpg",
-      "tema": "copra"
-    },
-    {
-      "titulo": "File:Copra collection, Kami Memperkenalkan Maluku dan Irian Barat, p16.jpg",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Copra_collection%2C_Kami_Memperkenalkan_Maluku_dan_Irian_Barat%2C_p16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Copra_collection,_Kami_Memperkenalkan_Maluku_dan_Irian_Barat,_p16.jpg",
-      "ancho": 1254,
-      "alto": 1059,
-      "mime": "image/jpeg",
-      "autor": "Uncredited.",
-      "licencia": "Public domain",
-      "descripcion": "Copra collection, Kami Memperkenalkan Maluku dan Irian Barat, p16",
-      "archivo": "img/fotos/planta-13.jpg",
       "tema": "copra"
     },
     {
@@ -185,32 +108,6 @@
       "tema": "rallado"
     },
     {
-      "titulo": "File:Lime and Coconut Glazed Banana Bread slice on red plate.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Lime_and_Coconut_Glazed_Banana_Bread_slice_on_red_plate.jpg/1920px-Lime_and_Coconut_Glazed_Banana_Bread_slice_on_red_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Lime_and_Coconut_Glazed_Banana_Bread_slice_on_red_plate.jpg",
-      "ancho": 3888,
-      "alto": 2592,
-      "mime": "image/jpeg",
-      "autor": "Dean Beeler",
-      "licencia": "CC BY 2.0",
-      "descripcion": "Lime and Coconut Glazed Banana Bread slice.",
-      "archivo": "img/fotos/planta-15.jpg",
-      "tema": "rallado"
-    },
-    {
-      "titulo": "File:Coconut oil extractor and dehusking mills.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Coconut_oil_extractor_and_dehusking_mills.jpg/1920px-Coconut_oil_extractor_and_dehusking_mills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_oil_extractor_and_dehusking_mills.jpg",
-      "ancho": 2700,
-      "alto": 2490,
-      "mime": "image/jpeg",
-      "autor": "Victor Hugo Gomes",
-      "licencia": "Public domain",
-      "descripcion": "Coconut Oil Extractor",
-      "archivo": "img/fotos/planta-16.jpg",
-      "tema": "descascarado"
-    },
-    {
       "titulo": "File:Coconut husk covering(പോള)൧.jpg",
       "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/39/Coconut_husk_covering%28%E0%B4%AA%E0%B5%8B%E0%B4%B3%29%E0%B5%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_husk_covering(%E0%B4%AA%E0%B5%8B%E0%B4%B3)%E0%B5%A7.jpg",
@@ -221,7 +118,7 @@
       "licencia": "CC BY-SA 3.0",
       "descripcion": "This media file is uploaded with India loves Wikipedia event.",
       "archivo": "img/fotos/planta-17.jpg",
-      "tema": "descascarado"
+      "tema": "subproductos"
     },
     {
       "titulo": "File:Coconut husk covering(പോള).jpg",
@@ -234,7 +131,7 @@
       "licencia": "CC BY-SA 3.0",
       "descripcion": "This media file is uploaded with India loves Wikipedia event.",
       "archivo": "img/fotos/planta-18.jpg",
-      "tema": "descascarado"
+      "tema": "subproductos"
     }
   ]
 }

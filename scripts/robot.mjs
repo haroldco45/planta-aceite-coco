@@ -143,7 +143,8 @@ console.log(`Noticias listas ${salida.actualizado}: ${salida.noticias.length}`);
 
 // ---------- Fotos reales (semanal, o la primera vez si hay fotos semilla) ----------
 const fotosPrev = existsSync("data/fotos.json") ? JSON.parse(readFileSync("data/fotos.json", "utf8")) : null;
-const viejas = !fotosPrev || fotosPrev.semilla || fotosPrev.v !== 4
+// Fotos revisadas a mano (curadas): el robot no las cambia salvo que se pida con FORZAR_FOTOS=1
+const viejas = (fotosPrev && fotosPrev.curadas && process.env.FORZAR_FOTOS !== "1") ? false : !fotosPrev || fotosPrev.semilla || fotosPrev.v !== 4
   || (Date.now() - new Date(fotosPrev.fecha).getTime()) > 7 * 864e5 || process.env.FORZAR_FOTOS === "1";
 if (viejas) {
   mkdirSync("img/fotos", { recursive: true });
