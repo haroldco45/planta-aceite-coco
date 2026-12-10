@@ -104,15 +104,17 @@ for (const b of BUSQUEDAS) {
 const COCO = /\bcocos?\b|cocoteros?|coconuts?|copra|aceite de coco|agua de coco|láuric/i;
 const BASURA = /chanel|tipo de cambio|exchange rate|crypto|token|gauff|coco jones|coco bandicoot|cóctel|cocktail|receta|recipe|cocaína|coca\b|cocodrilo/i;
 const VIOLENCIA = /asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient|sicari|explosiv|secuestr|amenaz|extorsi|desplaz|confinami|herid|cadáver|crimen|clan del golfo|elecci|candidat|fútbol|partido|clima en|pronóstico|motocicleta|robo|hurto|recuperan|policial|draga|corraleja|bomberos|accidente/i;
+const DEPORTE = /fútbol|futbol|\bcf\b|\bud\b|\bliga\b|\bgol\b|goles|rival|partido|jornada|entrenador|selección|\bcopa\b|oviedo|segunda parte|primera parte|campeonato|torneo|concierto|cantante|reguetón|película|serie\b/i;
+const MEDIOS_ESPANA = /el día de córdoba|diario córdoba|cordópolis|tinta amarilla|interempresas|\babc\b|el país|20minutos|la vanguardia|el mundo\b|\bmarca\b|\bas\b|europa press|el confidencial|okdiario|la razón \(es\)|el español|heraldo de aragón|la voz de|diario de sevilla|huelva|málaga|cadena ser|cope\b|onda cero/i;
 const BAJO_CAUCA = /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i;
 const VECINOS = /córdoba|montería|sahagún|montelíbano|planeta rica|lorica|moñitos|urabá|apartadó|turbo|necoclí|arboletes|sucre|sincelejo|tolú|coveñas|morrosquillo/i;
-const AGRO = /agro|campo|campesin|cultiv|siembr|cosech|productiv|productor|emprend|empresa|empleo|planta|industria|reconversi|sustituci|asociaci|cooperativ|coco|cacao|arroz|maíz|ñame|plátano|yuca|ganad|pesca|feria|mercado|exporta/i;
-const COLOMBIA = /colombia|colombian|antioquia|córdoba|urabá|sucre|bolívar|cartagena|barranquilla|santa marta|magdalena|guajira|nariño|tumaco|cauca|chocó|valle|buenaventura|san andrés|providencia|guapi|cesar|atlántico|montería|sincelejo|medellín|bogotá|fedecoco|invima|sena\b|ica\b|agrosavia|minagricultura/i;
+const AGRO = /agro|campo|campesin|cultiv|siembr|cosech|productiv|productor|emprend|empresa|empleo|planta|industria|reconversi|sustituci|asociaci|cooperativ|cacao|arroz|maíz|ñame|plátano|yuca|ganad|pesca|feria|mercado|exporta/i;
+const COLOMBIA = /colombia|colombian|antioquia|urabá|\bsucre\b|bolívar|cartagena|barranquilla|santa marta|magdalena|guajira|nariño|tumaco|\bcauca\b|chocó|valle del cauca|buenaventura|pacífico colombiano|san andrés|providencia|guapi|\bcesar\b|atlántico|montería|sincelejo|medellín|bogotá|fedecoco|invima|sena\b|ica\b|agrosavia|minagricultura/i;
 const MEDIOS_CO = /el tiempo|el colombiano|el heraldo|el universal|el meridiano|la razón|semana|portafolio|la república|el espectador|caracol|rcn|blu radio|agronegocios|contexto ganadero|teleantioquia|telecaribe|diario del sur|el pilón|hoy diario del magdalena|chicanoticias|la chiva|valora analitik|infobae.*colombia|minuto30|q'hubo|vanguardia|el nuevo siglo|pulzo|canal 1|teleamiga|noticias rcn|noticias caracol|cm&|la opinión|el informador|zona cero|proclama|90 minutos|alerta|larazon\.co/i;
 
 function clasificar(n) {
   const t = n.titulo, tf = n.titulo + " " + n.fuente;
-  if (!t || BASURA.test(t)) return null;
+  if (!t || BASURA.test(t) || DEPORTE.test(t) || MEDIOS_ESPANA.test(n.fuente)) return null;
   if (BAJO_CAUCA.test(tf) && !VIOLENCIA.test(t)) return "region";
   if (VECINOS.test(t) && AGRO.test(t) && !VIOLENCIA.test(t)) return "region";
   if (COCO.test(t) || (n.grupo === "colombia" && AGRO.test(t))) {
