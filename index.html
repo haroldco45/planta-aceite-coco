@@ -345,6 +345,33 @@ h2{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:900;margin-bottom:14px}
 .tabla th{background:var(--tierra);color:var(--oro);font-weight:700}
 .tabla td.mal{background:#fdeae5;color:#8c2f1d;font-weight:700}
 
+/* Equipos y herramientas */
+.eqResumen{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px}
+.eqResumen div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 14px}
+.eqResumen b{font:900 1.5rem Fraunces;color:var(--oro);margin-right:6px}
+.eqResumen span{font-size:.85rem;color:#e3d7bd}
+.eqEtapa{margin-top:18px;border-radius:var(--radio);overflow:hidden;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.eqHead{position:relative;min-height:170px;display:flex;align-items:flex-end;background:linear-gradient(135deg,#6b4a1f,#3a2a18);background-size:cover;background-position:center}
+.eqHead::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,10,.1),rgba(20,16,10,.92))}
+.eqHead div{position:relative;z-index:2;padding:18px 20px}
+.eqHead h3{font-size:1.6rem}
+.eqHead p{font-size:.92rem;color:#e3d7bd;margin-top:4px}
+.eqGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;padding:16px}
+.eq{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;cursor:pointer;transition:border-color .2s,background .2s;animation:entra .4s ease both}
+.eq:hover{border-color:rgba(242,198,92,.5)}
+.eq.on{background:rgba(242,198,92,.12);border-color:var(--oro)}
+.eq input{width:22px;height:22px;accent-color:var(--ambar);flex-shrink:0;margin-top:2px}
+.eq b{display:block;font-size:.98rem;color:#fff}
+.eq p{font-size:.85rem;color:#d9cdb5;margin-top:3px}
+.eq .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.eq .tags span{font:700 .68rem Inter;letter-spacing:.04em;padding:3px 7px;border-radius:6px;background:rgba(255,255,255,.1);color:#f3ead4}
+.eq .tags span.basico{background:var(--oro);color:var(--noche)}
+@media(max-width:700px){#eqTabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}#eqTabs::-webkit-scrollbar{display:none}#eqTabs button{flex-shrink:0}}
+.eqLista{margin-top:18px;background:var(--pulpa);color:var(--tinta);border-radius:var(--radio);padding:18px}
+.eqLista h3{font-size:1.3rem}
+.eqLista ol{margin:10px 0 0 20px;font-size:.92rem;columns:2 260px}
+.eqLista li{margin-bottom:4px;break-inside:avoid}
+
 /* Fuentes y pie */
 .fuentes{font-size:.88rem;color:var(--gris);columns:2 320px;column-gap:28px;margin-top:20px}
 .fuentes li{margin:0 0 8px 18px;break-inside:avoid}
@@ -365,6 +392,7 @@ footer .btns{justify-content:center;margin:18px 0}
     <a href="#puertolibertador">Puerto Libertador</a>
     <a href="#proceso"><span class="es">Proceso</span><span class="en">Process</span></a>
     <a href="#equipos"><span class="es">Maquinaria</span><span class="en">Machinery</span></a>
+    <a href="#herramientas"><span class="es">Equipos</span><span class="en">Equipment</span></a>
     <a href="#montaje"><span class="es">Montaje</span><span class="en">Layout</span></a>
     <a href="#normas"><span class="es">Normas</span><span class="en">Rules</span></a>
     <a href="#documentos"><span class="es">Documentos</span><span class="en">Documents</span></a>
@@ -531,6 +559,21 @@ footer .btns{justify-content:center;margin:18px 0}
 
     <h3 class="reveal" style="margin-top:44px;font-size:1.6rem"><span class="es">La lista de máquinas</span><span class="en">The machine list</span></h3>
     <div class="maquinas" id="maquinas"></div>
+  </div>
+</section>
+
+
+<!-- EQUIPOS Y HERRAMIENTAS -->
+<section class="oscuro" id="herramientas">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Equipos y herramientas</span><span class="en">Equipment and tools</span></div>
+    <h2 class="reveal"><span class="es">Todo lo que se usa en la industria del aceite de coco</span><span class="en">Everything used in the coconut oil industry</span></h2>
+    <p class="lead reveal es">Etapa por etapa: máquinas, herramientas de mano, instrumentos de laboratorio, servicios y seguridad. Marca lo que necesitas y manda la lista para pedir cotizaciones.</p>
+    <p class="lead reveal en">Stage by stage: machines, hand tools, lab instruments, utilities and safety. Tick what you need and send the list to request quotes.</p>
+    <div class="eqResumen" id="eqResumen"></div>
+    <div class="rutas" id="eqTabs"></div>
+    <div class="eqEtapa" id="eqEtapa"></div>
+    <div class="eqLista" id="eqLista"></div>
   </div>
 </section>
 
@@ -830,7 +873,7 @@ function aplicarIdioma() {
   document.documentElement.lang = L;
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
   $("#buscar").placeholder = t("Buscar en las noticias: precio, Córdoba, INVIMA…", "Search the news: price, Córdoba, INVIMA…");
-  pintarCinta(); pintarMunis(); pintarFases(); pintarPL(); pintarDocs(); pintarPlanillas(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
+  pintarCinta(); pintarMunis(); pintarFases(); pintarPL(); pintarDocs(); pintarPlanillas(); pintarEquipos(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
 }
 document.querySelectorAll(".lang button").forEach(b => b.onclick = () => { L = b.dataset.l; try { localStorage.setItem("planta-lang", L); } catch (e) {} aplicarIdioma(); });
 
@@ -888,7 +931,7 @@ async function cargarFotos() {
   try { robot = (await (await fetch("data/fotos.json?t=" + Date.now(), { cache: "no-store" })).json()).fotos || []; } catch (e) {}
   try { campo = (await (await fetch("data/campo.json", { cache: "no-store" })).json()).fotos || []; } catch (e) {}
   FOTOS = [...robot.filter(f => f.tema !== "campo"), ...campo, ...robot.filter(f => f.tema === "campo")];
-  ponerFotos(); pintarPlanillas(); pintarMunis(); pintarFases(); pintarPasos(); pintarSubs(); rotarHero();
+  ponerFotos(); pintarPlanillas(); pintarEquipos(); pintarMunis(); pintarFases(); pintarPasos(); pintarSubs(); rotarHero();
 }
 setInterval(rotarHero, 7000);
 
@@ -1491,6 +1534,116 @@ function imprimirFormato(k) {
     <div class="pie"><span>${t("Revisó", "Reviewed by")}: ____________________</span><span>${t("Aprobó", "Approved by")}: ____________________</span><span>Vibras Positivas HM</span></div>
     <script>window.onload=()=>window.print()<\/script></body></html>`);
   w.document.close();
+}
+
+
+/* ---------- Equipos y herramientas de la industria ---------- */
+// [nombre es, nombre en, para qué es, para qué en, tipo, nivel(b=básico, c=para crecer), rutas]
+const EQ = [
+  { id: "recepcion", tema: "campo", et: ["Recepción y patio", "Receiving and yard"], d: ["Donde llega y se guarda el coco antes de procesarlo.", "Where coconuts arrive and wait before processing."], items: [
+    ["Báscula de plataforma", "Platform scale", "Pesar cada compra de coco y cada despacho.", "Weigh every coconut purchase and dispatch.", "Equipo", "b", "todas"],
+    ["Estibas plásticas", "Plastic pallets", "Mantener el coco y los insumos lejos del piso.", "Keep coconuts and supplies off the floor.", "Herramienta", "b", "todas"],
+    ["Canastillas plásticas", "Plastic crates", "Mover coco pelado y pulpa entre áreas.", "Move pared coconuts and meat between areas.", "Herramienta", "b", "todas"],
+    ["Gato hidráulico para estibas", "Pallet jack", "Mover estibas cargadas sin esfuerzo.", "Move loaded pallets easily.", "Equipo", "c", "todas"]]},
+  { id: "descascarado", tema: "descascarado", et: ["Descascarado y partido", "Dehusking and splitting"], d: ["Quitar la estopa, abrir el coco y recoger el agua.", "Remove the husk, open the nut and collect the water."], items: [
+    ["Espeque o púa descascaradora", "Dehusking spike", "Barra con punta clavada en el piso para quitar la estopa a mano.", "Pointed bar fixed in the ground to strip husks by hand.", "Herramienta", "b", "todas"],
+    ["Descascaradora mecánica", "Mechanical dehusker", "Quita la estopa con rodillos de púas; reemplaza mucho trabajo manual.", "Strips husks with spiked rollers; replaces a lot of hand work.", "Equipo", "c", "todas"],
+    ["Machete y mazo", "Machete and mallet", "Partir el coco cuando no hay partidora.", "Split coconuts when there is no splitter.", "Herramienta", "b", "todas"],
+    ["Partidora de coco", "Coconut splitter", "Abre el coco por la mitad de forma pareja y segura.", "Splits coconuts evenly and safely.", "Equipo", "c", "todas"],
+    ["Bandejas y malla para el agua", "Water trays and mesh", "Recoger el agua de coco limpia y colarla.", "Collect and strain clean coconut water.", "Herramienta", "b", "todas"]]},
+  { id: "pelado", tema: "descascarado", et: ["Desconchado y pelado", "Deshelling and paring"], d: ["Sacar la pulpa de la concha y quitarle la piel café.", "Remove the meat from the shell and pare the brown skin."], items: [
+    ["Cuchillo desconchador", "Deshelling knife", "Hoja curva para separar la pulpa de la concha.", "Curved blade to separate meat from shell.", "Herramienta", "b", "todas"],
+    ["Desconchadora mecánica", "Deshelling machine", "Saca la pulpa entera mucho más rápido.", "Removes whole meat much faster.", "Equipo", "c", "seca húmeda"],
+    ["Peladora de testa", "Paring machine or knife", "Quita la piel café para que el aceite salga claro.", "Removes the brown testa so the oil comes out clear.", "Herramienta", "b", "seca húmeda"],
+    ["Mesas de acero inoxidable", "Stainless steel tables", "Superficie sanitaria para trabajar la pulpa.", "Sanitary surface for handling the meat.", "Equipo", "b", "todas"]]},
+  { id: "rallado", tema: "rallado", et: ["Lavado y rallado", "Washing and grating"], d: ["Lavar la pulpa con agua potable y triturarla fina.", "Wash the meat with potable water and grind it fine."], items: [
+    ["Tanque o lavadora de pulpa", "Meat washing tank", "Lavado con agua potable, con aspersores o por inmersión.", "Washing with potable water, by spray or immersion.", "Equipo", "b", "seca húmeda"],
+    ["Ralladora eléctrica", "Electric grater", "Ralla la pulpa; las de ½ HP hacen unos 100 cocos por hora.", "Grates the meat; ½ HP units do about 100 nuts per hour.", "Equipo", "b", "seca húmeda"],
+    ["Desintegrador o molino de martillos", "Disintegrator or hammer mill", "Tritura en volumen para plantas más grandes.", "High-volume grinding for larger plants.", "Equipo", "c", "seca húmeda"]]},
+  { id: "secado", tema: "copra", et: ["Secado", "Drying"], d: ["Bajar la humedad de la pulpa antes de prensar.", "Lower the meat's moisture before pressing."], items: [
+    ["Secador de bandejas", "Tray dryer", "Aire caliente a 40–50 °C para la ruta seca del aceite virgen.", "Hot air at 40–50 °C for the dry virgin oil route.", "Equipo", "b", "seca"],
+    ["Secador de lecho fluidizado o tambor", "Fluid-bed or drum dryer", "Seca más rápido y parejo en plantas medianas.", "Dries faster and more evenly in medium plants.", "Equipo", "c", "seca"],
+    ["Horno o secadero de copra", "Copra kiln or dryer", "Secado de la pulpa partida para aceite crudo.", "Dries split meat for crude oil.", "Equipo", "b", "copra"],
+    ["Medidor de humedad", "Moisture meter", "Saber cuándo la pulpa está lista para la prensa.", "Know when the meat is ready to press.", "Instrumento", "b", "seca copra"],
+    ["Termómetro digital", "Digital thermometer", "Controlar la temperatura del secador.", "Monitor dryer temperature.", "Instrumento", "b", "seca copra"]]},
+  { id: "extraccion", tema: "prensa", et: ["Extracción", "Extraction"], d: ["Sacar el aceite: prensando la pulpa seca o separándolo de la leche.", "Get the oil out: by pressing dry meat or separating it from the milk."], items: [
+    ["Prensa de tornillo (expeller)", "Screw press (expeller)", "El corazón de la ruta seca y de la copra.", "The heart of the dry and copra routes.", "Equipo", "b", "seca copra"],
+    ["Extractor de leche de tornillo", "Screw milk extractor", "Saca la leche de la pulpa rallada en la ruta húmeda.", "Presses milk from grated meat in the wet route.", "Equipo", "b", "húmeda"],
+    ["Centrífuga o separadora de discos", "Disc centrifuge", "Separa el aceite de la leche en minutos.", "Splits oil from milk in minutes.", "Equipo", "c", "húmeda"],
+    ["Tanques de fermentación", "Fermentation tanks", "Separación natural del aceite y el agua por reposo.", "Natural oil and water separation by settling.", "Equipo", "b", "húmeda"],
+    ["Marmita", "Steam kettle", "Calentar suave para terminar de separar o secar el aceite.", "Gentle heating to finish separating or drying the oil.", "Equipo", "c", "húmeda"]]},
+  { id: "clarificacion", tema: "aceite", et: ["Clarificación y almacenamiento", "Clarification and storage"], d: ["Dejar el aceite transparente y guardarlo sin que se dañe.", "Make the oil clear and store it without spoiling."], items: [
+    ["Tanques de sedimentación", "Settling tanks", "Fondo cónico y válvula para sacar los sólidos.", "Conical bottom and valve to drain solids.", "Equipo", "b", "todas"],
+    ["Filtro prensa de placas", "Plate filter press", "Deja el aceite transparente como el agua.", "Makes the oil water-clear.", "Equipo", "b", "todas"],
+    ["Filtro de cartucho o de bolsa", "Cartridge or bag filter", "Pulido final antes de envasar.", "Final polish before filling.", "Equipo", "c", "todas"],
+    ["Bomba sanitaria", "Sanitary pump", "Mover aceite entre tanques sin contaminarlo.", "Move oil between tanks without contamination.", "Equipo", "c", "todas"],
+    ["Tanque de almacenamiento en acero inoxidable", "Stainless storage tank", "Guardar el aceite tapado, lejos de la luz y el calor.", "Store oil covered, away from light and heat.", "Equipo", "b", "todas"]]},
+  { id: "envasado", tema: "aceite", et: ["Envasado y rotulado", "Filling and labelling"], d: ["Llenar, tapar, marcar el lote y etiquetar.", "Fill, cap, code the batch and label."], items: [
+    ["Llenadora volumétrica de pistón", "Piston volumetric filler", "Llena cada envase con la misma cantidad.", "Fills every container with the same amount.", "Equipo", "b", "todas"],
+    ["Tapadora", "Capper", "Cierra los envases parejo.", "Caps containers evenly.", "Equipo", "c", "todas"],
+    ["Selladora de inducción", "Induction sealer", "Sello de seguridad bajo la tapa.", "Tamper seal under the cap.", "Equipo", "c", "todas"],
+    ["Etiquetadora", "Labeller", "Pega la etiqueta derecha y rápido.", "Applies labels straight and fast.", "Equipo", "c", "todas"],
+    ["Codificadora de lote y vencimiento", "Batch and expiry coder", "Imprime lote y fecha en cada envase.", "Prints batch and date on every container.", "Equipo", "b", "todas"]]},
+  { id: "laboratorio", tema: "aceite", et: ["Laboratorio de calidad", "Quality lab"], d: ["Comprobar que cada lote cumple antes de venderlo.", "Check every batch passes before selling it."], items: [
+    ["Balanza analítica", "Analytical balance", "Pesar muestras con precisión.", "Weigh samples precisely.", "Instrumento", "b", "todas"],
+    ["Estufa de secado", "Drying oven", "Medir la humedad del aceite y de la pulpa.", "Measure moisture in oil and meat.", "Instrumento", "b", "todas"],
+    ["Material de titulación", "Titration kit", "Medir la acidez libre (ácidos grasos libres).", "Measure free fatty acids.", "Instrumento", "b", "todas"],
+    ["Kit de índice de peróxidos", "Peroxide value kit", "Saber si el aceite se está poniendo rancio.", "Tell whether the oil is turning rancid.", "Instrumento", "b", "todas"],
+    ["Refractómetro", "Refractometer", "Comprobar la pureza del aceite.", "Check the oil's purity.", "Instrumento", "c", "todas"],
+    ["Kit de cloro y pH", "Chlorine and pH kit", "Revisar el agua potable todos los días.", "Check potable water daily.", "Instrumento", "b", "todas"]]},
+  { id: "servicios", tema: "planta", et: ["Servicios de la planta", "Plant utilities"], d: ["Agua, energía y calor para que todo funcione.", "Water, power and heat to keep everything running."], items: [
+    ["Planta de tratamiento de agua", "Water treatment unit", "Filtro y clorador para garantizar agua potable.", "Filter and chlorinator to guarantee potable water.", "Equipo", "b", "todas"],
+    ["Tanque de agua potable", "Potable water tank", "Reserva para no parar si falla el acueducto.", "Reserve so work goes on if the mains fail.", "Equipo", "b", "todas"],
+    ["Caldera o quemador de biomasa", "Biomass boiler or burner", "Calor para el secador usando la concha del coco.", "Heat for the dryer using coconut shells.", "Equipo", "c", "seca copra"],
+    ["Tablero eléctrico trifásico", "Three-phase panel", "Las máquinas grandes lo necesitan.", "Large machines need it.", "Equipo", "b", "todas"],
+    ["Compresor de aire", "Air compressor", "Para el filtro prensa y la limpieza.", "For the filter press and cleaning.", "Equipo", "c", "todas"],
+    ["Trampa de grasas", "Grease trap", "Retener el aceite antes de que salga al vertimiento.", "Catch oil before it reaches the wastewater outlet.", "Equipo", "b", "todas"]]},
+  { id: "limpieza", tema: "rallado", et: ["Limpieza, higiene y seguridad", "Cleaning, hygiene and safety"], d: ["Lo que piden las BPM y la seguridad en el trabajo.", "What GMP and workplace safety require."], items: [
+    ["Hidrolavadora", "Pressure washer", "Lavar pisos, paredes y equipos.", "Wash floors, walls and equipment.", "Equipo", "c", "todas"],
+    ["Implementos de aseo por colores", "Colour-coded cleaning kit", "Escobas, cepillos y baldes separados por zona.", "Brooms, brushes and buckets kept by zone.", "Herramienta", "b", "todas"],
+    ["Lavamanos de pedal y pediluvio", "Pedal sink and footbath", "Higiene al entrar a la zona limpia.", "Hygiene when entering the clean zone.", "Equipo", "b", "todas"],
+    ["Dotación del manipulador", "Food handler outfit", "Uniforme claro, cofia, tapabocas y botas.", "Light uniform, hairnet, mask and boots.", "Seguridad", "b", "todas"],
+    ["Protección auditiva y guantes anticorte", "Ear protection and cut gloves", "Para descascaradora, partidora y prensa.", "For the dehusker, splitter and press.", "Seguridad", "b", "todas"],
+    ["Extintores y botiquín", "Extinguishers and first aid kit", "Exigidos por bomberos y por el SG-SST.", "Required by the fire department and OSH.", "Seguridad", "b", "todas"]]},
+  { id: "subproductos", tema: "subproductos", et: ["Subproductos", "By-products"], d: ["Sacarle plata a la estopa, la concha y la torta.", "Make money from husk, shell and cake."], items: [
+    ["Desfibradora de estopa", "Husk decorticator", "Saca la fibra para cuerdas, colchones y sustratos.", "Extracts fibre for rope, mattresses and substrates.", "Equipo", "c", "todas"],
+    ["Horno de carbón de concha", "Shell charcoal kiln", "Convierte la concha en carbón.", "Turns shells into charcoal.", "Equipo", "c", "todas"],
+    ["Molino para torta", "Cake mill", "Hace harina de coco o alimento animal.", "Makes coconut flour or animal feed.", "Equipo", "c", "seca copra"],
+    ["Prensa enfardadora", "Baling press", "Compacta la fibra para venderla.", "Bales fibre for sale.", "Equipo", "c", "todas"]]}
+];
+let eqTab = 0, eqSel = new Set();
+try { eqSel = new Set(JSON.parse(localStorage.getItem("planta-eq") || "[]")); } catch (e) {}
+const eqGuardar = () => { try { localStorage.setItem("planta-eq", JSON.stringify([...eqSel])); } catch (e) {} };
+const eqClave = (e, i) => `${e.id}:${i}`;
+const RUTA_TXT = { todas: ["Todas las rutas", "All routes"], seca: ["Ruta seca", "Dry route"], "húmeda": ["Ruta húmeda", "Wet route"], copra: ["Copra", "Copra"] };
+const TIPO_EN = { Equipo: "Equipment", Herramienta: "Tool", Instrumento: "Instrument", Seguridad: "Safety" };
+function pintarEquipos() {
+  const total = EQ.reduce((a, e) => a + e.items.length, 0), basicos = EQ.reduce((a, e) => a + e.items.filter(x => x[5] === "b").length, 0);
+  $("#eqResumen").innerHTML = `<div><b>${EQ.length}</b><span>${t("etapas", "stages")}</span></div><div><b>${total}</b><span>${t("equipos y herramientas", "items")}</span></div><div><b>${basicos}</b><span>${t("básicos para arrancar", "basics to start")}</span></div>`;
+  $("#eqTabs").innerHTML = EQ.map((e, i) => `<button data-i="${i}" class="${i === eqTab ? "on" : ""}">${t(e.et[0], e.et[1])}</button>`).join("");
+  document.querySelectorAll("#eqTabs button").forEach(b => b.onclick = () => { eqTab = +b.dataset.i; pintarEquipos(); });
+  const act = document.querySelector("#eqTabs button.on"); if (act && act.scrollIntoView && innerWidth <= 700) act.scrollIntoView({ block: "nearest", inline: "center" });
+  const e = EQ[eqTab], f = fotoDe(e.tema, eqTab);
+  $("#eqEtapa").innerHTML = `<div class="eqHead" style="${f ? `background-image:url('${f.archivo}')` : ""}"><div><h3>${t(e.et[0], e.et[1])}</h3><p>${t(e.d[0], e.d[1])}</p></div></div>
+    <div class="eqGrid">${e.items.map((x, i) => { const k = eqClave(e, i), on = eqSel.has(k);
+      const rutas = x[6] === "todas" ? [t(...RUTA_TXT.todas)] : x[6].split(" ").map(r => t(...RUTA_TXT[r]));
+      return `<label class="eq ${on ? "on" : ""}" style="animation-delay:${i * 35}ms"><input type="checkbox" data-k="${k}" ${on ? "checked" : ""}><div><b>${t(x[0], x[1])}</b><p>${t(x[2], x[3])}</p><div class="tags"><span class="${x[5] === "b" ? "basico" : ""}">${x[5] === "b" ? t("Básico", "Basic") : t("Para crecer", "To grow")}</span><span>${t(x[4], TIPO_EN[x[4]])}</span>${rutas.map(r => `<span>${r}</span>`).join("")}</div></div></label>`; }).join("")}</div>`;
+  document.querySelectorAll("#eqEtapa input").forEach(c => c.onchange = () => { c.checked ? eqSel.add(c.dataset.k) : eqSel.delete(c.dataset.k); eqGuardar(); c.closest(".eq").classList.toggle("on", c.checked); pintarEqLista(); });
+  pintarEqLista();
+}
+function eqElegidos() { const out = []; EQ.forEach(e => e.items.forEach((x, i) => { if (eqSel.has(eqClave(e, i))) out.push([t(e.et[0], e.et[1]), t(x[0], x[1])]); })); return out; }
+function pintarEqLista() {
+  const l = eqElegidos();
+  $("#eqLista").innerHTML = `<h3>${t("Mi lista para cotizar", "My quote list")} (${l.length})</h3>` + (l.length
+    ? `<ol>${l.map(x => `<li>${x[1]} <span style="color:var(--gris);font-size:.8rem">· ${x[0]}</span></li>`).join("")}</ol>
+       <div class="fbtns"><button class="btn oro" id="eqWa">${t("Enviar lista por WhatsApp", "Send list via WhatsApp")}</button><button class="btn borde" id="eqBas">${t("Marcar todos los básicos", "Tick all basics")}</button><button class="btn borde" id="eqBorrar">${t("Borrar lista", "Clear list")}</button></div>`
+    : `<p class="mini2">${t("Marca los equipos que necesitas en cada etapa, o empieza con todos los básicos.", "Tick the equipment you need at each stage, or start with all the basics.")}</p><div class="fbtns"><button class="btn oro" id="eqBas">${t("Marcar todos los básicos", "Tick all basics")}</button></div>`);
+  $("#eqBas").onclick = () => { EQ.forEach(e => e.items.forEach((x, i) => { if (x[5] === "b") eqSel.add(eqClave(e, i)); })); eqGuardar(); pintarEquipos(); };
+  if ($("#eqBorrar")) $("#eqBorrar").onclick = () => { eqSel.clear(); eqGuardar(); pintarEquipos(); };
+  if ($("#eqWa")) $("#eqWa").onclick = () => {
+    const txt = `*${t("Solicitud de cotización", "Quote request")}*\n${nombrePlanta() || "Planta de Aceite de Coco · Caucasia"}\n\n` + l.map((x, i) => `${i + 1}. ${x[1]} (${x[0]})`).join("\n") + `\n\n${t("Por favor enviar precio, capacidad, voltaje, tiempo de entrega y garantía.", "Please send price, capacity, voltage, delivery time and warranty.")}`;
+    location.href = "https://wa.me/?text=" + encodeURIComponent(txt);
+  };
 }
 
 /* ---------- Pie ---------- */
