@@ -1,140 +1,68 @@
 {
-  "actualizado": "2026-12-09T21:50:00-05:00",
+  "actualizado": "2026-12-10T04:42:14-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3luZUpkQ0lWUzhBOFBUOHJ0d2xrNWhhbl92Y2wxd25SZ2lhZVFUN2x0eE1MWHRPU25UQ1dpdkI5UWNHNGJpMHgwekg2QUdheFRjblRfREl4XzRQVWlsRnNHQXpNNEZYb1VUM1EzTGc4aFNoZDlGYmNONVl5ZmREeE1ZU1NzM0l0aDNwYWxvNDBXd0xyVVBuS3EyM1oySTJFcFQxUVBYTWxzdEttYXA5RXBEM2syZmpPTWg5cF9uQ2lEWE11LVY4ai10MNIBywFBVV95cUxQWFBrQUNwN3JLb2V0cDRkZ1Ffa1FuX3dzV0NrRmxOQnpWMXdLZURwOGFINXZJQVRrNmJmT2pPeGlITlNZb2JzTDliSUlVbEFHUTQ4ZVFhWmFaWnFmX0dtdUtLTC1Rc05PQ09uZ3BKZFNWLVJGRHBKS2dSenk4WVlyVC0zc3hVdjJFTjJYeFoxTHctSGlGYnY2amFUV19xem5xeVpGcVZ3aWN2WG4xSTZOMk5XTVBRYnU3c2UtT1YtRXk1VVlZN3lRdG5UTQ?oc=5",
-      "fuente": "Agronegocios",
+      "fuente": "agronegocios",
       "fecha": "2026-12-09T21:14:14.000Z",
-      "tema": "coco Córdoba OR Urabá OR Sucre OR Tumaco productores",
+      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
-      "grupo": "coco"
+      "grupo": "colombia"
     },
     {
-      "titulo": "Precios del coco suben en India, 9 dic 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb2M4TG5XRzUtb000bjNuWThGeVFYNDYzODh3NV8yeVVxREpfVm02WlpoUWxkTmg2bHk4OGdPVVZENE5CRXdYak93dnJpWG15Q1NCS21leF8xeXB5YjBEN0MyOG1fSTZ6M2pneDJUdTgxOHowZVBOOHdxclFjWGFVZkR3cmFqUjhadHdyZWpNQWtFUmVGd04tQnlDVXAtTmE4X1ptbmlqMXVGSHNFVEVLUV96Q19vRXZq?oc=5",
-      "fuente": "CMB News",
-      "fecha": "2026-12-09T17:12:19.000Z",
-      "tema": "Fedecoco OR \"cadena del coco\" OR \"productores de coco\"",
+      "titulo": "4-1: A la UD se le aparece el coco en la segunda parte de Córdoba",
+      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNGp1ZFg3czUxR2RPNlh0UkVEQ3p1aDNtODBRRGpvUWpkbDJyeFVqVlhlVHlUVVdvelNIbFZMZk9TaGJzZl9IWkFBdFRaWEc1QUtqdEpZbnRGeGxIQzBJY0VWYm5KZ1VuckZnTnlxNXJ4d1lxNDJuTFR5VU1OSXRfRmlPN1M5WlB0R0ZkWl90M0h2b2QxX3JpbEVB?oc=5",
+      "fuente": "Tinta Amarilla",
+      "fecha": "2026-12-07T19:38:33.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
-      "grupo": "coco"
+      "grupo": "region"
     },
     {
-      "titulo": "Luong Quoi Coconut strengthens its position with key achievements in 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1FWdmFSazJ2SnRuTE56RmhIaThlZWk5US1LRDRTTjN1T291aU5pQmlnb3dXZHRjLW5KdVlhb2d0UXZsZEo2aFQzdkRMRC1jUDhtY3FueG0zWTRuNWt0M1R0Wno2OFRFdkZ5V19RVlU0YkZTTUVpaW1WQjZ2aEdxa1VYWF9BNkt6ZGxHYzhHT0dEaG1DSE02RS1Xck4tOUVhUjZndWJMbVFuOVlsMnhxNlZrLVJCbVQ5?oc=5",
-      "fuente": "The Malaysian Reserve",
-      "fecha": "2026-12-09T11:37:23.000Z",
-      "tema": "\"virgin coconut oil\" production",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Coconut Oil Market to Reach USD 11.1 Billion by 2035, Growing",
-      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmFybVZmYWNnZmVzTlJGMXpHNC1UdEFlY0xBOFk3MVlNUUo0VE5SY3FpdVd2UVZBLXBROVB6Vkxja1FhVk1UbjRVMEJzNFpYUk5KOXhWS0xKLUtGWjNaVUFsOC0yRGF3cDB4bzA0YUhCcDBSNWNXaXgwSFRBV1lKTXVsUFh0SHNERkdDbU5hbWxNZURXa3VjOXJrbzA?oc=5",
-      "fuente": "openPR.com",
-      "fecha": "2026-12-08T11:36:10.000Z",
-      "tema": "\"virgin coconut oil\" production",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "RBD Coconut Oil Suppliers, Export Data & Price Trends | Global Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tYXlXRkpKN2UwdUEyVjNqcF9qZUtQSHJhc2hhcXpBY1Zmbms2bEM1LWdmTUREYjRHLWdZc19WN3hVRmNQWXVLMGx4NGIyVFQ1VHNPclRUZHdIenVILXlKZzQweC0?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Crude Coconut Oil Suppliers, Export Data & Price Trends | Global Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yR0VaY0VsYkV6YUd2S05TTUFZcGZGYnJHRVBpN3gwMmJmOVIwd01IN1BmTjR2QUZFd0JVZEYyZElXMEVOUVpXbHZETVZKX2Q5Q3BJbkE1NlpEMHdOaTlGdzBjZnhUZHM?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Coconut Oil Prices 2026: Weekly Export Prices",
-      "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xMGNxSVZfNll3WHpDU2NTODZQMktUNjUtQlJ1U2ktcEU5NXJXM2Iway1rOHJfa0gzWmZDemxiY2hIeDhsWTdlTk16eE9tTWpFSjNyTzQxMzl1cHBMWFh3?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Virgin Coconut Oil Suppliers, Trade & Prices — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRzZlV29BRzVaWTNhSW5BT3dvYlZQbkVsTlhzbnNtY3djNTAzWXA5RWxzOVBNeDVFLTBFMFo0YzFmZFdMcGhuVkxEN09HeHdSNU9fdVFCdkxCVTR5S2lfa1ppLU5BUVdU?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"virgin coconut oil\" production",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Don Saladino, entrenador personal: \"Blake Lively para desayunar se prepara un par de huevos cocidos en aceite de coco y algunas verduras frescas\"",
-      "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPci1UUWRuTS1YR2pPcWcySjVldnc3V0c1Q01wX0Z0SEFhUm53UVNidnZQNnl0V09wOE05aWNUMGxNVzBZTnB0ZlFuRmRqR0hGN3lWeFBDRFlTMVp0ZU8zcDlKZnRkQXZTSlh4TjRRWHhrLUJtdmsyMFNKLUJUSkQ2Z1Nmd3lNUEg4SVdPX0NPVlh4a184d3lza0RkaVhNV3RVQkZybmNHekdhYlBncV9DUDM3elNHNFBJR1hLd2o4Y01xT3dxbm1JUHZqdGVSVjI0TGtWZWszTHZVRGxVUkZ2WHJiYXpWUy1vaC1xOFRxQ052bXkzT2x5NDM5S0xYRHBLTDJDZjZPcERVN1BKZXpQZ2Y2MEhVU2MxZS1NdmwzUWVqRTJLUTFSRUJrYkVUUdIBswJBVV95cUxPSTJQOUNnZUxMVGM0RzBxaGR4SWE2ejBRR1VEMnV1LUZFbE9ydW9WQ0IwX05pYUlPNlptb28zaFJKWkpyYnhYMmFLVXFtcmt0M2JrS00tRjdxQnp4am5nVDFmQzA4amZzME55M2dWYVdhVXR4RlJ0Yk1LbWlfZE9mMmJMZ1dKcUNQanM4UDd1Z21aOS00SVhzdTJsZk4tUVNyNlNUQmJqUVgyakRMX3dKcWw2YXprTnF5Ym5JaFU4SHYzQWcxbEJxYy1rOHktZkp1NmFmekZmanlhaTVVUlFJMURiRTJUci15eDhwWVpvTjY1am9kSG5LSWFibDdtNUpIMlBTQVo5ck41QU9YUnRiWlFnUHdOUmpreG1Ha0ZORGtCbmN5VUNqem5wS2Z1WmFvaC13?oc=5",
-      "fuente": "Heraldo de Aragón",
-      "fecha": "2026-12-05T04:00:00.000Z",
-      "tema": "\"aceite de coco\"",
-      "idioma": "es",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Aceite de coco en el Comercio de Vietnam | Observatorio de Complejidad Económica",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfV3ZrLVlPVWs5cHJqM1ZyT0FBajdfVzNoSG1ncjl3LXVOMmx3eE82TFZ1UzRBRkRnZWs5Wjh1MGxjUzhKeVhORW9ZQ09yN0JCSEJ5bjBsWk13NWZKcWVPVmxjTXV3N1FoWnRDMHNZVDNhVmJ6MF9qNmJwVQ?oc=5",
-      "fuente": "The Observatory of Economic Complexity",
-      "fecha": "2026-12-04T02:57:14.000Z",
-      "tema": "\"aceite de coco\"",
-      "idioma": "es",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Desplaza el coco verde a la copra",
-      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKX0UtYVU2cUNKc2FfZHFGakZiVmoxXzhIejJBcWhBU1phblpCM2pTbHE0QTlITk9rcmUyZFhiVW9UMnB4LTlfQ0xvTE9MajJpaC1uYUllRHNiQjRiRTdwT1dBeVNXNGlocXoxZUNB?oc=5",
-      "fuente": "Tabasco HOY",
-      "fecha": "2026-11-28T11:25:35.000Z",
-      "tema": "Fedecoco OR \"cadena del coco\" OR \"productores de coco\"",
-      "idioma": "es",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Delayed publication of crude coconut oil fob Philippines price: pricing notice",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOG5CSW1oUFdGVW5hUFdBcWp3MnJnR0JkSE92Vm9BaUxya2pSYWgwcUppTmFLcTV6TEtUajM5bUJxel94Vld4amtPNU1ITlJMY1RPMVk3Mk1fazU2NVdNR0xBSmFLR1ZHMEVyUlhjeDR4eUtSenhfMWl4azNZYzlGbVdsM1ZRQlAyUzIwS1lmc1BmY3BYLXBUSmlFN19tSDBKaFRSdENfeWN0V0xqSWNzV1M3Zkp2Zw?oc=5",
-      "fuente": "Fastmarkets",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Aceite de coco en ayunas: qué pasa si tomás una cucharada todas las mañanas y qué beneficios tiene",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdk9wUUhxZm9WYTBmelZ6OVNUbXo3ZTUtNXlLeUhuN2ZoOTZGcXVyZnVWdl9DVFFoUk5TQ3RIM2hGbnFNZ01pYVlFRWlseUtURHR2Q18tZnFfZlVPMFZXM2JzeEM0S2xLNDJ3MGhtdlVRRzdURm1FYlRSUHhkN0duZHpaQWhyTmg0RExpNWxVOS1qZ3AxYkVOSlpHSUljY29jM0RCeGtYRVg1X09tVFQ5bmFfTl9FZHdaSFZHV1hLZGxfcTRuOXlGRmQ4dTgxSFBTVTQ2Q1dmYm1XdjBkdnc?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha": "2026-11-23T08:00:00.000Z",
-      "tema": "\"aceite de coco\"",
-      "idioma": "es",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Hair oiling con aceite de coco y romero: qué aporta la tendencia y qué precauciones tomar",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1BIa3djYWVON2FpR3BhblE4WGdfczlZYk5HcWZlSUU1VlRnRkxpQkFnUjNFbDhaUXpxQlVBMFVyQVRacElBSjZQbW5XZGczdXByN29NOUt2cFMwLTladEQzaVZHcEZ2YUwyejhCR25Ibk5CbUY2SlMyNDZTVzMwSkh3T3p2dnZOZG9xRDRFTlNYWkRIdTZveG5jai1pTE1RaVZZYXc2WEZURjRsZVJrYWgxLVJvUlphY3ZPWWs1N0FHMDlBS21aS0ZCTkdQMmFSRU9RYzJ2SXdkbV95WUE?oc=5",
-      "fuente": "MDZ Online",
-      "fecha": "2026-11-22T08:00:00.000Z",
-      "tema": "\"aceite de coco\"",
-      "idioma": "es",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Mezclar crema Nivea lata azul con aceite de coco: por qué lo recomiendan los especialistas y quiénes deberían evitarlo",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdjQzUENPcHFhSzBrZkFLaF9UeVB3MmlxUk04cHJXT3FVN0J2TGZCV29BZ28zNVdpMlZ3Qk9XQ1Z6RzJMMU5qeE9CdEVuMXRIWlE1S0Jlb1Z2MGdVWTh6X21zcW10VWgtSmN2Q0dFR25vRWxUZnFCUjRHLU43al83WmgtVTAtdTlFT29ENTVFS013WjcwNEJJakthWGF5c2dhOUVkR2NfUjNxX3EzaUR6THJBUnh2Vm5tZHdoek54UXdvNy1VR0hKWXE1UEllZWxkdXlkQzZPZ0hkdGZfeGZweGI4SjJJMU9YcG12RHVOdjZ5SDQ?oc=5",
-      "fuente": "Radio Mitre",
+      "titulo": "Así es el Real Oviedo, próximo rival del Córdoba CF: un 'coco' marcado por las urgencias",
+      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQmRYYXN6YjRFUkdxenZYT1JEZWFvY0UxeTgyS1dXOW5nbFVGY3BEWXU3cUtNdTJXTk42VE02SFVxQ0pQNTJabnc3N3dabDhfcjYzeHUzOWNvOXlvYmNZZ3drZ1VsLWM2WE1HUmpSaWdsM3Jvd2piSTB4Y0dId0o2T2xJU3h1X3FILVhhalBqdVlRQ290R2l2Mm1R?oc=5",
+      "fuente": "El Día de Córdoba",
       "fecha": "2026-11-21T08:00:00.000Z",
-      "tema": "\"aceite de coco\"",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
-      "grupo": "coco"
+      "grupo": "region"
+    },
+    {
+      "titulo": "Evaluación agroeconómica comparativa de sustratos en cultivo hidropónico de tomate bajo invernadero: eficiencia hídrica y rentabilidad de la perlita en comparación con la fibra de coco en dos ciclos de cultivo",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3pxWDlkamIzNHJnV2ppVm05SHhzSlJRNFpES0NjWXpMdnlDVGgyaVo2aVNaZ0NrTWNSb1BTeE1fMU1FRWlReEM2TkZmcEVFcmNZang3MGtBUE14dGotNlpxRzRqeXRGenJ3VEZpamtWMUtiM2hvdWl2UXJaX0J4WXU2dXFHLWR1MVVoY1BmblNOeVhoS0xTRDZqY0VnRENwSDhFWFZ2R1RaXzZwZjBEekhhRzhlSGVqUWl6azVKdE1nWHp5MXVxWmJR?oc=5",
+      "fuente": "Interempresas Media",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "Yo quiero un Coco, que esté llenito y que no esté roto",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZi00cWxFdFVKX2E1dndJa01TUmpoRDJOamQ4cGdlMUdlVXF3anNhYnhtaXBLQmVlRVNkSHIzRU54SmJsRy1PSDNQUGV3aGwyMURBeXk4QUwxd3dlSnJBZXRIbXZjb003ZkU2WEJnYTFQc0hfb0FiTU1TNzBiZTBtaktzSXpjVFZNWkh0RTNwbw?oc=5",
+      "fuente": "Proclama del Pacifico",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "tema": "cocoteros OR \"palma de coco\" OR Fedecoco OR \"cadena del coco\" Colombia",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "Colombia busca US$500 millones con el BID para impulsar un megaproyecto de palma de aceite y transformar el agro",
+      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQlF3M2c2UU5DbFBsbWxZTjdUV3R6NkNPeUxyWjlOaTkxc18zcHpBNHA4TlhFODIzYnpVZXZBWVVqS2VBOEtTeUR3aVVfMUQzWEpiYzBTeTd4cTM4bWRCdExiSUQ2eGh3eHVyLTFmZEN6Z3JKMEllZXNUNzJueGRCdV9MVWs5Z1NDbTJJdjdQOHZCNHRxSmMxdDQzWHBhem9zQzdSRUVwYXJsX21tVWNjRlo0M0VxaFVTaXBCdmZyOURRNDlHdkpONWc2SGo3NUhzdzhzWWZyTDJXcURqM2NMSGFRUHExV2FzTUNSME9rN0nSAfYBQVVfeXFMUFgzYm1LdFNNalg1Qm5ENVo2eEx4aVFBSDJOUmkyT0VxWnJvTmxpS0ZfZ2FRZjJxVEphTXh6NkVNSkhtbTNvdHF5WWFJM2pPWXhEZnUtMUdRXzRNS012MHl5Y2YwdndraVlYYkhCRFBvZmFKN1JwYXFlYUs4UkJ5X3Ric2Y3SjRJUm1iNmw3Z2pOa2czOUotUTQ5bzJocXhKTm5VLTNQeXh5T2ZaRlQ0QjhuQTRHS25vQ3FWQzgxNWhCOHg3c001OFNuRDRRQ0Z2TUlDUmw1bV9oaE5RLUZXOXdxUGU2N05mNlotQVdUdXhWSjFIajh3?oc=5",
+      "fuente": "Portafolio.co",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "tema": "\"aceite de coco\" Colombia",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "'De Coco': La moda que transforma la memoria y el orgullo del Pacífico colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHdQdS11dHkyXzkwX1IxLWFDcVMxVlBXa0o1dWFSRTd4WGVvYlBORjZLV29YNjNxRHAxbDhSQWtSSHFxdThDZEN3LXpwY2pkOEVOMjN4ZG4xRXN6UFZ6LXFDZWl0ZmViR3Vac0xSQk5GS0xvaUw3TEVwQzJkcWtBQlNRZ0RXNTdQLWxNNEJRcGN4LVhPYnZ6WVYwdFFOd2psZ3Y5SjVIYXpieno0NW1RdlB6VmZyMHM?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
+      "idioma": "es",
+      "grupo": "colombia"
     },
     {
       "titulo": "Obras por Impuestos impulsan mejoramiento de corredor vial en el Bajo Cauca",
@@ -146,22 +74,114 @@
       "grupo": "region"
     },
     {
-      "titulo": "Hombre oriundo de Plato perdió la vida en accidente de tránsito en Caucasia, Antioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY0VJb3g4RU1WeW1adzVYUmY3TFRHVlYwX1ZYNjdDeUZtYnBySHhXLTRBbFdRWDBvX0F6LVBaVHZzaEpXWnJXZXB1ZlBZWUJWaWpHT0tQNzM0QTJIS2hHSXdEd2FYWWU2RldUc1lIcXZyYk1aakF1dy13RVdRNmxFdENLSmhPSjExOFpLYzA0V28wWDZiYTY5THBsOS1zSUZSdVdCdi1xZ2t0ME9uUllDVUd1aGhYZFBsQ2RHa3BJT1FXejdrdEpn?oc=5",
-      "fuente": "Seguimiento.co",
-      "fecha": "2026-11-17T23:01:00.000Z",
-      "tema": "Caucasia Antioquia",
+      "titulo": "De Coco: la marca de Tumaco que lleva la tradición del Pacífico a la moda",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2NxeUM0UDRfYUs4bzZ4TEZSaFVUS2EyUTJYSzV2aTJuWEMtQWpsVzBEY1Z3R2ZZeDJrMWZfeUt4LWxPRFRDc1E5WjYycXJyQWlCcjEtc0J2LXpLUEFUUzFPaW8yQ1BVa3pnc192NWdwMEtMUXRaNVF0ODllQWNxczR5OUR3YUpKRW1xcHNRX3pOR2pEbUR0dDhTSWd6MzExOFZrd2Z0Z0s?oc=5",
+      "fuente": "HSB Noticias",
+      "fecha": "2026-11-18T00:31:27.000Z",
+      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
       "idioma": "es",
-      "grupo": "region"
+      "grupo": "colombia"
     },
     {
-      "titulo": "Enjuagarse con aceite de coco: lo que dicen los estudios sobre el oil pulling",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oa0tvQmxDZ3Q4d0V5b1Fiamdacm53akVUR1ZhMHlPT19idWJjSmZMc1VPRGQ4UDdVY0xEUUJXLXdZS3FZVjNUM3ZPeXp3QkJscFVDU2t3TURQaVVzbmtXbDlKZ1JPdUlIaGJIbkJic1FQb3NHRWdCNVcwOA?oc=5",
-      "fuente": "Tua Saúde",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "tema": "\"aceite de coco\"",
+      "titulo": "Marca “De Coco” promueve la identidad cultural del Pacífico colombiano a través de moda inspirada en raíces ancestrales en Tumaco",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdDlTRklRWkN4SjlxYUNwYTJ4cUZvSmtUVmZOMFhlbWQ0cktyM3J6UkhZTjlld0Nqb3BuQm9DN2VSazB2MEVFdVgwNDNLR1FCX05rSFo1SUhfLUh5TWxtQVpkYXdId01RTGNyaEc1TGV0aXptemRLTHpzbGJsRmU5VVhQYTF2bHVZZjhIWFBsVnhDbjFjbm5UTUJ0aFVzeHkxZnYxbXE5NURIQ2NxeWUySUctYWc3UTVsSEk0Y3NTNUJ4NXZnVkRsY0s4VnU0OWxyZ3fSAdcBQVVfeXFMTXltY0w2SThOLTRZMnY2RVlEa0d2N2hOU1NDZWFaaWF2UkxXYTVJWTRvNUVzbjItX1E2cWF4Mm1hc3p0OTRCd01CYVctaHc3dElFYXVJZTl0YzZxU3JDa0VxMlVCTE9NN2I4bUl5TlRaYVB5SXFmQWxKaWpCcmgzUVFXUHhSU1IxNHk0aEZ6ek92Sl9QRkJKVE9TUVNSeC10NjFITGd2dUpSOTFwS0JyejBpY214V2N5SzdKVmIzWlRpQ2JyTjFzUHdDTVVrWVY4RllMX1AyRWM?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
       "idioma": "es",
-      "grupo": "coco"
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "Ocho de cada 10 habitantes del Nordeste, Bajo Cauca y Buriticá están satisfechos con su región",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSm5NN3FsQlVNR2FnazIxSXVlYWJINFVlRHdLelJlNkx3ZmYyTXU0Rk0wQTlZeW93NDEzb1RYc3czZWF1a0N2VmpBcUUzc0hpZjBHZUo1cm1KSFhheDdvaDJpY2VqWFZDU2RORVJ2SnBoSkVwZTM4ZFRGRHFyT0FvczRhR1RpdlpDTG1KbHlmVmEzazNnMjZhUjZfbnZMR1VQZ2lXdENPSHBUOXdSLUk3cDc0VllyQ01XWmc4Wml5dklxME1BWVk40gHbAUFVX3lxTE5RYkNsTUlud0N3OV9qNE1IM3E0RDZzZlBDbHhzRDhKNjhFRlhjWFQydjVsN1dtLWZFWk92cl9XTThCSV9hSVhHbC1MbFZrRTRucVNGRzBjRk9Gbm42QzI1cHBnT1F6Ry1ySGVBdWVoOTBxUEJFNk9kRXRUanZxUEFSSTFLaVpaRFdBb0FYb3pGVTFTWGx4VUV0MmNibHNwcENmaWdNM2J0OHJMblJBUGlrYWZCRVhwSFZlZ2pDWEV6cGh6ZS1FSVNFdmltWFR4YWJ1dzgzdk1lVGRkNA?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-11-13T08:00:00.000Z",
+      "tema": "\"Bajo Cauca\" reconversión OR sustitución OR minería alternativas",
+      "idioma": "es",
+      "grupo": "region"
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Coconut Prices Rise in India, 9 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzZIRTUyZk1DUlVPUTMwYWI5aUJPNWVqc0ZkOXpObnhpMzdVSHhBWkRGMWthRWZuXzNlR2o3YmljaUhRazMwY2xtYUt2YmI1UU8xZ3dTLWIwdmRPSU1lSHNVMUhpeHpuRjdMWk9RWllPR1liLWk5NUdLN20wUU9GQm4ydk93aG9Ob0FrSVlSRE0?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-09T17:12:19.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Luong Quoi Coconut strengthens its position with key achievements in 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1FWdmFSazJ2SnRuTE56RmhIaThlZWk5US1LRDRTTjN1T291aU5pQmlnb3dXZHRjLW5KdVlhb2d0UXZsZEo2aFQzdkRMRC1jUDhtY3FueG0zWTRuNWt0M1R0Wno2OFRFdkZ5V19RVlU0YkZTTUVpaW1WQjZ2aEdxa1VYWF9BNkt6ZGxHYzhHT0dEaG1DSE02RS1Xck4tOUVhUjZndWJMbVFuOVlsMnhxNlZrLVJCbVQ5?oc=5",
+      "fuente": "The Malaysian Reserve",
+      "fecha": "2026-12-09T11:37:23.000Z",
+      "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "La organización Peta pide boicotear la leche de coco enlatada de Tailandia por el uso de monos encadenados en la cosecha",
+      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdk5IZXhNT3ZHRjJiRTZnc2dHTy1MM0g3UjVvTnZFVVNJTXFWTHViZGNNNUlSWllwSUhRYU1jNkVtZVZzOE9iaWFPRzBYRG1oVDVyQUFTell4cG9JWUp6VnIzQkEyWHRwWWZXQlNMT3lyTkE0WnNYOUtFMXJpcE4zY1kwMFdQZ1Bja1dLcHdpaEpicV9ZMlpuS3NjYTczQkNxWjVOdWZvZHhKbHdlYTQ2X3VKcGxpUkxRNjV0ZUlWMy1WQ3BCb0dUeXU3VlRxb0FEN01RZFU2VlROV1g2MzFXN1RVdVAwREJhLVpvNDhST3g3bm1NTEtjZU1UbHdHVUXSAZoCQVVfeXFMTW9tY0hZeDF3OFpFUHpQRUpiUlRQa0R1SUg3aEhZODdvVUJEckZ6U3lEVC1jX3RaakF0S291c3VVemtXYW1mVjlZaEF4MHNFUzJjZjVISmJ4QU8zOGM4T1Z2cERrRVUwZnJCMFlVeUxiQVF1bHFubEtEb0xKQ0VTa0dWTmhyZ0F0Sm00MTRRaWFlbUs1aGZQbllvdVJiaWsyYmxsZTJRUVJvSGZwTWEyVHNYaUJXdmpkVjRQTlN3aVMxMFBQNDdzR1lxRE15clNhVHlfd0ZFVFV0b1gyaTJ0YUpkVVh6UkY2c25XU3VQeUxoUFV6LTkyN2NDU1Y3cGwzRGxiTGJGa0VaaHZfQllzMHAxTUR2T3hLMmVn?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-08T10:43:00.000Z",
+      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
+      "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "RBD Coconut Oil Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tYXlXRkpKN2UwdUEyVjNqcF9qZUtQSHJhc2hhcXpBY1Zmbms2bEM1LWdmTUREYjRHLWdZc19WN3hVRmNQWXVLMGx4NGIyVFQ1VHNPclRUZHdIenVILXlKZzQweC0?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Coconut Oil Prices 2026: Weekly Export Prices",
+      "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xMGNxSVZfNll3WHpDU2NTODZQMktUNjUtQlJ1U2ktcEU5NXJXM2Iway1rOHJfa0gzWmZDemxiY2hIeDhsWTdlTk16eE9tTWpFSjNyTzQxMzl1cHBMWFh3?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Crude Coconut Oil Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yR0VaY0VsYkV6YUd2S05TTUFZcGZGYnJHRVBpN3gwMmJmOVIwd01IN1BmTjR2QUZFd0JVZEYyZElXMEVOUVpXbHZETVZKX2Q5Q3BJbkE1NlpEMHdOaTlGdzBjZnhUZHM?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Virgin Coconut Oil Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRzZlV29BRzVaWTNhSW5BT3dvYlZQbkVsTlhzbnNtY3djNTAzWXA5RWxzOVBNeDVFLTBFMFo0YzFmZFdMcGhuVkxEN09HeHdSNU9fdVFCdkxCVTR5S2lfa1ppLU5BUVdU?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Virgin Coconut Oil Suppliers, Trade & Prices — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRzZlV29BRzVaWTNhSW5BT3dvYlZQbkVsTlhzbnNtY3djNTAzWXA5RWxzOVBNeDVFLTBFMFo0YzFmZFdMcGhuVkxEN09HeHdSNU9fdVFCdkxCVTR5S2lfa1ppLU5BUVdU?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "CDA to set minimum export prices for coconut products",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KUHNOMktuZTczWnJvdjFPQjBWZ0hvN0NpNEpySkZBbm1JQ0tudFBSbDlPRHBpUU5MWU1XZ0VzVHg4cW1UcTB3ekpoYzNQMU15c3Ytb2YzTnBNMkRYeHhzQ3A1NFExZw?oc=5",
+      "fuente": "The Morning",
+      "fecha": "2026-11-22T08:00:00.000Z",
+      "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
+      "grupo": "mundo"
     },
     {
       "titulo": "Coconut & Copra Market: Firm India, Steady Desiccated Prices",
@@ -170,61 +190,7 @@
       "fecha": "2026-11-16T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
       "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Ocho de cada 10 habitantes del Nordeste, Bajo Cauca y Buriticá están satisfechos con su región",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSm5NN3FsQlVNR2FnazIxSXVlYWJINFVlRHdLelJlNkx3ZmYyTXU0Rk0wQTlZeW93NDEzb1RYc3czZWF1a0N2VmpBcUUzc0hpZjBHZUo1cm1KSFhheDdvaDJpY2VqWFZDU2RORVJ2SnBoSkVwZTM4ZFRGRHFyT0FvczRhR1RpdlpDTG1KbHlmVmEzazNnMjZhUjZfbnZMR1VQZ2lXdENPSHBUOXdSLUk3cDc0VllyQ01XWmc4Wml5dklxME1BWVk40gHbAUFVX3lxTE5RYkNsTUlud0N3OV9qNE1IM3E0RDZzZlBDbHhzRDhKNjhFRlhjWFQydjVsN1dtLWZFWk92cl9XTThCSV9hSVhHbC1MbFZrRTRucVNGRzBjRk9Gbm42QzI1cHBnT1F6Ry1ySGVBdWVoOTBxUEJFNk9kRXRUanZxUEFSSTFLaVpaRFdBb0FYb3pGVTFTWGx4VUV0MmNibHNwcENmaWdNM2J0OHJMblJBUGlrYWZCRVhwSFZlZ2pDWEV6cGh6ZS1FSVNFdmltWFR4YWJ1dzgzdk1lVGRkNA?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-11-13T08:00:00.000Z",
-      "tema": "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "Coconut oil prices remain flat despite copra supply shortage",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGNBU2pFSERsOUF3enlTNW1FTjJFS3FQUC1MRTNhblMwbk4yLV9xamZpOS01VFROSFExSjJPUHRsdmwyb1RlRTBDUkt1dUJwdUduTVI2aUUyNHdZLUJBa1pLZzZFaTlabXd0WHlzaHRxcWhJdFRkTExvSlhROHB3dm55ZFJzRmtBeS1fRkpjb3BQaVlEcHQzdU5RZWFMZEdOOUo2TUVvcnRlcWJKR3dkaFhaczNUZ3NVREZldHJOZkNDVGRLSFFWdUlEblpMTUVMYTRyS0dn0gHcAUFVX3lxTE1NeXVQejRkVXpabVVzc3ZHTGdwTC12RURqMllwbmVLc0pzSGNWa0VzRW1tbUVoaHdzT3djSElZcFpHM1phMGp4Sm1CbkxOSkpfT1pQWmE5T1Bhenl5Qk0xbXNaYTE3ZFNLczBPdnhlTzA1ckZlRk1hdnl0d19pb1dfQW5vbG9PNzYxdlNsUS1SWUVvRWVQSDhNZWR0WFNLSnBWWTY4a3JxTnBIV1YxUFA4Y3RmQW5jRnVRVDNuazllcktiZFpWeDhvWmFOMDVFN3ZpQWxEQTM1dzZ6dkY?oc=5",
-      "fuente": "BusinessLine",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "PH coconut products featured at Shanghai Free Trade Zone Global Hub\n\nSHANGHAI, China – The Coconut Philippines Pavilion was launched at the Waigaoqiao Free Trade Zone Global Hub in Shanghai, China on Wednesday, as part of efforts to expand the presence of Philippine coconut products in the Chinese market.\n\nFeatured in the Philippine Pavilion were various coconut products, such as virgin coconut oil, coconut water, liquor, and sap beverages, handicrafts, and others.\n\nIn an interview with CGTN-Filipino, Director Maria Asuncion Cruzada of the Finance Service of the Department of Trade and Industry (DTI) said that its aim is to help Filipino coconut exporters and micro, small and medium enterprises (MSMEs) enter the Chinese market and find potential buyers.\n\n“It's very important for us because China is a very big country. I think they could help us out, most of our people, especially our MSMEs, the same way that we are patronizing the China products in the Philippines. So, I hope the Chine",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZFYyX0Q3LW9VaE94Y2E4NkhhdjFkaUtfNE4wbXRqQWhuaVo2OEJYdWpfQ21BMlQ1MENoS3lUU29RS0lPVHhYTkxsd0RiYVFxcDhBRzg0NThyNTlncjBKdmNPTXNzcHZzU0RReTlxTVB1WHVHaEgta1JVdmN6czdEZUpETERhYjYtYXNaamwwTllRelI1UDdwcHMyRlNrYjhPaHRvQ25XMlMxNmhMUExISDJldFQ4RC1NN2s0SWpiNGVQVFBCdXBYc2R3QUZoNnp3ZTNiYQ?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "tema": "\"virgin coconut oil\" production",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Coconut Oil Market Report 2026 Market Outlook Supported By A Forecast 8.4% CAGR",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRF9OS2R4T3EzaU9STGsyWWhySjJZMG5NM0tzWV9pcGJ2Z3FveTFSdzZTMlBDUk9EQnJ1a0hmMnppT2FHazV1RUc3dWVtZVgyUHl1eWhJZ2ZwbzNRM3FJTVotR0R6bjVCUF9YcWN0N2lGd0NJNHJNNEVCazJ3RWdsT3JzdkJ4QzZUSW15VVVfSzdOWVFQMWIzUm13?oc=5",
-      "fuente": "openPR.com",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "tema": "\"virgin coconut oil\" production",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Extra Virgin Coconut Oil Market Demonstrates Long-Term Growth Potential At 7.6% CAGR",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVDB5elJsX0FlZHYta2R0aThiaXNhY2RBRTUxSXpDdEVhMDhQRS1uMzlsbkVEemxBT1JZMXJhMlREcnFtU2lFc0I5X1lQUnZFUmZraFZ1bGxrWkcwdmxWcFBYWERiTHMwVGRwRGFhV1RVV25HT0dqSk5hM0taemtON1NKSHNveW5wMEx5NGVwakl3TTR4cmwwNEZJSzQxUQ?oc=5",
-      "fuente": "openPR.com",
-      "fecha": "2026-11-11T08:00:00.000Z",
-      "tema": "\"virgin coconut oil\" production",
-      "idioma": "en",
-      "grupo": "coco"
-    },
-    {
-      "titulo": "Desiccated coconuts: stable export prices despite rising costs",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVEVzak9kMFE3LTJzYzZkcGdrSXJPZjUtM0tveFdfeS1HUk5lTnk4VzlhLUV1SWpoTkpOSlQxRFoxZUJCakFrWDdMeDFfdGk0UmNYcEE2OUpCVmVkRDdKWDh4cjdWTjZncXJXcklVMmhRQ2xkYWRPbm4xdWYwNXlTRm5JdUVUanFoMW14LTIxQWlNZ2ZqNXBaTndYLWU1QQ?oc=5",
-      "fuente": "Mundus Agri",
-      "fecha": "2026-11-10T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "coco"
+      "grupo": "mundo"
     }
   ]
 }
