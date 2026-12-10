@@ -5,8 +5,8 @@
 (function(){var R="https://raw.githubusercontent.com/haroldco45/planta-aceite-coco/main/",P=["data/","img/fotos/"];if(location.hostname.indexOf('github.io')>=0)return;function m(p){p=decodeURIComponent(p).replace(/^\/+/,'');for(var i=0;i<P.length;i++){var x=P[i];if(x.slice(-1)==='/'?p.indexOf(x)===0:p===x)return p}return null}function g(a){try{var u=new URL(typeof a==='string'||a instanceof URL?String(a):a.url,location.href);if(u.origin!==location.origin)return null;var p=m(u.pathname);return p?R+p+u.search:null}catch(e){return null}}var F=window.fetch;if(F){window.fetch=function(a,o){var met=((o&&o.method)||(a&&a.method)||'GET').toUpperCase();var r=met==='GET'?g(a):null;if(!r)return F.apply(this,arguments);var s=this,A=arguments;return F.call(window,r,{cache:'no-store'}).then(function(x){return x.ok?x:F.apply(s,A)},function(){return F.apply(s,A)})}}addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG'||t.getAttribute('data-gh'))return;var r=g(t.getAttribute('src')||'');if(r){t.setAttribute('data-gh','1');t.src=r}},true);})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Planta de Aceite de Coco · Fábrica y montaje, paso a paso</title>
-<meta name="description" content="Cómo montar una planta industrial de aceite de coco en Colombia: proceso, maquinaria, normas INVIMA, costos, calculadora y noticias al día. Vibras Positivas HM.">
+<title>Planta de Aceite de Coco · Bajo Cauca antioqueño</title>
+<meta name="description" content="Cómo montar una planta de aceite de coco en Caucasia y el Bajo Cauca antioqueño: de dónde sale el coco, proceso, maquinaria, normas, costos, calculadora y noticias al día. Vibras Positivas HM.">
 <meta name="theme-color" content="#1f1810">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/icon-192.png">
@@ -15,8 +15,8 @@
 <!-- Vista previa al compartir el enlace (foto real) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Planta de Aceite de Coco · Vibras Positivas HM">
-<meta property="og:title" content="Fábrica de aceite de coco: cómo montarla en Colombia, paso a paso">
-<meta property="og:description" content="Proceso, maquinaria, normas INVIMA, costos y una calculadora para tu planta. Del cocotero a la botella.">
+<meta property="og:title" content="Una fábrica de aceite de coco para el Bajo Cauca antioqueño">
+<meta property="og:description" content="Caucasia como centro: el coco de Córdoba y Urabá, la planta, las normas, los costos y una calculadora. Del cocotero a la botella.">
 <meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/planta-aceite-coco/main/img/fotos/og-planta.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -234,6 +234,29 @@ h2{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:900;margin-bottom:14px}
 .gal figure:hover img{transform:scale(1.07)}
 .gal figcaption{position:absolute;inset:auto 0 0 0;padding:20px 8px 6px;font-size:.64rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
 
+/* Bajo Cauca */
+.munis{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:22px}
+.muni{position:relative;border-radius:16px;overflow:hidden;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;background:#3a2a18;transition:transform .3s}
+.muni:hover{transform:translateY(-3px)}
+.muni .foto{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55}
+.muni::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,rgba(20,16,10,.92) 85%)}
+.muni .tx{position:relative;z-index:2;padding:16px}
+.muni h3{font-size:1.3rem;color:#fff}
+.muni p{font-size:.86rem;color:#e3d7bd;margin-top:4px}
+.muni .rol{display:inline-block;margin-bottom:6px;font:800 .68rem Inter;letter-spacing:.12em;text-transform:uppercase;background:var(--oro);color:var(--noche);padding:4px 8px;border-radius:6px}
+.fases{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:28px}
+.fase{background:#fff;border:1px solid #ece2c8;border-radius:var(--radio);overflow:hidden;box-shadow:0 10px 24px rgba(58,42,24,.08)}
+.fase .ph{height:150px;background:linear-gradient(135deg,#6b4a1f,#3a2a18);background-size:cover;background-position:center;position:relative}
+.fase .ph span{position:absolute;left:14px;bottom:12px;font:900 1rem Fraunces;color:var(--noche);background:var(--oro);padding:5px 10px;border-radius:8px}
+.fase .t{padding:18px}
+.fase h3{font-size:1.3rem;margin-bottom:6px}
+.fase p{font-size:.92rem;color:var(--gris)}
+.fase ul{margin:10px 0 0 18px;font-size:.88rem;color:var(--tinta)}
+.filtros{margin-top:18px}
+.filtros button{border-color:#d9c99f;background:#fff;color:var(--tinta)}
+.filtros button.on{background:var(--tierra);color:#fff;border-color:var(--tierra)}
+.nota-n small.reg{color:var(--hoja)}
+
 /* Fuentes y pie */
 .fuentes{font-size:.88rem;color:var(--gris);columns:2 320px;column-gap:28px;margin-top:20px}
 .fuentes li{margin:0 0 8px 18px;break-inside:avoid}
@@ -249,6 +272,8 @@ footer .btns{justify-content:center;margin:18px 0}
   <a class="marca" href="#inicio">Planta de Aceite <span>de Coco</span></a>
   <nav class="nav">
     <a href="#hoy"><span class="es">Hoy</span><span class="en">Today</span></a>
+    <a href="#bajocauca">Bajo Cauca</a>
+    <a href="#abasto"><span class="es">El coco</span><span class="en">Supply</span></a>
     <a href="#proceso"><span class="es">Proceso</span><span class="en">Process</span></a>
     <a href="#equipos"><span class="es">Maquinaria</span><span class="en">Machinery</span></a>
     <a href="#montaje"><span class="es">Montaje</span><span class="en">Layout</span></a>
@@ -261,13 +286,13 @@ footer .btns{justify-content:center;margin:18px 0}
 <section class="hero" id="inicio">
   <div class="bg" id="bg1"></div><div class="bg" id="bg2"></div>
   <div class="in">
-    <span class="chip"><span class="es">Fábrica y montaje · Colombia 2026</span><span class="en">Factory and setup · Colombia 2026</span></span>
-    <h1><span class="es">Del cocotero <em>a la botella</em></span><span class="en">From the palm <em>to the bottle</em></span></h1>
-    <p class="es">Todo lo que hace falta para montar una planta industrial de aceite de coco en el Caribe y Urabá: el proceso, la maquinaria, el plano de la planta, las normas del INVIMA, los costos y una calculadora para hacer las cuentas.</p>
-    <p class="en">Everything you need to set up an industrial coconut oil plant in Colombia's Caribbean and Urabá: the process, the machinery, the floor plan, INVIMA rules, costs and a calculator to run the numbers.</p>
+    <span class="chip"><span class="es">Caucasia · Bajo Cauca antioqueño · 2026</span><span class="en">Caucasia · Lower Cauca, Antioquia · 2026</span></span>
+    <h1><span class="es">Aceite de coco <em>hecho en el Bajo Cauca</em></span><span class="en">Coconut oil <em>made in the Lower Cauca</em></span></h1>
+    <p class="es">Cómo montar en Caucasia una planta de aceite de coco que le dé trabajo legal a la región: de dónde sale el coco, el proceso, la maquinaria, las normas, los costos y una calculadora para hacer las cuentas desde el Bajo Cauca.</p>
+    <p class="en">How to set up a coconut oil plant in Caucasia that brings legal jobs to the region: where the coconuts come from, the process, machinery, rules, costs and a calculator to run the numbers from the Lower Cauca.</p>
     <div class="btns">
       <a class="btn oro" href="#calculadora"><span class="es">Hacer las cuentas</span><span class="en">Run the numbers</span></a>
-      <a class="btn claro" href="#proceso"><span class="es">Ver el proceso</span><span class="en">See the process</span></a>
+      <a class="btn claro" href="#bajocauca"><span class="es">¿Por qué el Bajo Cauca?</span><span class="en">Why the Lower Cauca?</span></a>
     </div>
   </div>
   <div class="credito" id="cred"></div>
@@ -286,8 +311,37 @@ footer .btns{justify-content:center;margin:18px 0}
       </div>
       <button class="btn cafe" id="btnAct"><span class="es">Actualizar</span><span class="en">Refresh</span></button>
     </div>
+    <div class="rutas filtros" id="filtros"><button data-f="todo" class="on"><span class="es">Todo</span><span class="en">All</span></button><button data-f="region">Bajo Cauca</button><button data-f="coco"><span class="es">Coco y aceite</span><span class="en">Coconut and oil</span></button></div>
     <input class="buscar" id="buscar" type="search" placeholder="Buscar en las noticias: precio, Córdoba, INVIMA…">
     <div class="noticias" id="noticias"></div>
+  </div>
+</section>
+
+
+<!-- BAJO CAUCA -->
+<section class="oscuro" id="bajocauca">
+  <div class="wrap">
+    <div class="kicker">Bajo Cauca antioqueño</div>
+    <h2 class="reveal"><span class="es">¿Por qué aquí?</span><span class="en">Why here?</span></h2>
+    <p class="lead reveal es">El Bajo Cauca son seis municipios entre las serranías de Ayapel y San Lucas, sobre la cuenca baja de los ríos Cauca y Nechí. Una región que vive de la minería, la ganadería y la pesca, y que necesita industria legal que deje empleo en el territorio.</p>
+    <p class="lead reveal en">The Lower Cauca is six municipalities between the Ayapel and San Lucas ranges, on the lower Cauca and Nechí rivers. A region living from mining, cattle and fishing that needs legal industry that keeps jobs at home.</p>
+    <div class="cifras">
+      <div class="cifra reveal"><b>8.485 km²</b><span class="es">mide la subregión: el 13,5 % de Antioquia y la tercera más grande</span><span class="en">is the subregion’s size: 13.5% of Antioquia, the third largest</span><small>Semana · Consejo Territorial de Planeación</small></div>
+      <div class="cifra reveal"><b>27,8 °C</b><span class="es">temperatura promedio de Caucasia; El Bagre 27,6 °C. El cocotero pide cerca de 27 °C</span><span class="en">average temperature in Caucasia; El Bagre 27.6 °C. Coconut palms like about 27 °C</span><small>IDEAM vía Portafolio · Manual del Cocotero Fedecoco</small></div>
+      <div class="cifra reveal"><b>123.000</b><span class="es">habitantes tiene Caucasia, casi la mitad de la región y su centro económico</span><span class="en">people live in Caucasia, nearly half the region and its economic hub</span><small>El Colombiano</small></div>
+      <div class="cifra reveal"><b>148 km</b><span class="es">por carretera hasta Montería, unas 2 horas y media; 68 km hasta Planeta Rica</span><span class="en">by road to Montería, about 2.5 hours; 68 km to Planeta Rica</span><small>Rutas por carretera</small></div>
+    </div>
+    <div class="munis" id="munis"></div>
+    <div class="aviso reveal"><span class="es"><b>Hay que decirlo claro:</b> hoy el Bajo Cauca no aparece entre las zonas productoras de coco del país. Por eso la planta arranca comprando coco en Córdoba y Urabá, que están a pocas horas, y al mismo tiempo promueve la siembra de cocotales en la región para depender cada vez menos del coco de afuera.</span><span class="en"><b>To be clear:</b> the Lower Cauca is not among Colombia’s coconut-growing zones today. So the plant starts by buying coconuts from Córdoba and Urabá, a few hours away, while promoting new coconut groves in the region to rely less and less on outside supply.</span></div>
+  </div>
+</section>
+
+<!-- ABASTECIMIENTO -->
+<section id="abasto">
+  <div class="wrap">
+    <div class="kicker"><span class="es">De dónde sale el coco</span><span class="en">Where the coconuts come from</span></div>
+    <h2 class="reveal"><span class="es">Tres fases para tener coco propio</span><span class="en">Three phases to home-grown coconuts</span></h2>
+    <div class="fases" id="fases"></div>
   </div>
 </section>
 
@@ -433,12 +487,15 @@ footer .btns{justify-content:center;margin:18px 0}
         <p class="es">Si el aceite se vende para piel y cabello va por Notificación Sanitaria Obligatoria de cosméticos (norma andina) y con Buenas Prácticas de Manufactura cosmética.</p>
         <p class="en">If sold for skin and hair it goes through the Andean cosmetics Mandatory Sanitary Notification, with cosmetic GMP.</p></div>
       <div class="norma reveal"><b><span class="es">Municipio y ambiente</span><span class="en">Municipal and environmental</span></b>
-        <p class="es">Uso de suelo, concepto sanitario de la secretaría de salud, bomberos y permiso de vertimientos ante la corporación autónoma regional (CVS en Córdoba, Corpourabá o Corantioquia en Antioquia).</p>
-        <p class="en">Land-use permit, health department sanitary inspection, fire department and wastewater permit from the regional environmental authority (CVS in Córdoba, Corpourabá or Corantioquia in Antioquia).</p></div>
+        <p class="es">En Caucasia: uso de suelo con la Alcaldía, concepto sanitario de la autoridad de salud, bomberos y permiso de vertimientos ante Corantioquia, que atiende el Bajo Cauca desde su Oficina Territorial Panzenú.</p>
+        <p class="en">In Caucasia: land-use permit from the mayor’s office, health inspection, fire department and wastewater permit from Corantioquia, which serves the Lower Cauca through its Panzenú Territorial Office.</p></div>
       <div class="norma reveal"><b><span class="es">Empresa formal</span><span class="en">Formal company</span></b>
-        <p class="es">Cámara de Comercio, RUT con DIAN, facturación electrónica y marca registrada ante la SIC para proteger el nombre del aceite.</p>
+        <p class="es">Matrícula en la Cámara de Comercio de Medellín para Antioquia, RUT con la DIAN, facturación electrónica y marca registrada ante la SIC para proteger el nombre del aceite.</p>
         <p class="en">Chamber of Commerce, tax ID with DIAN, e-invoicing and a trademark registered with the SIC to protect the oil's brand.</p></div>
     </div>
+    <div class="norma reveal" style="margin-top:14px"><b><span class="es">Apoyo en la región</span><span class="en">Local support</span></b>
+      <p class="es">SENA con sedes en Caucasia y El Bagre para formar operarios en BPM; Universidad de Antioquia seccional Bajo Cauca; Secretaría de Agricultura de Antioquia; y los municipios PDET del Bajo Cauca y Nordeste, donde se priorizan proyectos productivos.</p>
+      <p class="en">SENA campuses in Caucasia and El Bagre to train GMP operators; University of Antioquia Lower Cauca campus; Antioquia's Agriculture Department; and the Lower Cauca and Northeast PDET municipalities, where productive projects are prioritised.</p></div>
     <div class="aviso"><span class="es">Calidad que hay que medir en el laboratorio de la planta: humedad, acidez libre (ácidos grasos libres) e índice de peróxidos. La referencia internacional para el aceite virgen es el estándar de la Comunidad Internacional del Coco (APCC/ICC) y la norma filipina PNS.</span><span class="en">Quality to measure in the plant lab: moisture, free fatty acids and peroxide value. The international reference for virgin oil is the International Coconut Community (APCC/ICC) standard and the Philippine PNS standard.</span></div>
   </div>
 </section>
@@ -448,8 +505,8 @@ footer .btns{justify-content:center;margin:18px 0}
   <div class="wrap">
     <div class="kicker"><span class="es">Calculadora</span><span class="en">Calculator</span></div>
     <h2 class="reveal"><span class="es">Haz las cuentas de tu planta</span><span class="en">Run your plant's numbers</span></h2>
-    <p class="lead reveal es">Mueve los valores. Los de fábrica son referencias para arrancar: cámbialos por lo que te cobren y te paguen de verdad. Mano de obra calculada con el salario mínimo 2026 de $1.750.905.</p>
-    <p class="lead reveal en">Move the values. Defaults are starting references: swap them for what you are really charged and paid. Labour uses Colombia's 2026 minimum wage of COP 1,750,905.</p>
+    <p class="lead reveal es">Planta en Caucasia comprando coco en Córdoba y Urabá. Mueve los valores: los de fábrica son referencias para arrancar, cámbialos por lo que te cobren y te paguen de verdad. Mano de obra con el salario mínimo 2026 de $1.750.905.</p>
+    <p class="lead reveal en">A plant in Caucasia buying coconuts from Córdoba and Urabá. Move the values: defaults are starting references, swap them for real quotes. Labour uses Colombia’s 2026 minimum wage of COP 1,750,905.</p>
     <div class="presets" id="presets">
       <button data-p="micro"><span class="es">Micro · 500 cocos/día</span><span class="en">Micro · 500 nuts/day</span></button>
       <button data-p="pyme" class="on"><span class="es">Pyme · 2.000 cocos/día</span><span class="en">SME · 2,000 nuts/day</span></button>
@@ -462,6 +519,7 @@ footer .btns{justify-content:center;margin:18px 0}
         <div class="fila"><span class="es">Ventas de aceite</span><span class="en">Oil sales</span><b id="rVentas">–</b></div>
         <div class="fila"><span class="es">Ventas de subproductos</span><span class="en">By-product sales</span><b id="rSubs">–</b></div>
         <div class="fila neg"><span class="es">Compra de cocos</span><span class="en">Coconut purchase</span><b id="rCocos">–</b></div>
+        <div class="fila neg"><span class="es">Flete del coco hasta Caucasia</span><span class="en">Coconut freight to Caucasia</span><b id="rFlete">–</b></div>
         <div class="fila neg"><span class="es">Nómina con prestaciones</span><span class="en">Payroll with benefits</span><b id="rNomina">–</b></div>
         <div class="fila neg"><span class="es">Envases y etiquetas</span><span class="en">Bottles and labels</span><b id="rEnv">–</b></div>
         <div class="fila neg"><span class="es">Energía, gas, agua, mantenimiento</span><span class="en">Power, gas, water, upkeep</span><b id="rServ">–</b></div>
@@ -491,19 +549,19 @@ footer .btns{justify-content:center;margin:18px 0}
 <!-- DÓNDE -->
 <section id="donde">
   <div class="wrap">
-    <div class="kicker"><span class="es">Dónde montarla</span><span class="en">Where to build it</span></div>
-    <h2 class="reveal"><span class="es">Cerca del coco, cerca de la vía</span><span class="en">Near the coconuts, near the road</span></h2>
+    <div class="kicker"><span class="es">Las zonas proveedoras</span><span class="en">Supplier zones</span></div>
+    <h2 class="reveal"><span class="es">El coco que llega a Caucasia</span><span class="en">The coconuts reaching Caucasia</span></h2>
     <p class="lead reveal es">Según la UPRA, Antioquia, Córdoba y Sucre juntan el 16,5 % de la producción nacional de coco, con zonas fuertes en el norte de Urabá, el Morrosquillo, la Costanera y el Sinú medio.</p>
     <p class="lead reveal en">According to UPRA, Antioquia, Córdoba and Sucre together grow 16.5% of Colombia's coconuts, with strongholds in northern Urabá, Morrosquillo, the Córdoba coast and the middle Sinú.</p>
     <div class="donde">
       <div class="lugar reveal"><h3><span class="es">Costanera de Córdoba</span><span class="en">Córdoba coast</span></h3><p class="es">Moñitos, San Bernardo del Viento, Puerto Escondido y Los Córdobas son los municipios de mayor producción del departamento, con ganaderos sumándose al cultivo.</p><p class="en">Moñitos, San Bernardo del Viento, Puerto Escondido and Los Córdobas lead the department, with cattle ranchers joining in.</p></div>
       <div class="lugar reveal"><h3><span class="es">Norte de Urabá</span><span class="en">Northern Urabá</span></h3><p class="es">San Juan de Urabá, Necoclí y Arboletes: cocotales tradicionales y salida al mar y a Medellín.</p><p class="en">San Juan de Urabá, Necoclí and Arboletes: traditional groves with access to the sea and to Medellín.</p></div>
       <div class="lugar reveal"><h3><span class="es">Golfo de Morrosquillo</span><span class="en">Gulf of Morrosquillo</span></h3><p class="es">La UPRA reporta allí, junto con la Costanera, los rendimientos más altos de la región.</p><p class="en">UPRA reports the region's highest yields there and on the Córdoba coast.</p></div>
-      <div class="lugar reveal"><h3><span class="es">Caucasia como centro</span><span class="en">Caucasia as a hub</span></h3><p class="es">No es zona cocotera, pero está en la Troncal y conecta Córdoba, Urabá, Sucre y Antioquia: sirve para bodega, envasado y distribución.</p><p class="en">Not a coconut zone, but it sits on the main highway linking Córdoba, Urabá, Sucre and Antioquia: good for storage, bottling and distribution.</p></div>
+      <div class="lugar reveal" style="border-top-color:var(--ambar)"><h3><span class="es">Caucasia, la planta</span><span class="en">Caucasia, the plant</span></h3><p class="es">Sobre la Troncal, en medio de Córdoba, Sucre, Urabá y Medellín: aquí llega el coco, se hace el aceite y sale a distribución por toda la región.</p><p class="en">On the main highway between Córdoba, Sucre, Urabá and Medellín: coconuts arrive here, oil is made and shipped across the region.</p></div>
     </div>
     <div class="caja reveal" style="margin-top:18px;border-left:6px solid var(--ambar)">
-      <p class="es"><b>Ya hay ejemplos en la región:</b> en Puerto Libertador, sur de Córdoba, se inauguró una planta de transformación de coco en aceite y deshidratado operada por 13 familias víctimas de la violencia.</p>
-      <p class="en"><b>There are already examples in the region:</b> in Puerto Libertador, southern Córdoba, a coconut-to-oil and desiccated coconut plant run by 13 families who were victims of violence was opened.</p>
+      <p class="es"><b>Ya hay un ejemplo vecino:</b> en Puerto Libertador, sur de Córdoba, a un paso del Bajo Cauca, se inauguró una planta de transformación de coco en aceite y deshidratado operada por 13 familias víctimas de la violencia.</p>
+      <p class="en"><b>There is already a neighbouring example:</b> in Puerto Libertador, southern Córdoba, right next to the Lower Cauca, a coconut-to-oil and desiccated coconut plant run by 13 families who were victims of violence was opened.</p>
     </div>
   </div>
 </section>
@@ -519,6 +577,7 @@ footer .btns{justify-content:center;margin:18px 0}
       <div class="cifra reveal"><b>US$1.853</b><span class="es">por tonelada de aceite de coco en agosto de 2026 (Banco Mundial), tras un pico de US$2.841 en julio de 2025</span><span class="en">per tonne of coconut oil in August 2026 (World Bank), after a US$2,841 peak in July 2025</span><small>TheGlobalEconomy / World Bank</small></div>
       <div class="cifra reveal"><b>US$2.000–2.300</b><span class="es">por tonelada: rango anual que proyecta la Comunidad Internacional del Coco</span><span class="en">per tonne: annual range projected by the International Coconut Community</span><small>ICC Outlook</small></div>
       <div class="cifra reveal"><b>US$2.960 M</b><span class="es">vale el mercado mundial del aceite virgen en 2026; crecería a US$4.320 M en 2031</span><span class="en">is the 2026 world virgin coconut oil market; expected to reach US$4.32 bn by 2031</span><small>Mordor Intelligence</small></div>
+      <div class="cifra reveal"><b>Res. 40579</b><span class="es">del 22 oct 2026 derogó el Distrito Agrominero y Pesquero del Bajo Cauca, pero se mantienen los compromisos de la consulta previa en la región</span><span class="en">of 22 Oct 2026 repealed the Lower Cauca Agro-mining and Fishing District, but prior-consultation commitments in the region remain</span><small>MinEnergía · Forbes · Diario del Sur</small></div>
       <div class="cifra reveal"><b>$47.000–$64.000</b><span class="es">cuesta al público medio litro (o 430 ml) de aceite virgen colombiano en grandes tiendas</span><span class="en">is the retail price of half a litre (or 430 ml) of Colombian virgin oil in big stores</span><small>Falabella, Farmatodo · dic 2026</small></div>
     </div>
   </div>
@@ -566,6 +625,13 @@ footer .btns{justify-content:center;margin:18px 0}
       <li>Wikipedia — Coconut oil (rutas seca y húmeda).</li>
       <li>Decreto 1469 de 2025 / Decreto 0159 de 2026 — salario mínimo 2026.</li>
       <li>Falabella y Farmatodo Colombia — precios al público, diciembre 2026.</li>
+      <li>Semana — El Bajo Cauca, capital y municipios (2024).</li>
+      <li>Portafolio / IDEAM — temperaturas promedio de Caucasia y El Bagre.</li>
+      <li>Fedecoco / ITC — Manual del Cocotero (requerimientos de clima).</li>
+      <li>El Colombiano — Caucasia, centro económico del Bajo Cauca.</li>
+      <li>Ministerio de Minas y Energía — Resolución 40579 de 2026 (distritos mineros).</li>
+      <li>Corantioquia — Oficina Territorial Panzenú (Bajo Cauca).</li>
+      <li>UPRA — Caracterización del ordenamiento productivo del Bajo Cauca antioqueño.</li>
     </ul>
   </div>
 </section>
@@ -598,7 +664,7 @@ function aplicarIdioma() {
   document.documentElement.lang = L;
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
   $("#buscar").placeholder = t("Buscar en las noticias: precio, Córdoba, INVIMA…", "Search the news: price, Córdoba, INVIMA…");
-  pintarCinta(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
+  pintarCinta(); pintarMunis(); pintarFases(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
 }
 document.querySelectorAll(".lang button").forEach(b => b.onclick = () => { L = b.dataset.l; try { localStorage.setItem("planta-lang", L); } catch (e) {} aplicarIdioma(); });
 
@@ -610,11 +676,11 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 /* ---------- Cinta ---------- */
 function pintarCinta() {
   const items = L === "en" ? [
-    ["119,100 t", "coconuts grown in Colombia in 2024"], ["US$1,853/t", "coconut oil, Aug 2026 (World Bank)"],
+    ["6", "Lower Cauca municipalities: Caucasia, El Bagre, Cáceres, Nechí, Tarazá, Zaragoza"], ["27.8 °C", "average in Caucasia, ideal for coconut palms"], ["119,100 t", "coconuts grown in Colombia in 2024"], ["US$1,853/t", "coconut oil, Aug 2026 (World Bank)"],
     ["25–30 L", "virgin oil from 500 nuts per shift"], ["16.5%", "of national coconuts: Antioquia, Córdoba and Sucre"],
     ["US$2.96 bn", "world virgin oil market 2026"], ["24 °C", "the temperature at which coconut oil melts"]
   ] : [
-    ["119.100 t", "de coco produjo Colombia en 2024"], ["US$1.853/t", "aceite de coco, ago 2026 (Banco Mundial)"],
+    ["6", "municipios del Bajo Cauca: Caucasia, El Bagre, Cáceres, Nechí, Tarazá, Zaragoza"], ["27,8 °C", "promedio en Caucasia, el clima que le gusta al cocotero"], ["119.100 t", "de coco produjo Colombia en 2024"], ["US$1.853/t", "aceite de coco, ago 2026 (Banco Mundial)"],
     ["25–30 L", "de aceite virgen salen de 500 cocos por turno"], ["16,5 %", "del coco nacional: Antioquia, Córdoba y Sucre"],
     ["US$2.960 M", "mercado mundial del aceite virgen 2026"], ["24 °C", "temperatura a la que se derrite el aceite de coco"]
   ];
@@ -641,7 +707,7 @@ function ponerFotos() {
 let heroI = 0, heroCapa = 1;
 function rotarHero() {
   if (!FOTOS.length) return;
-  const f = FOTOS[heroI++ % FOTOS.length];
+  const f = FOTOS[(heroI++ * 3) % FOTOS.length];
   const img = new Image();
   img.onload = () => {
     const a = $("#bg" + heroCapa), b = $("#bg" + (heroCapa === 1 ? 2 : 1));
@@ -652,11 +718,11 @@ function rotarHero() {
   img.src = f.archivo;
 }
 async function cargarFotos() {
-  try {
-    const r = await fetch("data/fotos.json?t=" + Date.now(), { cache: "no-store" });
-    FOTOS = (await r.json()).fotos || [];
-  } catch (e) { FOTOS = []; }
-  ponerFotos(); pintarPasos(); pintarSubs(); rotarHero();
+  let robot = [], campo = [];
+  try { robot = (await (await fetch("data/fotos.json?t=" + Date.now(), { cache: "no-store" })).json()).fotos || []; } catch (e) {}
+  try { campo = (await (await fetch("data/campo.json", { cache: "no-store" })).json()).fotos || []; } catch (e) {}
+  FOTOS = [...robot.filter(f => f.tema !== "campo"), ...campo, ...robot.filter(f => f.tema === "campo")];
+  ponerFotos(); pintarMunis(); pintarFases(); pintarPasos(); pintarSubs(); rotarHero();
 }
 setInterval(rotarHero, 7000);
 
@@ -674,9 +740,9 @@ function pintarEstado() {
 }
 function pintarNoticias() {
   const q = ($("#buscar").value || "").toLowerCase().trim();
-  const lista = (HOY.noticias || []).filter(n => !q || (n.titulo + " " + n.fuente).toLowerCase().includes(q));
-  $("#noticias").innerHTML = lista.length ? lista.map((n, i) => `<a class="nota-n ${vistas.has(n.enlace) ? "" : "nueva"}" style="animation-delay:${Math.min(i, 12) * 40}ms" href="${n.enlace}" target="_blank" rel="noopener"><small>${n.fuente || ""} · ${horaBog(n.fecha)}${vistas.has(n.enlace) ? "" : " · " + t("nueva", "new")}</small><h4>${n.titulo}</h4></a>`).join("")
-    : `<div class="vacio">${q ? t("No hay noticias con esa palabra.", "No stories with that word.") : t("Todavía no hay noticias guardadas. El robot de GitHub las trae cada 30 minutos.", "No stories saved yet. The GitHub robot brings them every 30 minutes.")}</div>`;
+  const lista = (HOY.noticias || []).filter(n => (filtro === "todo" || (filtro === "region") === (n.grupo === "region")) && (!q || (n.titulo + " " + n.fuente).toLowerCase().includes(q)));
+  $("#noticias").innerHTML = lista.length ? lista.map((n, i) => `<a class="nota-n ${vistas.has(n.enlace) ? "" : "nueva"}" style="animation-delay:${Math.min(i, 12) * 40}ms" href="${n.enlace}" target="_blank" rel="noopener"><small class="${n.grupo === "region" ? "reg" : ""}">${n.grupo === "region" ? "Bajo Cauca · " : ""}${n.fuente || ""} · ${horaBog(n.fecha)}${vistas.has(n.enlace) ? "" : " · " + t("nueva", "new")}</small><h4>${n.titulo}</h4></a>`).join("")
+    : `<div class="vacio">${q ? t("No hay noticias con esa palabra.", "No stories with that word.") : (filtro === "region" ? t("Aún no hay noticias del Bajo Cauca en esta vuelta. El robot vuelve a buscar cada 30 minutos.", "No Lower Cauca stories in this run yet. The robot searches again every 30 minutes.") : t("Todavía no hay noticias guardadas. El robot de GitHub las trae cada 30 minutos.", "No stories saved yet. The GitHub robot brings them every 30 minutes."))}</div>`;
 }
 async function cargarHoy() {
   estadoTxt = "cargando"; pintarEstado();
@@ -688,6 +754,8 @@ async function cargarHoy() {
   setTimeout(() => { (HOY.noticias || []).forEach(n => vistas.add(n.enlace)); try { localStorage.setItem("planta-vistas", JSON.stringify([...vistas].slice(-300))); } catch (e) {} }, 4000);
 }
 $("#btnAct").onclick = cargarHoy;
+let filtro = "todo";
+document.querySelectorAll("#filtros button").forEach(b => b.onclick = () => { filtro = b.dataset.f; document.querySelectorAll("#filtros button").forEach(x => x.classList.toggle("on", x === b)); pintarNoticias(); });
 $("#buscar").oninput = pintarNoticias;
 document.addEventListener("visibilitychange", () => { if (!document.hidden) cargarHoy(); });
 
@@ -774,15 +842,16 @@ document.querySelectorAll(".zona").forEach(el => el.onclick = () => pintarZona(e
 /* ---------- Calculadora ---------- */
 const SMMLV = 1750905, FACTOR = 1.52; // salario mínimo 2026 (Decreto 1469 de 2025) y factor prestacional aproximado
 const PRESETS = {
-  micro: { cocos: 500, cxl: 18, precioCoco: 1500, precioL: 45000, subCoco: 200, operarios: 4, envL: 3500, serv: 1500000, adm: 15, dias: 24, inversion: 120000000 },
-  pyme: { cocos: 2000, cxl: 12, precioCoco: 1500, precioL: 38000, subCoco: 250, operarios: 9, envL: 3500, serv: 4500000, adm: 15, dias: 24, inversion: 450000000 },
-  mediana: { cocos: 6000, cxl: 11, precioCoco: 1400, precioL: 30000, subCoco: 250, operarios: 18, envL: 3000, serv: 11000000, adm: 15, dias: 26, inversion: 1200000000 }
+  micro: { cocos: 500, cxl: 18, precioCoco: 1300, flete: 250, precioL: 45000, subCoco: 200, operarios: 4, envL: 3500, serv: 1500000, adm: 15, dias: 24, inversion: 120000000 },
+  pyme: { cocos: 2000, cxl: 12, precioCoco: 1300, flete: 250, precioL: 38000, subCoco: 250, operarios: 9, envL: 3500, serv: 4500000, adm: 15, dias: 24, inversion: 450000000 },
+  mediana: { cocos: 6000, cxl: 11, precioCoco: 1200, flete: 200, precioL: 30000, subCoco: 250, operarios: 18, envL: 3000, serv: 11000000, adm: 15, dias: 26, inversion: 1200000000 }
 };
 let V = { ...PRESETS.pyme };
 const CAMPOS = [
   ["cocos", "Cocos procesados al día", "Coconuts processed per day", 200, 12000, 100, v => NUM(v), "", ""],
   ["cxl", "Cocos para sacar 1 litro", "Coconuts per litre of oil", 8, 25, 1, v => NUM(v), "Ruta seca 10–12; ruta húmeda artesanal 17–20 (DOST: 500 cocos → 25–30 L)", "Dry route 10–12; artisanal wet route 17–20 (DOST: 500 nuts → 25–30 L)"],
-  ["precioCoco", "Precio del coco puesto en planta", "Coconut price delivered", 500, 4000, 50, v => COP(v), "Negócialo con los productores; en Bogotá el kilo mayorista llegó a $5.440 (jul 2026)", "Negotiate with growers; Bogotá wholesale reached COP 5,440/kg (Jul 2026)"],
+  ["precioCoco", "Precio del coco en la finca (Córdoba o Urabá)", "Coconut price at the farm (Córdoba or Urabá)", 500, 4000, 50, v => COP(v), "Negócialo con los productores; en Bogotá el kilo mayorista llegó a $5.440 (jul 2026)", "Negotiate with growers; Bogotá wholesale reached COP 5,440/kg (Jul 2026)"],
+  ["flete", "Flete por coco hasta Caucasia", "Freight per coconut to Caucasia", 0, 1000, 25, v => COP(v), "Camión desde la Costanera o Urabá; baja cuando haya coco sembrado en el Bajo Cauca", "Truck from the Córdoba coast or Urabá; drops once coconuts are grown in the Lower Cauca"],
   ["precioL", "Precio de venta del litro (al por mayor)", "Wholesale price per litre", 20000, 120000, 1000, v => COP(v), "Al público medio litro de virgen va de $47.000 a $64.000; al por mayor y en volumen se vende bastante más barato", "Retail half-litre of virgin oil goes for COP 47,000–64,000; wholesale and in volume it sells for much less"],
   ["subCoco", "Subproductos vendidos por coco", "By-product sales per coconut", 0, 1000, 25, v => COP(v), "Agua, estopa, concha, torta o harina de coco", "Water, husk, shell, cake or coconut flour"],
   ["operarios", "Personas en nómina", "People on payroll", 2, 40, 1, v => NUM(v), "Salario mínimo 2026 × 1,52 de prestaciones aprox.", "2026 minimum wage × approx. 1.52 for benefits"],
@@ -802,17 +871,17 @@ function calcular() {
   const cocosMes = V.cocos * V.dias;
   const litros = cocosMes / V.cxl;
   const ventas = litros * V.precioL, subs = cocosMes * V.subCoco;
-  const cCocos = cocosMes * V.precioCoco, nomina = V.operarios * SMMLV * FACTOR, env = litros * V.envL, serv = V.serv, adm = (ventas + subs) * V.adm / 100;
-  const util = ventas + subs - cCocos - nomina - env - serv - adm;
+  const cCocos = cocosMes * V.precioCoco, flete = cocosMes * V.flete, nomina = V.operarios * SMMLV * FACTOR, env = litros * V.envL, serv = V.serv, adm = (ventas + subs) * V.adm / 100;
+  const util = ventas + subs - cCocos - flete - nomina - env - serv - adm;
   const margen = (ventas + subs) ? util / (ventas + subs) : 0;
   $("#rLitros").textContent = NUM(litros) + " L";
   $("#rVentas").textContent = COP(ventas); $("#rSubs").textContent = COP(subs);
-  $("#rCocos").textContent = "−" + COP(cCocos); $("#rNomina").textContent = "−" + COP(nomina);
+  $("#rCocos").textContent = "−" + COP(cCocos); $("#rFlete").textContent = "−" + COP(flete); $("#rNomina").textContent = "−" + COP(nomina);
   $("#rEnv").textContent = "−" + COP(env); $("#rServ").textContent = "−" + COP(serv); $("#rAdm").textContent = "−" + COP(adm);
   $("#rUtil").textContent = (util < 0 ? "−" : "") + COP(Math.abs(util));
   $("#rUtil").style.color = util < 0 ? "#f0a48f" : "";
   $("#rBarra").style.width = Math.max(0, Math.min(100, margen * 100)) + "%";
-  $("#rMargen").textContent = t("Margen operativo: ", "Operating margin: ") + (margen * 100).toFixed(1) + " %. " + t("Costo del coco por litro: ", "Coconut cost per litre: ") + COP(V.cxl * V.precioCoco);
+  $("#rMargen").textContent = t("Margen operativo: ", "Operating margin: ") + (margen * 100).toFixed(1) + " %. " + t("Costo del coco por litro, con flete: ", "Coconut cost per litre, with freight: ") + COP(V.cxl * (V.precioCoco + V.flete));
   $("#rPay").textContent = util > 0 ? (V.inversion / util).toFixed(1) + t(" meses", " months") : t("no se recupera así", "not with these numbers");
 }
 document.querySelectorAll("#presets button").forEach(b => b.onclick = () => {
@@ -835,24 +904,50 @@ function pintarSubs() {
 
 /* ---------- Hoja de ruta ---------- */
 const HITOS = [
-  ["Mes 1", "Month 1", "Asegurar el coco", "Secure the coconuts", "Cartas de intención con productores de la Costanera o Urabá: cuántos cocos por semana, a qué precio y en qué temporadas.", "Letters of intent with growers on the coast or in Urabá: how many nuts per week, at what price, in which seasons."],
+  ["Mes 1", "Month 1", "Asegurar el coco", "Secure the coconuts", "Cartas de intención con productores de la Costanera de Córdoba o el norte de Urabá: cuántos cocos por semana, a qué precio, con qué flete hasta Caucasia y en qué temporadas.", "Letters of intent with growers on the Córdoba coast or northern Urabá: how many nuts per week, price, freight to Caucasia and seasons."],
+  ["Mes 1–3", "Month 1–3", "Aliados en el Bajo Cauca", "Lower Cauca partners", "Asociaciones de campesinos, mineros en reconversión y víctimas de los seis municipios; SENA Caucasia para la formación.", "Farmer associations, miners shifting trades and victims’ groups from the six municipalities; SENA Caucasia for training."],
   ["Mes 1–2", "Month 1–2", "Escoger producto y ruta", "Choose product and route", "Aceite virgen por ruta seca para arrancar; probar con un lote piloto y llevar muestras a clientes.", "Virgin oil by the dry route to start; run a pilot batch and take samples to customers."],
   ["Mes 2", "Month 2", "Crear la empresa", "Set up the company", "Cámara de Comercio, RUT, cuenta bancaria y solicitud de marca ante la SIC.", "Chamber of Commerce, tax ID, bank account and trademark filing with the SIC."],
-  ["Mes 2–3", "Month 2–3", "Lote y diseño de la planta", "Site and plant design", "Uso de suelo, agua potable, energía trifásica y plano con flujo sucio → limpio.", "Land-use permit, potable water, three-phase power and a dirty → clean flow plan."],
+  ["Mes 2–3", "Month 2–3", "Lote y diseño de la planta", "Site and plant design", "Lote en Caucasia con uso de suelo industrial, agua potable, energía trifásica, acceso de camiones por la Troncal y plano con flujo sucio → limpio.", "Land-use permit, potable water, three-phase power and a dirty → clean flow plan."],
   ["Mes 3", "Month 3", "Financiación", "Financing", "Plan de negocio, cotizaciones de maquinaria y crédito o convocatorias para agroindustria.", "Business plan, machinery quotes and loans or agro-industry grant calls."],
   ["Mes 3–6", "Month 3–6", "Obra y compra de equipos", "Building and equipment", "Adecuación con pisos y paredes sanitarias; importación de prensa, filtro y secador.", "Sanitary floors and walls; importing press, filter and dryer."],
   ["Mes 6", "Month 6", "Montaje y pruebas", "Installation and trials", "Instalación, capacitación en BPM y lotes de prueba con análisis de laboratorio.", "Installation, GMP training and trial batches with lab tests."],
-  ["Mes 6–8", "Month 6–8", "Permisos sanitarios", "Sanitary approvals", "Concepto sanitario, vertimientos y trámite ante el INVIMA.", "Sanitary inspection, wastewater permit and INVIMA filing."],
-  ["Mes 8", "Month 8", "Primera botella", "First bottle", "Etiqueta aprobada, catálogo digital y venta por WhatsApp, tiendas naturistas y distribuidores.", "Approved label, digital catalogue and sales via WhatsApp, health shops and distributors."]
+  ["Mes 6–8", "Month 6–8", "Permisos sanitarios", "Sanitary approvals", "Concepto sanitario, permiso de vertimientos ante Corantioquia (Oficina Panzenú) y trámite ante el INVIMA.", "Sanitary inspection, wastewater permit and INVIMA filing."],
+  ["Mes 8", "Month 8", "Primera botella", "First bottle", "Etiqueta aprobada «hecho en el Bajo Cauca», catálogo digital y venta por WhatsApp, tiendas naturistas y distribuidores de la región.", "Approved label, digital catalogue and sales via WhatsApp, health shops and distributors."],
+  ["Año 1 en adelante", "Year 1 onwards", "Sembrar coco en la región", "Plant coconuts in the region", "Alianzas para sembrar cocotales en fincas del Bajo Cauca y bajar el flete desde la costa.", "Partnerships to plant coconut groves on Lower Cauca farms and cut freight from the coast."]
 ];
 function pintarHitos() { $("#hitos").innerHTML = HITOS.map(h => `<div class="hito reveal in"><span class="mes">${t(h[0], h[1])}</span><b>${t(h[2], h[3])}</b><p>${t(h[4], h[5])}</p></div>`).join(""); }
+
+/* ---------- Bajo Cauca ---------- */
+const MUNIS = [
+  ["Caucasia", "Planta y distribución", "Plant and distribution", "Centro económico de la región, sobre la Troncal de Occidente. Sede natural de la planta.", "The region’s economic hub on the main western highway. Natural home for the plant."],
+  ["El Bagre", "Siembra y SENA", "Planting and SENA", "Clima cálido de 27,6 °C y sede del SENA: cocotales nuevos y operarios formados.", "Warm 27.6 °C climate and a SENA campus: new groves and trained operators."],
+  ["Cáceres", "Reconversión", "Reconversion", "Uno de los pueblos más antiguos de Antioquia: tierras para pasar de la mina al cultivo.", "One of Antioquia’s oldest towns: land to move from mining to farming."],
+  ["Nechí", "Río y ciénagas", "River and wetlands", "Sobre el río Nechí: fincas ribereñas y transporte fluvial.", "On the Nechí river: riverside farms and river transport."],
+  ["Tarazá", "Sustitución", "Substitution", "Campesinos que buscan cultivos legales con mercado asegurado.", "Farmers looking for legal crops with a guaranteed buyer."],
+  ["Zaragoza", "Asociatividad", "Cooperatives", "Comunidades organizadas que ya le apuestan a proyectos productivos como la miel.", "Organised communities already betting on productive projects such as honey."]
+];
+function pintarMunis() {
+  $("#munis").innerHTML = MUNIS.map((m, i) => { const f = fotoDe("campo", i); return `<div class="muni reveal in"><div class="foto" style="${f ? `background-image:url('${f.archivo}')` : ""}"></div><div class="tx"><span class="rol">${t(m[1], m[2])}</span><h3>${m[0]}</h3><p>${t(m[3], m[4])}</p></div></div>`; }).join("");
+}
+const FASES = [
+  ["descascarado", "Fase 1 · años 1 y 2", "Phase 1 · years 1–2", "Comprar en la costa", "Buy from the coast", "La planta en Caucasia compra coco maduro en la Costanera de Córdoba (Moñitos, San Bernardo del Viento, Puerto Escondido) y el norte de Urabá.", "The Caucasia plant buys mature coconuts on the Córdoba coast (Moñitos, San Bernardo del Viento, Puerto Escondido) and northern Urabá.",
+    ["Contratos de compra por semana", "Descascarar en origen para pagar menos flete", "La estopa se queda allá como abono"], ["Weekly purchase contracts", "Dehusk at origin to pay less freight", "Husks stay there as mulch"]],
+  ["campo", "Fase 2 · desde el año 1", "Phase 2 · from year 1", "Sembrar en el Bajo Cauca", "Plant in the Lower Cauca", "Con la planta como compradora asegurada, fincas y asociaciones de la región siembran cocotales; el clima de 27 a 28 °C acompaña.", "With the plant as a guaranteed buyer, local farms and associations plant groves; the 27–28 °C climate helps.",
+    ["Viveros con semilla certificada", "Asistencia técnica con la Secretaría de Agricultura y el SENA", "Tierras que vienen de la minería o la coca"], ["Nurseries with certified seed", "Technical help from the Agriculture Department and SENA", "Land coming out of mining or coca"]],
+  ["aceite", "Fase 3 · cuando produzcan", "Phase 3 · once groves bear", "Coco del Bajo Cauca", "Lower Cauca coconuts", "Cuando los cocotales de la región empiecen a producir, baja el flete, sube el margen y el aceite puede decir «hecho en el Bajo Cauca».", "When the region’s groves bear fruit, freight drops, margins rise and the oil can say «made in the Lower Cauca».",
+    ["Menos costo por litro", "Empleo rural en los seis municipios", "Marca regional para vender en Medellín y la Costa"], ["Lower cost per litre", "Rural jobs in all six municipalities", "A regional brand for Medellín and the coast"]]
+];
+function pintarFases() {
+  $("#fases").innerHTML = FASES.map((f, i) => { const ft = fotoDe(f[0], i + 2); return `<div class="fase reveal in"><div class="ph" style="${ft ? `background-image:url('${ft.archivo}')` : ""}"><span>${t(f[1], f[2])}</span></div><div class="t"><h3>${t(f[3], f[4])}</h3><p>${t(f[5], f[6])}</p><ul>${(L === "en" ? f[8] : f[7]).map(x => `<li>${x}</li>`).join("")}</ul></div></div>`; }).join("");
+}
 
 /* ---------- Pie ---------- */
 function pintarHora() { $("#horaCol").textContent = t("Hora Colombia: ", "Colombia time: ") + new Date().toLocaleString(L === "en" ? "en-US" : "es-CO", { timeZone: "America/Bogota", dateStyle: "medium", timeStyle: "short" }); }
 setInterval(pintarHora, 30000);
 $("#btnCompartir").onclick = async () => {
   const url = "https://planta-aceite-coco.netlify.app/";
-  const txt = t("Cómo montar una planta de aceite de coco en Colombia, paso a paso", "How to set up a coconut oil plant in Colombia, step by step");
+  const txt = t("Una fábrica de aceite de coco para el Bajo Cauca antioqueño: cómo montarla en Caucasia", "A coconut oil factory for Antioquia’s Lower Cauca: how to build it in Caucasia");
   if (navigator.share) { try { await navigator.share({ title: document.title, text: txt, url }); } catch (e) {} }
   else location.href = "https://wa.me/?text=" + encodeURIComponent(txt + " " + url);
 };

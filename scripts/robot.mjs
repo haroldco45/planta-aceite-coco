@@ -11,13 +11,18 @@ const BUSQUEDAS = [
   { q: "Fedecoco OR \"cadena del coco\" OR \"productores de coco\"", idioma: "es" },
   { q: "\"precio del coco\" OR \"precio del aceite de coco\"", idioma: "es" },
   { q: "\"coconut oil\" prices market", idioma: "en" },
-  { q: "\"virgin coconut oil\" production", idioma: "en" }
+  { q: "\"virgin coconut oil\" production", idioma: "en" },
+  // Bajo Cauca antioqueño: agro, proyectos productivos, reconversión y emprendimiento
+  { q: "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"", idioma: "es", grupo: "region" },
+  { q: "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta", idioma: "es", grupo: "region" },
+  { q: "\"Bajo Cauca\" reconversión OR sustitución OR \"minería\" alternativas", idioma: "es", grupo: "region" },
+  { q: "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores", idioma: "es", grupo: "region" }
 ];
 
 // tema = la sección de la app donde se usa la foto
 const FOTOS = [
   { q: "virgin coconut oil", tema: "aceite" },
-  { q: "coconut oil jar", tema: "aceite" },
+  { q: "coconut oil making", tema: "aceite" },
   { q: "coconut oil production", tema: "planta" },
   { q: "coconut processing factory", tema: "planta" },
   { q: "oil expeller machine", tema: "prensa" },
@@ -38,7 +43,7 @@ const limpiar = s => (s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+
 const tag = (xml, t) => { const m = xml.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)); return m ? limpiar(m[1]) : ""; };
 const UA = { "User-Agent": "PlantaAceiteCocoBot/1.0 (Vibras Positivas HM; github.com/haroldco45/planta-aceite-coco)" };
 
-async function noticias({ q, idioma }) {
+async function noticias({ q, idioma, grupo = "coco" }) {
   const en = idioma === "en";
   const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:30d")}&hl=${en ? "en-US" : "es-419"}&gl=${en ? "US" : "CO"}&ceid=${en ? "US:en" : "CO:es-419"}`;
   const r = await fetch(url, { headers: UA });
@@ -48,7 +53,7 @@ async function noticias({ q, idioma }) {
     const fuente = tag(it, "source");
     let titulo = tag(it, "title");
     if (fuente && titulo.endsWith(" - " + fuente)) titulo = titulo.slice(0, -(fuente.length + 3));
-    return { titulo, enlace: tag(it, "link"), fuente, fecha: new Date(tag(it, "pubDate")).toISOString(), tema: q, idioma };
+    return { titulo, enlace: tag(it, "link"), fuente, fecha: new Date(tag(it, "pubDate")).toISOString(), tema: q, idioma, grupo };
   });
 }
 
@@ -70,7 +75,7 @@ async function buscarFotos(q) {
   }).filter(f => f.thumb && /jpe?g/i.test(f.mime || "") && f.ancho >= 900 && f.ancho > f.alto * 1.05
     && /(CC|Public domain|PD)/i.test(f.licencia)
     && /coconut|cocos|coco\b|copra|coprah|expeller|oil press|coir|kelapa|cocotero/i.test(f.titulo)
-    && !/map|logo|diagram|drawing|stamp|crab|cake|curry|recipe|chart|label|advert/i.test(f.titulo));
+    && !/map|logo|diagram|drawing|stamp|crab|cake|curry|recipe|chart|label|advert|symbol|jar|doughnut|soap|button|brand|bottle of/i.test(f.titulo));
 }
 
 async function bajar(url, destino) {
@@ -89,18 +94,22 @@ for (const b of BUSQUEDAS) {
 if (todas.length) {
   const vistos = new Set();
   salida.noticias = todas
-    .filter(n => n.titulo && /\bcocos?\b|cocoteros?|coconuts?|copra|aceite de coco|láuric/i.test(n.titulo)
+    .filter(n => n.titulo && (n.grupo === "region"
+        ? /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i.test(n.titulo + " " + n.fuente)
+          && /agro|campo|campesin|cultiv|siembr|cosech|productiv|productor|emprend|empresa|empleo|planta|industria|reconversi|sustituci|asociaci|cooperativ|coco|cacao|arroz|maíz|ganad|pesca|feria|mercado/i.test(n.titulo)
+          && !/asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient/i.test(n.titulo)
+        : /\bcocos?\b|cocoteros?|coconuts?|copra|aceite de coco|láuric/i.test(n.titulo))
       && !/chanel|tipo de cambio|exchange rate|crypto|token|gauff|coco jones|coco bandicoot|cóctel|cocktail|receta|recipe|cocaína|coca\b/i.test(n.titulo)
       && !vistos.has(n.titulo.toLowerCase()) && vistos.add(n.titulo.toLowerCase()))
     .sort((a, b) => b.fecha.localeCompare(a.fecha))
-    .slice(0, 30);
+    .slice(0, 40);
 }
 writeFileSync("data/hoy.json", JSON.stringify(salida, null, 2));
 console.log(`Noticias listas ${salida.actualizado}: ${salida.noticias.length}`);
 
 // ---------- Fotos reales (semanal, o la primera vez si hay fotos semilla) ----------
 const fotosPrev = existsSync("data/fotos.json") ? JSON.parse(readFileSync("data/fotos.json", "utf8")) : null;
-const viejas = !fotosPrev || fotosPrev.semilla || fotosPrev.v !== 3
+const viejas = !fotosPrev || fotosPrev.semilla || fotosPrev.v !== 4
   || (Date.now() - new Date(fotosPrev.fecha).getTime()) > 7 * 864e5 || process.env.FORZAR_FOTOS === "1";
 if (viejas) {
   mkdirSync("img/fotos", { recursive: true });
@@ -127,7 +136,7 @@ if (viejas) {
       execSync(`convert "${portada.archivo}" -resize 1200x630^ -gravity center -extent 1200x630 -quality 82 img/fotos/og-planta.jpg`);
       execSync(`for f in img/fotos/planta-*.jpg; do mogrify -resize 1600x1600\\> -quality 80 "$f"; done`, { shell: "/bin/bash" });
     } catch (e) { console.error("ImageMagick:", e.message); }
-    writeFileSync("data/fotos.json", JSON.stringify({ v: 3, fecha: new Date().toISOString(), fotos: elegidas }, null, 2));
+    writeFileSync("data/fotos.json", JSON.stringify({ v: 4, fecha: new Date().toISOString(), fotos: elegidas }, null, 2));
     console.log("Fotos nuevas:", elegidas.length);
   } else {
     console.log("Pocas fotos nuevas, se dejan las actuales:", elegidas.length);
