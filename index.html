@@ -304,6 +304,45 @@ h2{font-size:clamp(1.9rem,6vw,3.1rem);font-weight:900;margin-bottom:14px}
 .acDatos span{font-size:.82rem;color:var(--gris)}
 .mini2{font-size:.76rem;color:var(--gris);margin-top:10px}
 
+/* Documentos */
+.docGrupo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:16px}
+.doc{border:1px solid #ece2c8;border-radius:16px;padding:16px;background:var(--pulpa);animation:entra .4s ease both}
+.doc b{display:block;font-size:1rem}
+.doc p{font-size:.88rem;color:var(--gris);margin-top:4px}
+.doc .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.doc .meta span{font:700 .72rem Inter;padding:4px 8px;border-radius:8px;background:#fff;border:1px solid #e2d6b8}
+.doc .meta span.n{background:var(--tierra);color:var(--oro);border-color:var(--tierra)}
+.doc .meta span.f{cursor:pointer;background:var(--oro);border-color:var(--oro);color:var(--noche)}
+.inp{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #e2d6b8;font:500 1rem Inter;background:#fff;color:var(--tinta)}
+.planillas{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:16px}
+@media(max-width:600px){.planillas{grid-template-columns:1fr 1fr;gap:8px}.pll{min-height:104px;padding:12px}.pll b{font-size:.9rem}}
+.pll{position:relative;text-align:left;border:0;cursor:pointer;border-radius:16px;overflow:hidden;min-height:120px;padding:14px;color:#fff;background:var(--tierra);display:flex;flex-direction:column;justify-content:flex-end;transition:transform .2s}
+.pll:hover{transform:translateY(-3px)}
+.pll .ph{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.35}
+.pll *{position:relative}
+.pll small{font:800 .68rem Inter;letter-spacing:.1em;color:var(--oro)}
+.pll b{font:800 1rem Inter;margin-top:2px}
+.pll em{font-style:normal;font-size:.75rem;color:#e3d7bd;margin-top:4px}
+.pll.on{outline:3px solid var(--oro)}
+.formBox{margin-top:18px}
+.form{background:var(--pulpa);border:1px solid #ece2c8;border-radius:var(--radio);padding:20px}
+.form h3{font-size:1.4rem}
+.form .cod{font:700 .78rem Inter;color:var(--cascara);margin:4px 0 14px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.fgrid label{display:block;font:700 .82rem Inter;margin-bottom:4px}
+.fgrid .inp{padding:10px 12px;font-size:.95rem}
+.fgrid .calc{padding:10px 12px;border-radius:12px;background:var(--crema);font:800 .95rem Inter;color:var(--cascara)}
+.alerta{margin-top:12px;padding:12px 14px;border-radius:12px;background:#fdeae5;color:#8c2f1d;font:600 .9rem Inter;display:none}
+.alerta.ok{background:#e8f3df;color:#2f5f17}
+.fbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.fbtns .btn{padding:12px 16px;font-size:.9rem}
+.btn.borde{background:#fff;border:1px solid #d9c99f;color:var(--tinta)}
+.tabla{overflow-x:auto;margin-top:16px}
+.tabla table{border-collapse:collapse;width:100%;font-size:.82rem;background:#fff}
+.tabla th,.tabla td{border:1px solid #ece2c8;padding:7px 8px;text-align:left;white-space:nowrap}
+.tabla th{background:var(--tierra);color:var(--oro);font-weight:700}
+.tabla td.mal{background:#fdeae5;color:#8c2f1d;font-weight:700}
+
 /* Fuentes y pie */
 .fuentes{font-size:.88rem;color:var(--gris);columns:2 320px;column-gap:28px;margin-top:20px}
 .fuentes li{margin:0 0 8px 18px;break-inside:avoid}
@@ -326,6 +365,7 @@ footer .btns{justify-content:center;margin:18px 0}
     <a href="#equipos"><span class="es">Maquinaria</span><span class="en">Machinery</span></a>
     <a href="#montaje"><span class="es">Montaje</span><span class="en">Layout</span></a>
     <a href="#normas"><span class="es">Normas</span><span class="en">Rules</span></a>
+    <a href="#documentos"><span class="es">Documentos</span><span class="en">Documents</span></a>
     <a href="#calculadora"><span class="es">Calculadora</span><span class="en">Calculator</span></a>
   </nav>
   <div class="lang"><button data-l="es" class="on">ES</button><button data-l="en">EN</button></div>
@@ -555,6 +595,30 @@ footer .btns{justify-content:center;margin:18px 0}
   </div>
 </section>
 
+
+<!-- DOCUMENTOS Y PLANILLAS -->
+<section id="documentos" style="background:#fff">
+  <div class="wrap">
+    <div class="kicker"><span class="es">Papeles de la planta</span><span class="en">Plant paperwork</span></div>
+    <h2 class="reveal"><span class="es">Documentos, plantillas y planillas</span><span class="en">Documents, templates and logs</span></h2>
+    <p class="lead reveal es">Lo que no está escrito no existe para la autoridad sanitaria. Aquí está todo el papeleo de una planta de aceite de coco, organizado, y abajo las planillas listas para llenar desde el celular.</p>
+    <p class="lead reveal en">What is not written down does not exist for the health authority. Here is all the paperwork of a coconut oil plant, organised, with the logs below ready to fill in from your phone.</p>
+
+    <div class="rutas filtros" id="docTabs"></div>
+    <div class="docGrupo" id="docGrupo"></div>
+
+    <h3 class="plSub reveal"><span class="es">Planillas digitales</span><span class="en">Digital logs</span></h3>
+    <p class="lead es">Escoge una planilla, llénala y guárdala. Se queda guardada en este celular, se puede bajar en Excel (CSV), imprimir el formato en blanco o mandar el registro por WhatsApp. Si un valor se sale del límite, la app avisa.</p>
+    <p class="lead en">Pick a log, fill it in and save it. It stays on this phone and can be downloaded as Excel (CSV), printed as a blank form or sent by WhatsApp. If a value is out of range, the app warns you.</p>
+    <div class="caja" style="margin-top:16px">
+      <div class="campo"><label for="plantaNombre"><span class="es">Nombre de la planta (sale en los formatos)</span><span class="en">Plant name (printed on the forms)</span></label>
+        <input id="plantaNombre" class="inp" placeholder="Planta de Aceite de Coco · Caucasia"></div>
+    </div>
+    <div class="planillas" id="planillas"></div>
+    <div class="formBox" id="formBox"></div>
+  </div>
+</section>
+
 <!-- CALCULADORA -->
 <section id="calculadora">
   <div class="wrap">
@@ -721,6 +785,9 @@ footer .btns{justify-content:center;margin:18px 0}
       <li>Decreto 1469 de 2025 / Decreto 0159 de 2026 — salario mínimo 2026.</li>
       <li>Falabella y Farmatodo Colombia — precios al público, diciembre 2026.</li>
       <li>Semana — El Bajo Cauca, capital y municipios (2024).</li>
+      <li>Ministerio de Salud — Resolución 2674 de 2013 (BPM y plan de saneamiento).</li>
+      <li>Ministerios de Protección Social y Ambiente — Resolución 2115 de 2007 (calidad del agua para consumo humano).</li>
+      <li>Asian and Pacific Coconut Community — APCC Quality Standard for Virgin Coconut Oil (humedad, ácidos grasos libres, peróxidos).</li>
       <li>Portafolio / IDEAM — temperaturas promedio de Caucasia y El Bagre.</li>
       <li>Fedecoco / ITC — Manual del Cocotero (requerimientos de clima).</li>
       <li>El Colombiano — Caucasia, centro económico del Bajo Cauca.</li>
@@ -759,7 +826,7 @@ function aplicarIdioma() {
   document.documentElement.lang = L;
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
   $("#buscar").placeholder = t("Buscar en las noticias: precio, Córdoba, INVIMA…", "Search the news: price, Córdoba, INVIMA…");
-  pintarCinta(); pintarMunis(); pintarFases(); pintarPL(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
+  pintarCinta(); pintarMunis(); pintarFases(); pintarPL(); pintarDocs(); pintarPlanillas(); pintarPasos(); pintarMaquinas(); pintarZona(zonaActual); pintarCampos(); pintarSubs(); pintarHitos(); pintarNoticias(); pintarEstado(); pintarHora();
 }
 document.querySelectorAll(".lang button").forEach(b => b.onclick = () => { L = b.dataset.l; try { localStorage.setItem("planta-lang", L); } catch (e) {} aplicarIdioma(); });
 
@@ -817,7 +884,7 @@ async function cargarFotos() {
   try { robot = (await (await fetch("data/fotos.json?t=" + Date.now(), { cache: "no-store" })).json()).fotos || []; } catch (e) {}
   try { campo = (await (await fetch("data/campo.json", { cache: "no-store" })).json()).fotos || []; } catch (e) {}
   FOTOS = [...robot.filter(f => f.tema !== "campo"), ...campo, ...robot.filter(f => f.tema === "campo")];
-  ponerFotos(); pintarMunis(); pintarFases(); pintarPasos(); pintarSubs(); rotarHero();
+  ponerFotos(); pintarPlanillas(); pintarMunis(); pintarFases(); pintarPasos(); pintarSubs(); rotarHero();
 }
 setInterval(rotarHero, 7000);
 
@@ -1082,6 +1149,238 @@ function pintarPL() {
   $("#plFicha").innerHTML = PL_FICHA.map(d => `<div class="dato reveal in"><small>${t(d[0], d[1])}</small><p>${t(d[2], d[3])}</p>${d[4] ? `<div class="chips">${d[4].map(c => `<span>${c}</span>`).join("")}</div>` : ""}</div>`).join("");
   $("#plLecciones").innerHTML = PL_LECC.map((l, i) => `<div class="leccion reveal in"><i>${i + 1}</i><b>${t(l[0], l[1])}</b><p>${t(l[2], l[3])}</p></div>`).join("");
   $("#acDatos").innerHTML = AC_DATOS.map(d => `<div><b>${d[0]}</b><span>${t(d[1], d[2])}</span></div>`).join("");
+}
+
+
+/* ---------- Documentos de la planta ---------- */
+const DOCS = [
+  { g: ["Legales y permisos", "Legal and permits"], items: [
+    ["Matrícula mercantil y RUT", "Business registration and tax ID", "Cámara de Comercio de Medellín para Antioquia y DIAN. Se renueva la matrícula cada año.", "Chamber of Commerce and DIAN. Registration renewed every year.", "Anual", "Yearly", "Código de Comercio"],
+    ["Concepto de uso de suelo", "Land-use certificate", "La Alcaldía de Caucasia certifica que el lote puede tener una planta de alimentos.", "Caucasia's mayor's office certifies the site can host a food plant.", "Una vez", "Once", "POT municipal"],
+    ["Concepto sanitario", "Sanitary inspection report", "Acta de visita de la autoridad sanitaria. Hay que guardarla y corregir lo que pidan.", "Health authority visit report. Keep it and fix what they ask.", "Cada visita", "Each visit", "Res. 2674/2013"],
+    ["Registro, permiso o notificación sanitaria", "Sanitary registration", "Lo expide el INVIMA según el riesgo del producto. Sin esto no se puede vender el aceite.", "Issued by INVIMA according to product risk. Without it the oil cannot be sold.", "Según vigencia", "Per validity", "INVIMA"],
+    ["Permiso de vertimientos", "Wastewater permit", "Ante Corantioquia, Oficina Territorial Panzenú. Se acompaña de caracterizaciones del agua residual.", "From Corantioquia, Panzenú office, with wastewater analyses.", "Según permiso", "Per permit", "Decreto 1076/2015"],
+    ["Certificado de bomberos", "Fire safety certificate", "Extintores, rutas de evacuación y señalización revisados por bomberos.", "Extinguishers, exits and signage checked by the fire department.", "Anual", "Yearly", "Ley 1575/2012"],
+    ["Registro de marca", "Trademark", "Solicitud ante la SIC para proteger el nombre del aceite.", "SIC filing to protect the oil's name.", "Cada 10 años", "Every 10 years", "Decisión 486 CAN"]
+  ]},
+  { g: ["Plan de saneamiento", "Sanitation plan"], items: [
+    ["Programa de limpieza y desinfección", "Cleaning and disinfection programme", "Procedimientos por área y equipo: producto, concentración, tiempo de contacto y frecuencia.", "Procedures per area and equipment: product, concentration, contact time and frequency.", "Diario", "Daily", "Res. 2674/2013 art. 26", "limpieza"],
+    ["Programa de manejo de residuos", "Waste management programme", "Estopa, concha, torta, residuos ordinarios y peligrosos: dónde se guardan y a dónde van.", "Husk, shell, cake, ordinary and hazardous waste: storage and destination.", "Diario", "Daily", "Res. 2674/2013 art. 26", "residuos"],
+    ["Programa de control integral de plagas", "Integrated pest control programme", "Mapa de trampas, inspecciones y certificados de la empresa fumigadora.", "Trap map, inspections and pest control company certificates.", "Semanal", "Weekly", "Res. 2674/2013 art. 26", "plagas"],
+    ["Programa de abastecimiento de agua potable", "Potable water programme", "Cloro residual y pH diarios, lavado del tanque y análisis de laboratorio del agua.", "Daily residual chlorine and pH, tank washing and lab water analyses.", "Diario", "Daily", "Res. 2674/2013 y 2115/2007", "agua"]
+  ]},
+  { g: ["Personal", "Staff"], items: [
+    ["Certificado médico de manipuladores", "Food handler medical certificate", "Cada persona que toca el producto debe tener su certificado de aptitud.", "Everyone who touches the product needs a fitness certificate.", "Anual", "Yearly", "Res. 2674/2013 art. 11"],
+    ["Plan de capacitación", "Training plan", "Temas de BPM, manipulación de alimentos y seguridad, con registro de asistencia.", "GMP, food handling and safety topics with attendance records.", "Continuo", "Ongoing", "Res. 2674/2013 art. 12-13", "capacitacion"],
+    ["Control de dotación e higiene", "Uniform and hygiene checks", "Uniforme limpio, cofia, tapabocas, uñas cortas, sin joyas.", "Clean uniform, hairnet, mask, short nails, no jewellery.", "Diario", "Daily", "Res. 2674/2013 art. 14"]
+  ]},
+  { g: ["Producción y calidad", "Production and quality"], items: [
+    ["Recepción de materia prima", "Raw material receiving", "Cuántos cocos llegan, de qué proveedor y vereda, cuántos se rechazan y por qué.", "How many coconuts arrive, from which supplier and village, how many are rejected and why.", "Cada llegada", "Each delivery", "Res. 2674/2013 art. 16", "recepcion"],
+    ["Registro de producción por lote", "Batch production record", "Cada lote con su código: cocos procesados, litros obtenidos y rendimiento.", "Each batch with its code: coconuts processed, litres obtained and yield.", "Cada lote", "Each batch", "Trazabilidad", "produccion"],
+    ["Control de secado", "Drying control", "Temperatura del secador y humedad de la pulpa, hora por hora.", "Dryer temperature and meat moisture, hour by hour.", "Cada hora", "Hourly", "Proceso", "secado"],
+    ["Análisis de calidad del aceite", "Oil quality analysis", "Humedad, acidez libre e índice de peróxidos de cada lote; olor, color y sabor.", "Moisture, free fatty acids and peroxide value per batch; smell, colour and taste.", "Cada lote", "Each batch", "Res. 2154/2012 · APCC", "calidad"],
+    ["Envasado y rotulado", "Filling and labelling", "Presentación, unidades, lote y fecha de vencimiento en cada envase.", "Size, units, batch and expiry date on every container.", "Cada lote", "Each batch", "Res. 5109/2005 y 810/2021", "envasado"],
+    ["Fichas técnicas", "Technical data sheets", "Del aceite y de cada insumo: envases, tapas, etiquetas, desinfectantes.", "For the oil and each input: containers, caps, labels, disinfectants.", "Al cambiar", "On change", "BPM"],
+    ["Mantenimiento y calibración", "Maintenance and calibration", "Hoja de vida de cada máquina y calibración de balanzas y termómetros.", "Log for each machine and calibration of scales and thermometers.", "Mensual", "Monthly", "Res. 2674/2013 art. 9", "mantenimiento"]
+  ]},
+  { g: ["Venta y trazabilidad", "Sales and traceability"], items: [
+    ["Despachos", "Dispatches", "Qué lote salió, para qué cliente, cuántas unidades y con qué factura.", "Which batch left, to which customer, how many units and invoice.", "Cada despacho", "Each dispatch", "Trazabilidad", "despacho"],
+    ["Quejas y reclamos", "Complaints", "Qué pasó, con qué lote y qué se hizo.", "What happened, which batch and what was done.", "Cuando ocurra", "When it happens", "BPM", "quejas"],
+    ["Plan de retiro de producto", "Product recall plan", "Cómo recoger un lote del mercado si sale malo. Se ensaya una vez al año.", "How to pull a batch from the market if it fails. Drilled once a year.", "Anual", "Yearly", "BPM"],
+    ["Listado de proveedores", "Supplier list", "Productores de coco y de insumos, con su evaluación.", "Coconut and input suppliers, with their evaluation.", "Semestral", "Every 6 months", "BPM"]
+  ]},
+  { g: ["Seguridad y salud en el trabajo", "Occupational safety"], items: [
+    ["Sistema de gestión SG-SST", "OSH management system", "Política, matriz de peligros, plan de emergencias y reporte de accidentes.", "Policy, hazard matrix, emergency plan and accident reporting.", "Anual", "Yearly", "Decreto 1072/2015 · Res. 0312/2019"],
+    ["Entrega de elementos de protección", "PPE delivery", "Guantes, botas, protección auditiva para la descascaradora y la prensa.", "Gloves, boots, hearing protection for the dehusker and press.", "Cada entrega", "Each delivery", "SG-SST"],
+    ["Afiliaciones", "Social security", "EPS, pensión, ARL y caja de compensación de cada trabajador.", "Health, pension, occupational risk and family fund for each worker.", "Mensual", "Monthly", "Ley 100/1993"]
+  ]}
+];
+let docTab = 0;
+function pintarDocs() {
+  $("#docTabs").innerHTML = DOCS.map((d, i) => `<button data-i="${i}" class="${i === docTab ? "on" : ""}">${t(d.g[0], d.g[1])}</button>`).join("");
+  document.querySelectorAll("#docTabs button").forEach(b => b.onclick = () => { docTab = +b.dataset.i; pintarDocs(); });
+  $("#docGrupo").innerHTML = DOCS[docTab].items.map((d, i) => `<div class="doc" style="animation-delay:${i * 40}ms"><b>${t(d[0], d[1])}</b><p>${t(d[2], d[3])}</p><div class="meta"><span>${t(d[4], d[5])}</span><span class="n">${d[6]}</span>${d[7] ? `<span class="f" data-p="${d[7]}">${t("Llenar planilla", "Fill in log")}</span>` : ""}</div></div>`).join("");
+  document.querySelectorAll("#docGrupo .f").forEach(b => b.onclick = () => abrirPlanilla(b.dataset.p, true));
+}
+
+/* ---------- Planillas digitales ---------- */
+// tipo: t texto, n número, d fecha, h hora, s opciones, c calculado
+const PLANILLAS = {
+  recepcion: { cod: "FT-MP-01", tema: "descascarado", nom: ["Recepción de coco", "Coconut receiving"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["proveedor", "Proveedor", "Supplier", "t"], ["origen", "Vereda y municipio", "Village and town", "t"],
+    ["cocos", "Cocos recibidos", "Coconuts received", "n"], ["rechazo", "Cocos rechazados", "Rejected", "n"],
+    ["motivo", "Motivo del rechazo", "Reason", "s", ["Ninguno", "Inmaduro", "Podrido", "Partido", "Germinado"]],
+    ["precio", "Precio por coco ($)", "Price per coconut", "n"], ["flete", "Flete total ($)", "Total freight", "n"],
+    ["total", "Total a pagar", "Total to pay", "c", v => COP(((+v.cocos || 0) - (+v.rechazo || 0)) * (+v.precio || 0) + (+v.flete || 0))],
+    ["recibio", "Recibió", "Received by", "t"]],
+    revisar: v => (+v.rechazo > (+v.cocos || 0) * 0.1) ? t("Más del 10 % de rechazo: hablar con el proveedor.", "Over 10% rejected: talk to the supplier.") : "" },
+  produccion: { cod: "FT-PR-01", tema: "prensa", nom: ["Producción por lote", "Batch production"], campos: [
+    ["lote", "Lote", "Batch", "t", "auto"], ["fecha", "Fecha", "Date", "d"], ["ruta", "Ruta", "Route", "s", ["Seca · prensado en frío", "Húmeda · centrífuga", "Húmeda · fermentación"]],
+    ["cocos", "Cocos procesados", "Coconuts processed", "n"], ["pulpa", "Kg de pulpa", "Kg of meat", "n"], ["litros", "Litros de aceite", "Litres of oil", "n"],
+    ["rend", "Cocos por litro", "Coconuts per litre", "c", v => (+v.litros ? (+v.cocos / +v.litros).toFixed(1) : "–")],
+    ["inicio", "Hora inicio", "Start", "h"], ["fin", "Hora fin", "End", "h"], ["resp", "Responsable", "In charge", "t"]],
+    revisar: v => (+v.litros && +v.cocos / +v.litros > 20) ? t("Rendimiento bajo: más de 20 cocos por litro. Revisar madurez del coco y la prensa.", "Low yield: over 20 coconuts per litre. Check coconut maturity and the press.") : "" },
+  secado: { cod: "FT-PR-02", tema: "copra", nom: ["Control de secado", "Drying control"], campos: [
+    ["lote", "Lote", "Batch", "t", "auto"], ["fecha", "Fecha", "Date", "d"], ["hora", "Hora", "Time", "h"],
+    ["temp", "Temperatura del secador (°C)", "Dryer temperature (°C)", "n"], ["hum", "Humedad de la pulpa (%)", "Meat moisture (%)", "n"], ["oper", "Operario", "Operator", "t"]],
+    revisar: v => fueraDe("secado", "temp", v.temp) ? t("Temperatura fuera de 40–50 °C: el aceite puede perder calidad o la pulpa no seca bien.", "Temperature outside 40–50 °C: oil quality may drop or the meat may not dry well.") : "",
+    limites: { temp: [40, 50] } },
+  calidad: { cod: "FT-CA-01", tema: "aceite", nom: ["Calidad del aceite", "Oil quality"], campos: [
+    ["lote", "Lote", "Batch", "t", "auto"], ["fecha", "Fecha", "Date", "d"], ["hum", "Humedad (%) · máx 0,1", "Moisture (%) · max 0.1", "n"],
+    ["agl", "Ácidos grasos libres (%) · máx 0,2", "Free fatty acids (%) · max 0.2", "n"], ["perox", "Peróxidos (meq/kg) · máx 3", "Peroxide (meq/kg) · max 3", "n"],
+    ["sens", "Olor, color y sabor", "Smell, colour, taste", "s", ["Conforme", "No conforme"]],
+    ["dict", "Dictamen", "Verdict", "c", v => planillaMal("calidad", v) ? t("RETENIDO", "ON HOLD") : t("APROBADO", "APPROVED")], ["analista", "Analista", "Analyst", "t"]],
+    limites: { hum: [null, 0.1], agl: [null, 0.2], perox: [null, 3] },
+    revisar: v => planillaMal("calidad", v) ? t("El lote no cumple el estándar de aceite virgen (APCC). No se despacha hasta revisar.", "Batch fails the virgin oil standard (APCC). Do not ship until reviewed.") : "" },
+  envasado: { cod: "FT-PR-03", tema: "aceite", nom: ["Envasado y rotulado", "Filling and labelling"], campos: [
+    ["lote", "Lote", "Batch", "t", "auto"], ["fecha", "Fecha", "Date", "d"], ["pres", "Presentación", "Size", "s", ["200 ml", "250 ml", "500 ml", "1 L", "Galón", "Granel"]],
+    ["unid", "Unidades", "Units", "n"], ["venc", "Fecha de vencimiento", "Expiry date", "d"], ["etiq", "Etiqueta con lote y vencimiento", "Label with batch and expiry", "s", ["Sí", "No"]], ["resp", "Responsable", "In charge", "t"]],
+    revisar: v => v.etiq === "No" ? t("No se puede despachar sin lote y vencimiento en la etiqueta.", "Cannot ship without batch and expiry on the label.") : "" },
+  limpieza: { cod: "FT-SA-01", tema: "rallado", nom: ["Limpieza y desinfección", "Cleaning and disinfection"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["hora", "Hora", "Time", "h"], ["area", "Área o equipo", "Area or equipment", "s", ["Recepción", "Descascarado", "Rallado", "Secador", "Prensa", "Filtro", "Tanques", "Envasado", "Bodega", "Baños"]],
+    ["prod", "Producto usado", "Product used", "t"], ["conc", "Concentración (ppm)", "Concentration (ppm)", "n"], ["resp", "Hizo", "Done by", "t"], ["verif", "Verificó", "Checked by", "t"]] },
+  agua: { cod: "FT-SA-02", tema: "planta", nom: ["Agua potable", "Potable water"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["punto", "Punto de muestra", "Sample point", "s", ["Tanque", "Llave de proceso", "Lavamanos"]],
+    ["cloro", "Cloro residual libre (mg/L) · 0,3–2,0", "Free residual chlorine (mg/L) · 0.3–2.0", "n"], ["ph", "pH · 6,5–9,0", "pH · 6.5–9.0", "n"],
+    ["olor", "Olor y color", "Smell and colour", "s", ["Aceptable", "No aceptable"]], ["resp", "Responsable", "In charge", "t"]],
+    limites: { cloro: [0.3, 2.0], ph: [6.5, 9.0] },
+    revisar: v => planillaMal("agua", v) ? t("Agua fuera de la Res. 2115 de 2007: no procesar hasta corregir.", "Water outside Res. 2115/2007: stop processing until fixed.") : "" },
+  plagas: { cod: "FT-SA-03", tema: "planta", nom: ["Control de plagas", "Pest control"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["tipo", "Tipo", "Type", "s", ["Inspección interna", "Fumigación", "Revisión de trampas"]],
+    ["trampas", "Trampas revisadas", "Traps checked", "n"], ["hallazgo", "Hallazgos", "Findings", "s", ["Ninguno", "Roedores", "Insectos", "Aves", "Otros"]],
+    ["accion", "Acción tomada", "Action taken", "t"], ["empresa", "Empresa o responsable", "Company or person", "t"]],
+    revisar: v => (v.hallazgo && v.hallazgo !== "Ninguno") ? t("Hay hallazgos: registrar la acción y avisar a la empresa de control de plagas.", "Findings present: record the action and notify the pest control company.") : "" },
+  residuos: { cod: "FT-SA-04", tema: "descascarado", nom: ["Residuos y subproductos", "Waste and by-products"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["tipo", "Tipo", "Type", "s", ["Estopa", "Concha", "Torta o harina", "Agua de coco", "Ordinarios", "Reciclables", "Peligrosos"]],
+    ["kg", "Cantidad (kg o L)", "Amount (kg or L)", "n"], ["destino", "Destino", "Destination", "s", ["Venta", "Caldera o secador", "Abono", "Gestor autorizado", "Recolección municipal"]], ["resp", "Responsable", "In charge", "t"]] },
+  despacho: { cod: "FT-CO-01", tema: "aceite", nom: ["Despachos", "Dispatches"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["cliente", "Cliente", "Customer", "t"], ["municipio", "Municipio", "Town", "t"], ["lote", "Lote", "Batch", "t"],
+    ["pres", "Presentación", "Size", "s", ["200 ml", "250 ml", "500 ml", "1 L", "Galón", "Granel"]], ["unid", "Unidades", "Units", "n"],
+    ["factura", "Factura", "Invoice", "t"], ["transp", "Transportador", "Carrier", "t"]] },
+  capacitacion: { cod: "FT-TH-01", tema: "planta", nom: ["Capacitación", "Training"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["tema", "Tema", "Topic", "s", ["Buenas Prácticas de Manufactura", "Manipulación de alimentos", "Limpieza y desinfección", "Seguridad con máquinas", "Primeros auxilios", "Otro"]],
+    ["horas", "Horas", "Hours", "n"], ["asist", "Asistentes (nombres)", "Attendees (names)", "t"], ["capac", "Capacitador", "Trainer", "t"]] },
+  mantenimiento: { cod: "FT-MT-01", tema: "prensa", nom: ["Mantenimiento", "Maintenance"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["equipo", "Equipo", "Equipment", "s", ["Descascaradora", "Ralladora", "Secador", "Prensa", "Extractor de leche", "Centrífuga", "Filtro prensa", "Envasadora", "Balanza", "Termómetro"]],
+    ["tipo", "Tipo", "Type", "s", ["Preventivo", "Correctivo", "Calibración"]], ["desc", "Qué se hizo", "What was done", "t"], ["resp", "Responsable", "In charge", "t"], ["prox", "Próximo mantenimiento", "Next service", "d"]] },
+  quejas: { cod: "FT-CO-02", tema: "aceite", nom: ["Quejas y reclamos", "Complaints"], campos: [
+    ["fecha", "Fecha", "Date", "d"], ["cliente", "Cliente", "Customer", "t"], ["lote", "Lote", "Batch", "t"],
+    ["motivo", "Motivo", "Reason", "s", ["Olor rancio", "Color o turbidez", "Envase dañado", "Etiqueta", "Entrega", "Otro"]], ["detalle", "Detalle", "Details", "t"], ["accion", "Acción tomada", "Action taken", "t"]] }
+};
+let plActual = null;
+const hoyBog = () => new Date().toLocaleDateString("sv-SE", { timeZone: "America/Bogota" });
+const horaBogC = () => new Date().toLocaleTimeString("es-CO", { timeZone: "America/Bogota", hour: "2-digit", minute: "2-digit", hour12: false });
+function leerReg(k) { try { return JSON.parse(localStorage.getItem("planta-pl-" + k) || "[]"); } catch (e) { return []; } }
+function guardarReg(k, arr) { try { localStorage.setItem("planta-pl-" + k, JSON.stringify(arr)); return true; } catch (e) { return false; } }
+function loteNuevo() {
+  const d = hoyBog().replace(/-/g, "");
+  const n = leerReg("produccion").filter(r => (r.lote || "").includes(d)).length + 1;
+  return `AC-${d}-${String(n).padStart(2, "0")}`;
+}
+function fueraDe(k, campo, val) {
+  const lim = (PLANILLAS[k].limites || {})[campo];
+  if (!lim || val === "" || val == null || isNaN(+val)) return false;
+  return (lim[0] != null && +val < lim[0]) || (lim[1] != null && +val > lim[1]);
+}
+function planillaMal(k, v) { return Object.keys(PLANILLAS[k].limites || {}).some(c => fueraDe(k, c, v[c])); }
+function nombrePlanta() { try { return localStorage.getItem("planta-nombre") || ""; } catch (e) { return ""; } }
+
+function pintarPlanillas() {
+  $("#plantaNombre").value = nombrePlanta();
+  $("#planillas").innerHTML = Object.entries(PLANILLAS).map(([k, p], i) => {
+    const f = fotoDe(p.tema, i); const n = leerReg(k).length;
+    return `<button class="pll ${k === plActual ? "on" : ""}" data-k="${k}"><div class="ph" style="${f ? `background-image:url('${f.archivo}')` : ""}"></div><small>${p.cod}</small><b>${t(p.nom[0], p.nom[1])}</b><em>${n} ${t(n === 1 ? "registro guardado" : "registros guardados", n === 1 ? "saved record" : "saved records")}</em></button>`;
+  }).join("");
+  document.querySelectorAll(".pll").forEach(b => b.onclick = () => abrirPlanilla(b.dataset.k, true));
+  if (plActual) abrirPlanilla(plActual, false);
+}
+$("#plantaNombre").oninput = e => { try { localStorage.setItem("planta-nombre", e.target.value); } catch (x) {} };
+
+function valoresForm(k) {
+  const v = {};
+  PLANILLAS[k].campos.forEach(c => { if (c[3] !== "c") { const el = $("#f-" + c[0]); v[c[0]] = el ? el.value : ""; } });
+  return v;
+}
+function refrescarForm(k) {
+  const p = PLANILLAS[k], v = valoresForm(k);
+  p.campos.forEach(c => {
+    if (c[3] === "c") $("#f-" + c[0]).textContent = c[4](v);
+    else $("#f-" + c[0]).style.borderColor = fueraDe(k, c[0], v[c[0]]) ? "#b8442f" : "";
+  });
+  const msg = p.revisar ? p.revisar(v) : "";
+  const al = $("#fAlerta"); al.className = "alerta"; al.style.display = msg ? "block" : "none"; al.textContent = msg;
+}
+function abrirPlanilla(k, mover) {
+  plActual = k; const p = PLANILLAS[k];
+  document.querySelectorAll(".pll").forEach(b => b.classList.toggle("on", b.dataset.k === k));
+  const campos = p.campos.map(c => {
+    const [id, es, en, tipo, extra] = c; let input;
+    if (tipo === "c") input = `<div class="calc" id="f-${id}">–</div>`;
+    else if (tipo === "s") input = `<select class="inp" id="f-${id}">${extra.map(o => `<option>${o}</option>`).join("")}</select>`;
+    else {
+      const ty = tipo === "n" ? "number\" step=\"any\" inputmode=\"decimal" : tipo === "d" ? "date" : tipo === "h" ? "time" : "text";
+      const val = tipo === "d" && id !== "venc" && id !== "prox" ? hoyBog() : tipo === "h" ? horaBogC() : extra === "auto" ? (k === "produccion" ? loteNuevo() : (leerReg("produccion").slice(-1)[0] || {}).lote || "") : "";
+      input = `<input class="inp" id="f-${id}" type="${ty}" value="${val}">`;
+    }
+    return `<div><label for="f-${id}">${t(es, en)}</label>${input}</div>`;
+  }).join("");
+  $("#formBox").innerHTML = `<div class="form"><h3>${t(p.nom[0], p.nom[1])}</h3><div class="cod">${p.cod} · ${t("Versión 1", "Version 1")} · ${t("Hora Colombia", "Colombia time")}</div>
+    <div class="fgrid">${campos}</div><div class="alerta" id="fAlerta"></div>
+    <div class="fbtns"><button class="btn oro" id="fGuardar">${t("Guardar registro", "Save record")}</button>
+    <button class="btn borde" id="fWa">${t("Enviar por WhatsApp", "Send via WhatsApp")}</button>
+    <button class="btn borde" id="fCsv">${t("Bajar en Excel (CSV)", "Download Excel (CSV)")}</button>
+    <button class="btn borde" id="fPrint">${t("Imprimir formato en blanco", "Print blank form")}</button></div>
+    <div class="tabla" id="fTabla"></div></div>`;
+  p.campos.forEach(c => { if (c[3] !== "c") $("#f-" + c[0]).oninput = () => refrescarForm(k); });
+  refrescarForm(k); pintarTabla(k);
+  $("#fGuardar").onclick = () => {
+    const v = valoresForm(k); p.campos.forEach(c => { if (c[3] === "c") v[c[0]] = c[4](v); });
+    v._guardado = new Date().toLocaleString("es-CO", { timeZone: "America/Bogota" });
+    const arr = leerReg(k); arr.push(v);
+    const ok = guardarReg(k, arr); const al = $("#fAlerta");
+    al.style.display = "block"; al.className = ok ? "alerta ok" : "alerta";
+    al.textContent = ok ? t("Registro guardado en este celular.", "Record saved on this phone.") : t("No se pudo guardar en este navegador. Usa Enviar por WhatsApp.", "Could not save in this browser. Use Send via WhatsApp.");
+    pintarTabla(k); const n = document.querySelector(`.pll[data-k="${k}"] em`); if (n) n.textContent = `${arr.length} ${t(arr.length === 1 ? "registro guardado" : "registros guardados", arr.length === 1 ? "saved record" : "saved records")}`;
+    if (k === "produccion") $("#f-lote").value = loteNuevo();
+  };
+  $("#fWa").onclick = () => {
+    const v = valoresForm(k); p.campos.forEach(c => { if (c[3] === "c") v[c[0]] = c[4](v); });
+    const txt = `*${nombrePlanta() || "Planta de Aceite de Coco"}*\n${p.cod} · ${t(p.nom[0], p.nom[1])}\n` + p.campos.map(c => `${t(c[1], c[2])}: ${v[c[0]] || "-"}`).join("\n");
+    location.href = "https://wa.me/?text=" + encodeURIComponent(txt);
+  };
+  $("#fCsv").onclick = () => {
+    const arr = leerReg(k); const cols = p.campos.map(c => c[0]).concat("_guardado");
+    const head = p.campos.map(c => t(c[1], c[2])).concat(t("Guardado", "Saved"));
+    const esc = x => `"${String(x ?? "").replace(/"/g, '""')}"`;
+    const csv = "﻿" + [head.map(esc).join(";")].concat(arr.map(r => cols.map(c => esc(r[c])).join(";"))).join("\n");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    a.download = `${p.cod}-${p.nom[0].replace(/\s+/g, "-")}.csv`; document.body.appendChild(a); a.click(); a.remove();
+  };
+  $("#fPrint").onclick = () => imprimirFormato(k);
+  if (mover) $("#formBox").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function pintarTabla(k) {
+  const p = PLANILLAS[k], arr = leerReg(k).slice(-15).reverse();
+  if (!arr.length) { $("#fTabla").innerHTML = `<p class="mini2">${t("Todavía no hay registros guardados en este celular.", "No records saved on this phone yet.")}</p>`; return; }
+  $("#fTabla").innerHTML = `<table><tr>${p.campos.map(c => `<th>${t(c[1], c[2])}</th>`).join("")}</tr>${arr.map(r => `<tr>${p.campos.map(c => `<td class="${fueraDe(k, c[0], r[c[0]]) ? "mal" : ""}">${r[c[0]] ?? ""}</td>`).join("")}</tr>`).join("")}</table>`;
+}
+function imprimirFormato(k) {
+  const p = PLANILLAS[k], nom = nombrePlanta() || "Planta de Aceite de Coco";
+  const filas = Array.from({ length: 18 }, () => `<tr>${p.campos.map(() => "<td></td>").join("")}</tr>`).join("");
+  const w = window.open("", "_blank");
+  if (!w) return;
+  w.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${p.cod}</title><style>
+    body{font-family:Arial,sans-serif;margin:18px;color:#111}@page{size:landscape;margin:12mm}
+    .enc{display:grid;grid-template-columns:2fr 1fr;border:1.5px solid #111;margin-bottom:10px}
+    .enc div{padding:8px 10px;border-right:1.5px solid #111}.enc div:last-child{border:0;font-size:12px}
+    h1{font-size:17px;margin:0}h2{font-size:14px;margin:4px 0 0;font-weight:normal}
+    table{width:100%;border-collapse:collapse;font-size:11px}th,td{border:1px solid #111;padding:4px;height:22px}th{background:#eee}
+    .pie{margin-top:12px;font-size:11px;display:flex;gap:40px}</style></head><body>
+    <div class="enc"><div><h1>${nom}</h1><h2>${t(p.nom[0], p.nom[1])}</h2></div><div>${t("Código", "Code")}: <b>${p.cod}</b><br>${t("Versión", "Version")}: 1<br>${t("Fecha de emisión", "Issued")}: ${hoyBog()}</div></div>
+    <table><tr>${p.campos.map(c => `<th>${t(c[1], c[2])}</th>`).join("")}</tr>${filas}</table>
+    <div class="pie"><span>${t("Revisó", "Reviewed by")}: ____________________</span><span>${t("Aprobó", "Approved by")}: ____________________</span><span>Vibras Positivas HM</span></div>
+    <script>window.onload=()=>window.print()<\/script></body></html>`);
+  w.document.close();
 }
 
 /* ---------- Pie ---------- */
