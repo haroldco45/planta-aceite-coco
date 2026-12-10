@@ -16,7 +16,9 @@ const BUSQUEDAS = [
   { q: "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"", idioma: "es", grupo: "region" },
   { q: "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta", idioma: "es", grupo: "region" },
   { q: "\"Bajo Cauca\" reconversión OR sustitución OR \"minería\" alternativas", idioma: "es", grupo: "region" },
-  { q: "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores", idioma: "es", grupo: "region" }
+  { q: "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores", idioma: "es", grupo: "region" },
+  { q: "\"Bajo Cauca\" Antioquia", idioma: "es", grupo: "region" },
+  { q: "Caucasia Antioquia", idioma: "es", grupo: "region" }
 ];
 
 // tema = la sección de la app donde se usa la foto
@@ -96,8 +98,7 @@ if (todas.length) {
   salida.noticias = todas
     .filter(n => n.titulo && (n.grupo === "region"
         ? /bajo cauca|caucasia|el bagre|cáceres|tarazá|zaragoza|nechí/i.test(n.titulo + " " + n.fuente)
-          && /agro|campo|campesin|cultiv|siembr|cosech|productiv|productor|emprend|empresa|empleo|planta|industria|reconversi|sustituci|asociaci|cooperativ|coco|cacao|arroz|maíz|ganad|pesca|feria|mercado/i.test(n.titulo)
-          && !/asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient/i.test(n.titulo)
+          && !/asesin|homicid|masacre|muert|disparo|ataque|captur|combat|enfrentamient|sicari|explosiv|secuestr|amenaz|extorsi|desplaz|confinami|herid|cadáver|crimen|clan del golfo|elecci|candidat|fútbol|partido/i.test(n.titulo)
         : /\bcocos?\b|cocoteros?|coconuts?|copra|aceite de coco|láuric/i.test(n.titulo))
       && !/chanel|tipo de cambio|exchange rate|crypto|token|gauff|coco jones|coco bandicoot|cóctel|cocktail|receta|recipe|cocaína|coca\b/i.test(n.titulo)
       && !vistos.has(n.titulo.toLowerCase()) && vistos.add(n.titulo.toLowerCase()))
