@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T04:46:39-05:00",
+  "actualizado": "2026-12-10T04:48:53-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
@@ -7,6 +7,15 @@
       "fuente": "agronegocios",
       "fecha": "2026-12-09T21:14:14.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "Estudiantes de Unicórdoba desarrollan gaseosas a base de agua de coco, flor de jamaica, corozo y mango",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzlTN0tuQ1ZkeWNkc3NTbnc5ZmtnTlp1d0JiOVlrczczV3dKVWVsai0zV1VhalpLOTNoaGtzdjNycTJNRVJDMndJZ0ZHMEx3enRmU2lLR1htNm1tSWh0Z0VtR3lpM0NKRXFET0tQWFFweERPVFlta0llWEEzZUczQ0V1MGYwVG1XR0ZTYnAtVWlTenlaMFFWanktMmRzcks0RmE2eldrY1ZIRG5vd2gzdzhEUkRreFlfLVI5ZzZUY25GbHBDY0k5SUk2THM0TDM3Nld3QTh3Y0I5dWpvLWlZ?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "fecha": "2026-11-27T15:48:55.000Z",
+      "tema": "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -56,15 +65,6 @@
       "grupo": "colombia"
     },
     {
-      "titulo": "Ocho de cada 10 habitantes del Nordeste, Bajo Cauca y Buriticá están satisfechos con su región",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSm5NN3FsQlVNR2FnazIxSXVlYWJINFVlRHdLelJlNkx3ZmYyTXU0Rk0wQTlZeW93NDEzb1RYc3czZWF1a0N2VmpBcUUzc0hpZjBHZUo1cm1KSFhheDdvaDJpY2VqWFZDU2RORVJ2SnBoSkVwZTM4ZFRGRHFyT0FvczRhR1RpdlpDTG1KbHlmVmEzazNnMjZhUjZfbnZMR1VQZ2lXdENPSHBUOXdSLUk3cDc0VllyQ01XWmc4Wml5dklxME1BWVk40gHbAUFVX3lxTE5RYkNsTUlud0N3OV9qNE1IM3E0RDZzZlBDbHhzRDhKNjhFRlhjWFQydjVsN1dtLWZFWk92cl9XTThCSV9hSVhHbC1MbFZrRTRucVNGRzBjRk9Gbm42QzI1cHBnT1F6Ry1ySGVBdWVoOTBxUEJFNk9kRXRUanZxUEFSSTFLaVpaRFdBb0FYb3pGVTFTWGx4VUV0MmNibHNwcENmaWdNM2J0OHJMblJBUGlrYWZCRVhwSFZlZ2pDWEV6cGh6ZS1FSVNFdmltWFR4YWJ1dzgzdk1lVGRkNA?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-11-13T08:00:00.000Z",
-      "tema": "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
       "titulo": "Bajo Cauca y Nordeste lideraron niveles de pobreza y déficit habitacional en Antioquia, reveló encuesta de percepción",
       "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZTRsNk5hSU1EZTFLZUlfbmZhXzd2NUtoYWFiOEM1OHJMTkJNNUhNdDRHdElTWVA3QzNPV0F6SHN5VWNvMWZvRVdnd3ZXTDFMb3VrNTA3U3lxV0xLTk0ySm1XeXNHZHBCZGx6VEJBTl95TE4wcXh5Nl90OFU2WXZoZ09keXI4ZEsxWDlhRUxOVFR3SG5IU3JaRThoVjIwdWlfcWlRYUxnUjFfVE01ZnowQXhZdFZsZV84UE1KQU5wLVgxSUxpUTlHVG9WM1JjWks3Q0pqV1lucEswdTJvclZwSHNGYlBxQQ?oc=5",
       "fuente": "IFM Noticias",
@@ -83,47 +83,11 @@
       "grupo": "region"
     },
     {
-      "titulo": "Rayo mató diez bovinos en Caucasia: pequeños productores piden ayuda para recuperarse",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUDlBYWsyY19UZmR2T1JxTkpVbmdZNW94cVlGVmxvQ1otNi1WOEw4a0xnQ3o1MVdPYjU4V3ZZaUVGQy1qdUtZSnJwM1ViRnhHSUdGWHd0RkJIdXcwN2V4RWkwNUFFUVAyMXR1RndfZW42NWZsaVZKd1lYTXlQdzdRcURFVkpTNHA4OU5VNmtPaWFwYjZad2NVVWplYUgxM3FhX2E0c1Y4eWNybnprZ3pLaFdkREtPei1QTU5KdmZLSHBUWi1K?oc=5",
-      "fuente": "CONtexto ganadero",
-      "fecha": "2026-10-29T07:00:00.000Z",
-      "tema": "Caucasia Antioquia",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
       "titulo": "Una descarga eléctrica mató a unas 10 reses en Caucasia, Antioquia: gremio de ganaderos pide ayuda tras la pérdida",
       "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS3paSnQ3cnNqNkhqRDh5QnNRc1NPclcxU193RnlGOTlmYVJSWnN1QU1uVG1mSkNLdm55Yl9kaDJuT0R1Z0NXdDhnNDk5RmJrRVktS0ttVjhvdUViSlYzTzBJUnA0TjEyLWxuRVpJUHlINjEtLTR3dWdya3Jya0JPNXNBZG92c29Cck44Snhld04tTDdaZ3ZjcHNoTE5TNzVpYWRBaElEeU9nZGRJcTd0ZWFSOUFQcE82N3JkdHhXdUJqanoxeHlnSWo1Q0MxSTZJRkF0RDcyQTFOaG9JdXR6azlfenVVNEp4cWJMMXJn0gGIAkFVX3lxTE1sNmRfOGl5OEstUTlmQTEwdEdjRjBkNXMtQkJzTll6REo0aFRIcU0tb0FDc0swX0ZQak1vZ0x4ZHVCQ3ZFQUhoLU9UV2gtckt2TlZZSmRMY19mSE01WnF4NXUtOWtkR2ZjRVRnTnpXOVZUb3U0SWFYdkN4QkVLUEl6QnFhTFREZWhRMmJYY1FXVjBjM2hadEZMOXc1eEpveUVTcDROdU5IcTkxR1kxWG1RZndid0gyVmFzLUo5QUNCMkZ0d0tTMDVyTGtiYW1BV09SREd6TkZTazJ0THRwOW5TTXpzSTFUVThZMXlpVk9ZdnI3N1lydjZNclBMelVrc2NBOURPM0pZWA?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-10-27T07:00:00.000Z",
       "tema": "Caucasia Antioquia",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "Familia de cuatrillizos en Caucasia tendrá casa propia tras apoyo de las autoridades",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaExjUmhROG1JYmQ4bTFpX19kXzlOaFlzbkllYi00UENyRU1nUHVBRXRlZzJVQjNjMFB5THFlUHBJQS1wTmdYQjZyYy1PdDBjQ2J5X3ptdmJCSXp5M0lvZDdIdWNMNGtiNmtoVzZvbTRSRUU4OFNoZFU4c0pCdnhWV2dQWDhrTTRfM3JXZndwcndjYVBSeEZXWFV6Wm5ZVy1fa0Z1M3NwOUxvQW50SGM2RzlzYUFPdU5URUxTbnlQbVYzWGJ1QXVYQTV3?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-10-24T07:00:00.000Z",
-      "tema": "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "EN VIDEO | Familia de los cuatrillizos tendrá casa propia: Gobernación de Antioquia les entregará vivienda en Caucasia",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmIwZ21EOHVvZFQyQWhKRU9ua2pMcnQtdWNxQUszZVRHVUY2VmlBR29MRUo5MEZSREtjSEl6bWJJUFlDOG5RLXNNM0twYkFvZEh6UmFhT3dlRWlCWC1vQUdiVXJCZHdIeE4zbG81TEhrdnNncUtIWlp6YzBIVW53U1ZER2poLXJIOEltMS14Y0g3VFB0SFZPUzVBSU9WaHotZUJxaTcwYWJZTTJ3TkF1eWExNGRCUjZNdmE4LWt6S0o0WXE4R1haQlJwbVRxTFNhUGltNVJwbDFfQnBhaUUwRUxJbDdTYVNjS1Bhek9TWWlZQdIB_gFBVV95cUxNVkFHOW9lb3hqN1A5R2RFWmRnR0dDSVJUbXBHTkNMV09hVnlGaEc3WkZqSXVTbThQdWJDVE5sdkxseHUtWVRYRGU2VzdpS0pOMk1RcGliZUVkc0pMRi1lNnVEZkVvSUJGMVVnZEs3OHZGaUh3T2RkZExCcTNNSXV3QnhzUkxub19RMGRTZFBUS3lhNUJTeWQyTWJMcG4zQ3RBWHVxVTVob0doSGdpaDB6TE1ic1VWc2Q5QUVMNjlxTGFJUE90UTRJNnhNYkFSTFJvTjZfd01BYXg5a1ZSSmVJZWVGTmpGZEk1QXVEWElvRnV6LXVFa1cxcVFQOER6Zw?oc=5",
-      "fuente": "Teleantioquia",
-      "fecha": "2026-10-23T07:00:00.000Z",
-      "tema": "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "¡Buena noticia! VIVA Antioquia construirá casa para cuatrillizos de Caucasia",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY1dlSXh3T2FVQW1ERHFhOEFGZ2h5anFJbndmVkVaZGVmWWNRN0g4OGRxc0QxMXJvb2cyUzRmVmt3SFVmR2VPNzlXNGFZczh1QmRHSkkzVEdzY2xWWFlNajZUUVVsRHNXTG1yd01Wd0xwS1JVUkNmcDZlRVFwdXRremR5LTBsclUtaVBET3VzNUhoaXRzaVE?oc=5",
-      "fuente": "Yahoo",
-      "fecha": "2026-10-23T07:00:00.000Z",
-      "tema": "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta",
       "idioma": "es",
       "grupo": "region"
     },
@@ -135,15 +99,6 @@
       "tema": "Urabá OR Sucre productores agro proyecto productivo",
       "idioma": "es",
       "grupo": "region"
-    },
-    {
-      "titulo": "Restricciones fitosanitarias en Colombia asfixian la producción de coco en Venezuela",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQejItYjJzZ0p0SHJ0Q25PdDBnN05FcTN5ZVFzdG56MUlGNVptUTA2dlJSekl4SDJoMW9MczNjYV9XTUFvZ2otRjY4WGtlLVpkaXFPOGV1dEE4T2x4NENTV0w3c2RRcUI0dW94MlJyWThyZU1Ja1p4SWVKLWhocjV6eHl1am92MV82NmJNVjdsb2lTbnIwWHRnQkczaDRsQ0tkSE1LVm5BYjE?oc=5",
-      "fuente": "Crónica Uno",
-      "fecha": "2026-10-21T07:00:00.000Z",
-      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
-      "idioma": "es",
-      "grupo": "colombia"
     },
     {
       "titulo": "El coco entra al negocio ganadero: hasta $2 millones por hectárea al mes",
@@ -182,47 +137,11 @@
       "grupo": "region"
     },
     {
-      "titulo": "Dos detenidos aprovecharon el aguacero para fugarse de la estación de policía de El Bagre, Antioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS21QZExOdXNrZkJtX2tveFBXeFk4eGczdXBZcUFETU9sdFhYbldRTld2cmZwOGpwRlB3TmtOSEhWeVJNSmtUbDI0ZkpPeEJ6bnZpajhJQzFvdmhva0V6U0p4OXBtNFpUbUk0S2xaZFpNV2M5VzVkSV9RUVV1QTRjNTVEdEZGTDM0VVRSRFFXQy04VG0xYmtDNnJsYVRwMmE5QWpyclVMR3ZlX3ZXVzVibHo4OGdFZ1ZlV2t2YmYtOFdZRlRnLXFZNE9YMTNwUkHSAeMBQVVfeXFMT3dVTU4tT2VGQ3dCc0FITjZwb3AycjU4bXdvUGxkU2pEdGFBaTEzOXVwNEc2Q1BJd0Z6MDZkMl9sTW11TW9zVVlUd3lmSGJTTG51dTh2WW1HUUZoLVlFYUNKYjRpQW9qd0lFcy1qUGJma3VOS2F1bk5JV2MzdjhuNmZ3cVVaVlZwUUx6Qk5hTndMRFN6S0hTRk54M09DUl9JU1M2bTRuOXBqYU0zaW91OGNiN2tNZi1NMWNsOEtZN1ZuNXRsTkg4d05fQWRmdEdLbmVYNTI1alVqZnFwZXFrTzRIVTQ?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-10-18T07:00:00.000Z",
-      "tema": "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
       "titulo": "Imágenes: así se ve el Bajo Cauca por minería ilegal, piden acciones al Gobierno Nacional",
       "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2hjaXpFNFZvdFBMajBOajlVNU96N3hWanQzV3k1MnJKY1VmZGlNbVdMZk8tRFNOUkZPZHJ6Qk1iM1UzYkl1Z1ZJMnZZOVIxWnJPTU5OM0lPMjRNQi1xcEFrYlJLY2xVNzlRVkpUT2FzTm5QTjVaMW1pUnphMzJSNV9CVHhHZw?oc=5",
       "fuente": "Minuto60",
       "fecha": "2026-10-05T07:00:00.000Z",
       "tema": "\"Bajo Cauca\" Antioquia",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "Cuatrillizos varones que serían idénticos: el sorprendente caso de una pareja de Caucasia | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNNNjlSOGxSVVliMFdjc1h3TW5HU2hUZzBUakM0WU1QVXgxeE5xSW9HRmZqTG9KLXpqdlhueXNBUE5ac2hTdlllYjJkYWRMNlNRYllkUDE1ZGp4RzY2Y0g3dlZIa2dvei0xRmVXazQtaXNVb0dxS1FQY0VIUURKTHZudFpFSXZoNXNWN2N4b0Jta0E1bnhvUjBBcmM3Z1J5NUdCamdOdlR5R2xLY1dSWWhnUdIBuAFBVV95cUxPNWFfWks4Nko5SFQyemlhLThnWkhFdDcwZ3Q3cWRRR2dfUlJuV0NQM0V6OW5LYlRnUmxNMDdVLVYzLWV1Tmd3eDZRZUZmUzNqWXo3Nk9lZU9kdGh0bTFaNk0tMzNCdTJ4dnFxS01LNTZzMHhGY3JZMU1Ea2EtRXlXeDVRMXROTG0xc1ViMnpBWHlVU0hqMnhnM3RxOFRDSXpKcFdVb3Q3UDYtSF9Od0ZmdDAxSzlHWmNU?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-10-04T07:00:00.000Z",
-      "tema": "Caucasia Antioquia",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "Pareja en Caucasia, Antioquia, espera cuatrillizos varones idénticos: un caso inédito en Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU28xOG5tbXRZMzhnd05vUHg0Y1g0TGt1aVpjcnRwNkIwazVMbktDSGplS1JCNjNuaWNUZHdoVE1OZXdDWUtsZEFXVGx2bmJJZE03V2JXRU4zVlFTcnc4c0R3WlR2ak9xeExxSkVDazVlYWQ4Q0ZPSEtmdWhYYWxNOTFreUhxUEM4M1J0T1l6ellvRkRUelBUdXpsS1pxenlZc3hrb2NmTHNvVnFkenJjYWZtWENaeUFDbnFQc2lnQlI3QTVod2JBS2VHTlBrMFMyU0o2UVg0WV9JalZEU0VPTzJpSThsZ9IB6wFBVV95cUxQVVF3ei13cGxQeVQ0VDM1Zy1sM1hocnI2U2hwY1kxQ3poaU9qSENVdkJsaHdkZWxlbEFBTGtVeTI3ZnJMcnEtN3JGbWJqMWlLdFI2cDV0NXJVUXJvb0RnQ1ZZY1lOeXRUMXZCRVFIUTI0SWE0c1FlazdBV25RYXJrdlVmcXd3N2RWZ1ZoTXk2aFlNY1diRWtMUDhvSEVnbHd3WHBPeTRGX3NPaXZmelpGbnMtc0g4M0VtLWpUa2FQY2c5OW9HZmhzdzdBczFqS0M3amtYdGw2ZnpuYXNGNEVFRk1vWnZsYmtITzc4?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-10-03T07:00:00.000Z",
-      "tema": "Caucasia Antioquia",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "Pareja en Caucasia espera el nacimiento de sus cuatrillizos idénticos: un caso que sería inédito en Antioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWE1kTGt4Vjl5b0d0Ym5OSGFPNmtGRzdWQ2R3aTRqT29wdS0zcVEwcVZ6YktTdU54ZHlINGlWVWxHTjNBVXRCbGd5Wng4QjF3QVVGZXJURVZFeVJvVE9waTV1MXVUMVJfdDZSVVpqckpSa1VRc3JGRmZsa3pLVV8wYk0xM09neU5QNVliakhHZEZra2xzd3dtVnlsa2JNUjJ6bDM4QnM5QnA5d3dDWXBjell2TE56azRuV2o3bmFUY254bG50MWNVVVZRdVJ0SElRWmpGZF9yTDRKVmdhQmdLLWtKU01aQ0Z10gH0AUFVX3lxTE1PLTgzRTNaOG4xTVVMeDZaWU91WlFKOWFjaEswR1BHNTJpVXRvSi1SeGpxYUlDV0RqcmZuTGJtaXB6WkZzbEg3SWg2eG1oWDhNYklGOVVsZ0RPZVNkUWp2WGdJak8tcDBJU1huOVh2a3FSN2wzLU0xZG1mWU1oZFlNRTFfRGdaYTlWdGQxb1h6YXBXNHlTY09PTV9LLVhqTEhKT0luOFhodUY4VnN0ZzM1emZFdmpTQ1lweWI0UHFqTUhXdHFlMENBVjlTS21rdnFxVmRPQmkwVkpYUW81a2k5QlpqMVJ2M3RwSnFEVjd1VnQyazM?oc=5",
-      "fuente": "Teleantioquia",
-      "fecha": "2026-10-02T07:00:00.000Z",
-      "tema": "Caucasia Antioquia",
       "idioma": "es",
       "grupo": "region"
     },
@@ -234,36 +153,18 @@
       "tema": "\"Bajo Cauca\" Antioquia",
       "idioma": "es",
       "grupo": "region"
-    },
-    {
-      "titulo": "Entrerríos abrirá los Juegos Departamentales de Antioquia 2026, con más de 1.600 deportistas del Norte y Bajo Cauca",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORnN1TWt5bUExbFFET0xtMmdGZk5ua3hVQS04dnEwMkJkMWdQMXg3V3ZHSXRvY3dzNGpHNVhPdXdZZDRVT0VhTU1fNVVSRkYzSnRHYnVtMnVlWGpBNE1SVTYxcE4xS3FMTVVZNnJTMG42U2NsQ3ZBMHZ1WUxQS1AwLW92QW9iQ2VLN3ZKVkhHREVXazZPRTVyTjdDOXR2ZlJUbE5OZ1U0V0duMGJ6MkJITzNqQS0wcUt5OTh2bFoteDN3QkI4VFJkQWhnWkFPWkFyX2hvREZwNGN2Vk5tM2Y2empYSlE?oc=5",
-      "fuente": "Indeportes Antioquia",
-      "fecha": "2026-09-22T07:00:00.000Z",
-      "tema": "\"Bajo Cauca\" Antioquia",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "Productores de coco en Paria alertaron sobre la paralización de exportaciones del rubro a Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGRicnF1T0ZaQ0VjTmFvTXIwZjMtMkhPRU51WU1iZGxDRWd6Y2xyQUNTZDgza0M3REVUc2NtOGJRREZEYlRjMjlqOUlVcWNUSDlINFFPRDUxTElmQk1FckZ1bHFhdmNMS3N4cmpwdWNibG1tX2Z5UDlRR29fSFN4SEZOWlBpVWlvdEl2c3BzeWEtWDZ3cmttWlREQ081NDJKMTNkWElXY0o0N3VtM1VvaHRLaUpBVE1FeTdRZ2RMdw?oc=5",
-      "fuente": "El Tiempo - Informando al pueblo oriental",
-      "fecha": "2026-09-21T07:00:00.000Z",
-      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
-      "idioma": "es",
-      "grupo": "colombia"
-    },
-    {
-      "titulo": "Fuga masiva en Caucasia: 10 presos se escaparon de estación de policía",
-      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMeTZVQ3pValduQ3hXdlloVUtCWnlFX29rci12S212Sk5QaE1LSHRCNHVOUHpMZHZQOVB6VE5hT0s5c2w3U1FSZkFjQXdTamRjdTVsZEtMZGdqdWdKOXVKV1R6S0RqZjlCaDNTdU9pVk5RUHM?oc=5",
-      "fuente": "MiOriente",
-      "fecha": "2026-09-15T07:00:00.000Z",
-      "tema": "Caucasia Antioquia",
-      "idioma": "es",
-      "grupo": "region"
     }
   ],
   "mundo": [
+    {
+      "titulo": "Copra MSP Raised to ₹12,428 for 2027, but Still Trails Kochi Market Price",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQS1yZHFGcFFuNmhSSjRXZFY0Z01UMWU4Y1ZGOEpXaFQzSVRpbTZHcGRfbVNrcnR4bGQyejRXSnl6VTBVbHI1NUlVSFNCeXE1bXhwd3BLZUpJY20wdUdlbFdSZ2Y4U2pLbldLUUpmLWd1eU1uRzRHSzF0SzUtTXBSNHp6Mk1Zcy1JdklUM0tqNExvUnF6d0UyZ0ZhbUF5UTVEZGRMbmNWN2tPUFZuVzFrOA?oc=5",
+      "fuente": "Industry Odisha",
+      "fecha": "2026-12-10T05:00:05.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
     {
       "titulo": "Coconut Prices Rise in India, 9 Dec 2026",
       "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzZIRTUyZk1DUlVPUTMwYWI5aUJPNWVqc0ZkOXpObnhpMzdVSHhBWkRGMWthRWZuXzNlR2o3YmljaUhRazMwY2xtYUt2YmI1UU8xZ3dTLWIwdmRPSU1lSHNVMUhpeHpuRjdMWk9RWllPR1liLWk5NUdLN20wUU9GQm4ydk93aG9Ob0FrSVlSRE0?oc=5",
@@ -319,17 +220,8 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "Virgin Coconut Oil Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+      "titulo": "Virgin Coconut Oil Suppliers, Trade & Prices — Market Overview 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRzZlV29BRzVaWTNhSW5BT3dvYlZQbkVsTlhzbnNtY3djNTAzWXA5RWxzOVBNeDVFLTBFMFo0YzFmZFdMcGhuVkxEN09HeHdSNU9fdVFCdkxCVTR5S2lfa1ppLU5BUVdU?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Crude Coconut Oil Prices & Trade in Zimbabwe — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VSEEyTThYb28ydmFzaklYSjJIOFdWUExHeFczc3AzVHhBaHhkeXpTclJhUndTZ1BrdklzQmYtRF9FbG5RdDJyWV92c2dULTNwTUtHMmdKZE1EYk5XMjhLTVJQQUtVSDI1VWNn?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-05T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
