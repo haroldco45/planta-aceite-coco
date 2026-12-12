@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-11T21:09:38-05:00",
+  "actualizado": "2026-12-12T12:10:21-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3luZUpkQ0lWUzhBOFBUOHJ0d2xrNWhhbl92Y2wxd25SZ2lhZVFUN2x0eE1MWHRPU25UQ1dpdkI5UWNHNGJpMHgwekg2QUdheFRjblRfREl4XzRQVWlsRnNHQXpNNEZYb1VUM1EzTGc4aFNoZDlGYmNONVl5ZmREeE1ZU1NzM0l0aDNwYWxvNDBXd0xyVVBuS3EyM1oySTJFcFQxUVBYTWxzdEttYXA5RXBEM2syZmpPTWg5cF9uQ2lEWE11LVY4ai10MNIBywFBVV95cUxQWFBrQUNwN3JLb2V0cDRkZ1Ffa1FuX3dzV0NrRmxOQnpWMXdLZURwOGFINXZJQVRrNmJmT2pPeGlITlNZb2JzTDliSUlVbEFHUTQ4ZVFhWmFaWnFmX0dtdUtLTC1Rc05PQ09uZ3BKZFNWLVJGRHBKS2dSenk4WVlyVC0zc3hVdjJFTjJYeFoxTHctSGlGYnY2amFUV19xem5xeVpGcVZ3aWN2WG4xSTZOMk5XTVBRYnU3c2UtT1YtRXk1VVlZN3lRdG5UTQ?oc=5",
-      "fuente": "Agronegocios",
+      "fuente": "agronegocios",
       "fecha": "2026-12-09T21:14:14.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
@@ -137,11 +137,11 @@
       "grupo": "region"
     },
     {
-      "titulo": "Golpe a la minería ilegal en El Bagre, Antioquia: destruyen maquinaria que extraía $11.130 millones en oro al mes | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSExUR3hoV3FXWFRxXzByNjNPOHBSX2x5Z0ZnUGhlOF9pMkx6VUtvcC1zdXZpaHZQN1JleWtETlFlbUpraVN6R3lPakFoS1hWcjJaNlFZTWJzXzBzUEhrY1R3RmR3WHNhZVB4cTBFZnlxWWpESnREVEhJQUxvOFo4Ull2RURMaTNtY1pTV1hqSkVidDY5d0dwYTVYb1RsQ0NtMVZZTF8zTHRQejE4ckh0UjdHaXVlZ9IBuwFBVV95cUxOd1p1Qm9fNEYzWTVEUW10NDlhUUVBTUdjMm9qMS1yY2dHbnZfRHNFR0I1SWV4V2ExME5palppM0h0eW9MYXpBN3N0dFJxS0J1amwwem1tcXFiZW1oZ2MtWFNLWjB5MTZIbHBOOHF1LVhocExoSm1tRWdMLUhacUpUNlJsSnUxNl9nd2ZiQnZ1Um9IRFo4Z3YzWnR1dXR4VWM5eG1oVDJhNDd6OUlVSWN2bWlPNERPYlY0UFZB?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-09-28T07:00:00.000Z",
-      "tema": "\"Bajo Cauca\" reconversión OR sustitución OR minería alternativas",
+      "titulo": "Imágenes: así se ve el Bajo Cauca por minería ilegal, piden acciones al Gobierno Nacional",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2hjaXpFNFZvdFBMajBOajlVNU96N3hWanQzV3k1MnJKY1VmZGlNbVdMZk8tRFNOUkZPZHJ6Qk1iM1UzYkl1Z1ZJMnZZOVIxWnJPTU5OM0lPMjRNQi1xcEFrYlJLY2xVNzlRVkpUT2FzTm5QTjVaMW1pUnphMzJSNV9CVHhHZw?oc=5",
+      "fuente": "Minuto60",
+      "fecha": "2026-10-05T07:00:00.000Z",
+      "tema": "\"Bajo Cauca\" Antioquia",
       "idioma": "es",
       "grupo": "region"
     },
@@ -156,6 +156,15 @@
     }
   ],
   "mundo": [
+    {
+      "titulo": "Los cocos vietnamitas apuntan a un mercado de 59 mil millones de dólares; ¿qué cambios deben implementar los agricultores?",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHFFdDNabzZuY3NkRDNrLWU1VWdMMThpcW9qa2ZvMmxtQWQ1dFFPVHBTenprUVBmQnlDQVNkaXI3ZGNDVGI1OEg3WEl5dS1aWEdlOVdRUXBDcW4tVC1fTGJ0alU1QzBGeFpfbVJjUmNRWDBTNE1kSTJuM0xnSjJrNmF3S1FVUWo5S0tDZWZkQkN4bzh3?oc=5",
+      "fuente": "Vietnam.vn",
+      "fecha": "2026-12-12T09:35:48.000Z",
+      "tema": "\"precio del coco\" OR \"aceite de coco\" mercado mundial",
+      "idioma": "es",
+      "grupo": "mundo"
+    },
     {
       "titulo": "Coconut Prices Steady in India, 11 Dec 2026",
       "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ0kxS29LaThlbHhuX2h3dDNoVjZIQ0d4LURPdmg1T0pvemVFVWJVSFVSc3RyZEdPdTQ3WmFZMTVia1VlSXcwX1RTVmpBTG9sV1BnV1dEWXFHQ0w0M01PSXFEQ0lZYThfRGRWSXRlMG5tQ0xfYzlacjZ4NEFUR2JrdGhzWWl4SmhRMXpEWHN0bjY?oc=5",
@@ -184,6 +193,15 @@
       "grupo": "mundo"
     },
     {
+      "titulo": "Coconut Prices Rise in India, 9 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzZIRTUyZk1DUlVPUTMwYWI5aUJPNWVqc0ZkOXpObnhpMzdVSHhBWkRGMWthRWZuXzNlR2o3YmljaUhRazMwY2xtYUt2YmI1UU8xZ3dTLWIwdmRPSU1lSHNVMUhpeHpuRjdMWk9RWllPR1liLWk5NUdLN20wUU9GQm4ydk93aG9Ob0FrSVlSRE0?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-09T17:12:19.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "Cabinet approves higher MSP for Copra for 2027, check revised rates",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWxSMFdCV3lobmlIR0lVMnVfQnhEQ3ZhTFpjSUxFYzlENGJxaGY4Q1E2UkhjM3BrbFo5OGhJTUZwRVdkdTYwOEFNN3pCb2s2NDQwb1ZkaXJVZVFjSWY4OVpYVVZWbUMxTTdKRHVGR1ZqQlZia05TNDV3QTdnUnl6OVFwYjMxbnlUdjdDV2lNbEUxaXF3VG1HSnZJc3NmNEFDanBOYWNRR01TNUxkTm9FYg?oc=5",
       "fuente": "Zee Business",
@@ -194,9 +212,9 @@
     },
     {
       "titulo": "Luong Quoi Coconut strengthens its position with key achievements in 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1FWdmFSazJ2SnRuTE56RmhIaThlZWk5US1LRDRTTjN1T291aU5pQmlnb3dXZHRjLW5KdVlhb2d0UXZsZEo2aFQzdkRMRC1jUDhtY3FueG0zWTRuNWt0M1R0Wno2OFRFdkZ5V19RVlU0YkZTTUVpaW1WQjZ2aEdxa1VYWF9BNkt6ZGxHYzhHT0dEaG1DSE02RS1Xck4tOUVhUjZndWJMbVFuOVlsMnhxNlZrLVJCbVQ5?oc=5",
-      "fuente": "The Malaysian Reserve",
-      "fecha": "2026-12-09T11:37:23.000Z",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmNFdWJ3LVQzcFlVTzNhUWJoRVNKWHJ6aElrX2V1a0xGN0ZmVFNsWUh1Nm9rZV9XSlhfS3BRMXlPUXZXOVE3WlNoZnZjb1VFMEphYksxXzdzMndHR1l0a1Nvd2N3NUptS2pWd1BHRVlOMHZBTllBekpYWFNGZ3NjQjRYMTJRMjlqQ0VUTGJEOWJZVUREQU5RMUI5bWo4RWVIYndQaVV2R3BaVkRwUWJv?oc=5",
+      "fuente": "Laotian Times",
+      "fecha": "2026-12-09T10:16:00.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
@@ -211,35 +229,17 @@
       "grupo": "mundo"
     },
     {
+      "titulo": "Coconut Oil Kyrgyzstan Prices & Trade Data | Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41RVh3cUF4NkgtSFRzQ0QxZ0Jtdk9IeW51cDVqUnpGX2psMjVLelM5Mk1PNnl1YmdUUHk3Wi1xYjE3bmFFZU5qZ2NqM0NSMU8zNnhWN0pKRTJ6LUFoNUZEcEZMaw?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "Virgin Coconut Oil Suppliers, Trade & Prices — Market Overview 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRzZlV29BRzVaWTNhSW5BT3dvYlZQbkVsTlhzbnNtY3djNTAzWXA5RWxzOVBNeDVFLTBFMFo0YzFmZFdMcGhuVkxEN09HeHdSNU9fdVFCdkxCVTR5S2lfa1ppLU5BUVdU?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Crude Coconut Oil Prices & Trade in Zimbabwe — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VSEEyTThYb28ydmFzaklYSjJIOFdWUExHeFczc3AzVHhBaHhkeXpTclJhUndTZ1BrdklzQmYtRF9FbG5RdDJyWV92c2dULTNwTUtHMmdKZE1EYk5XMjhLTVJQQUtVSDI1VWNn?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Fresh Coconut Suppliers & Prices in United States — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mai1keFpKeS1jNUJ3QjFuYnN3TE5GOTZmUFE4cUNJU3hOUEd1Y1FLQVZXamV6djJudU82WC1rOVpWZEZjaXhDTDJ6aW13bjN3UWF0b2JncjlwMWtRaGVmQW9TWnh5Zw?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Coconut Water Prices 2026: Weekly Export Prices",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfX21MODJtSTREbnIxbjRRQl9teTROQjRqZTRrbjh1a0NrME8wc0ItX3dJUmdWZWZIbGtfVFdCTE1GdGhxQjY5dEtpWW55WHI3NjlsQ3FoN2NzeDg5eXhETkxR?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-05T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
