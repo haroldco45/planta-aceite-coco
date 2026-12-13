@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T02:00:14-05:00",
+  "actualizado": "2026-12-13T17:59:56-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
@@ -23,7 +23,7 @@
       "titulo": "Estudiantes de Unicórdoba desarrollan gaseosas a base de agua de coco, flor de jamaica, corozo y mango",
       "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzlTN0tuQ1ZkeWNkc3NTbnc5ZmtnTlp1d0JiOVlrczczV3dKVWVsai0zV1VhalpLOTNoaGtzdjNycTJNRVJDMndJZ0ZHMEx3enRmU2lLR1htNm1tSWh0Z0VtR3lpM0NKRXFET0tQWFFweERPVFlta0llWEEzZUczQ0V1MGYwVG1XR0ZTYnAtVWlTenlaMFFWanktMmRzcks0RmE2eldrY1ZIRG5vd2gzdzhEUkRreFlfLVI5ZzZUY25GbHBDY0k5SUk2THM0TDM3Nld3QTh3Y0I5dWpvLWlZ?oc=5",
       "fuente": "ELHERALDO.CO",
-      "fecha": "2026-11-27T15:48:55.000Z",
+      "fecha": "2026-11-27T08:00:00.000Z",
       "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "colombia"
@@ -52,15 +52,6 @@
       "fuente": "Portafolio.co",
       "fecha": "2026-11-18T08:00:00.000Z",
       "tema": "\"aceite de coco\" Colombia",
-      "idioma": "es",
-      "grupo": "colombia"
-    },
-    {
-      "titulo": "'De Coco': La moda que transforma la memoria y el orgullo del Pacífico colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHdQdS11dHkyXzkwX1IxLWFDcVMxVlBXa0o1dWFSRTd4WGVvYlBORjZLV29YNjNxRHAxbDhSQWtSSHFxdThDZEN3LXpwY2pkOEVOMjN4ZG4xRXN6UFZ6LXFDZWl0ZmViR3Vac0xSQk5GS0xvaUw3TEVwQzJkcWtBQlNRZ0RXNTdQLWxNNEJRcGN4LVhPYnZ6WVYwdFFOd2psZ3Y5SjVIYXpieno0NW1RdlB6VmZyMHM?oc=5",
-      "fuente": "Diario del Cauca",
-      "fecha": "2026-11-18T08:00:00.000Z",
-      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -137,6 +128,24 @@
       "grupo": "region"
     },
     {
+      "titulo": "Imágenes: así se ve el Bajo Cauca por minería ilegal, piden acciones al Gobierno Nacional",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2hjaXpFNFZvdFBMajBOajlVNU96N3hWanQzV3k1MnJKY1VmZGlNbVdMZk8tRFNOUkZPZHJ6Qk1iM1UzYkl1Z1ZJMnZZOVIxWnJPTU5OM0lPMjRNQi1xcEFrYlJLY2xVNzlRVkpUT2FzTm5QTjVaMW1pUnphMzJSNV9CVHhHZw?oc=5",
+      "fuente": "Minuto60",
+      "fecha": "2026-10-05T07:00:00.000Z",
+      "tema": "\"Bajo Cauca\" Antioquia",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
+      "titulo": "Golpe contundente a las economías ilícitas: autoridades inutilizaron maquinaria empleada para la extracción ilegal minera en El Bagre, Antioquia",
+      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORmJLRnVuV2FibXB2ZV8yS1JBOGJxaHdNVWw4alRMZDdvQURCUGlBTkFlTWsteHR3ckhrMmhtMmZrMXU4UmJRLWdzNFlCNHY5ek14UUJGQnY2NmFNaUYxeWE2QmtQVml0ZVZaU2FXRXVmaGNYLVUzQXlueW50cFBJeE9hN3NrWEZjMHJFUDhHU3ZMeGhIaTBYOXJ0S1cyUFJ6V3VHaUFIS1Z1b0JYaG9Qd2tsTHQ1TWFHaHpuT3JLWmkzZ1h2bmxpWDRtcllqQzI0U1RMRHgyZlNBLURYZTlZSnlRMHNyZ0M2VkZJOG5WRlhIcjFweTVMcjlR?oc=5",
+      "fuente": "Ejército Nacional de Colombia",
+      "fecha": "2026-09-28T07:00:00.000Z",
+      "tema": "\"Bajo Cauca\" Antioquia",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
       "titulo": "Después de 20 años, cuatro municipios del Bajo Cauca actualizarán sus planes de ordenamiento territorial",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXJBWWVpaXBtRGczdXZXR3d1RXFqUjhXWWxpeU0zSkQyNFl4NFUtcGVFRGw0ZEYxUl9rNDRLcWpIbmdJdWZHTTRpMm53NGZ2Zm5LVGFjTXItV0R0dDl1NEtXd3VhTWtRNHBpT3JpNjBzVzBoa20xXzktVnl0MkNodzVSdlRubVBZYTB1YTlGMTYxU25sOGR3VEZjaWY5ZnVZZW14WWRkaGpxeVBjZWMwYlNuNFlzVWhZMV9nREZfV09Ba2FmYUw0SFN5STRzdFczUW54MWk2U01GVHBFcjVpZzJaOGQyZ3BfZ3VFVjI4WQ?oc=5",
       "fuente": "Gobernación de Antioquia",
@@ -148,12 +157,30 @@
   ],
   "mundo": [
     {
+      "titulo": "Vietnamese coconuts are targeting a $59 billion market; what changes do farmers need to make?",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFlGY1pCNXdKc3h5dnhGcmNyV1lvd1lJaEZWbS10WnVsaUZFZjVtaXFWdm5DX3c5NGJpT2dMVndkMmFiZm5HT0UtWGRkemNNYUdVVkpUU2VqLVlIT1NpRnhMbmlwRTZlT09GazRfaWwtRVA5VVhuR1I4S1pTc1RELTE1NTRSM3o0VkpoUE1ZNTFSQWU4?oc=5",
+      "fuente": "Vietnam.vn",
+      "fecha": "2026-12-12T18:54:41.000Z",
+      "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "Los cocos vietnamitas apuntan a un mercado de 59 mil millones de dólares; ¿qué cambios deben implementar los agricultores?",
       "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHFFdDNabzZuY3NkRDNrLWU1VWdMMThpcW9qa2ZvMmxtQWQ1dFFPVHBTenprUVBmQnlDQVNkaXI3ZGNDVGI1OEg3WEl5dS1aWEdlOVdRUXBDcW4tVC1fTGJ0alU1QzBGeFpfbVJjUmNRWDBTNE1kSTJuM0xnSjJrNmF3S1FVUWo5S0tDZWZkQkN4bzh3?oc=5",
       "fuente": "Vietnam.vn",
       "fecha": "2026-12-12T09:35:48.000Z",
       "tema": "\"precio del coco\" OR \"aceite de coco\" mercado mundial",
       "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Fresh Coconut Suppliers & Prices in United States — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mai1keFpKeS1jNUJ3QjFuYnN3TE5GOTZmUFE4cUNJU3hOUEd1Y1FLQVZXamV6djJudU82WC1rOVpWZEZjaXhDTDJ6aW13bjN3UWF0b2JncjlwMWtRaGVmQW9TWnh5Zw?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
       "grupo": "mundo"
     },
     {
@@ -193,30 +220,12 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "Cabinet approves higher MSP for Copra for 2027, check revised rates",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWxSMFdCV3lobmlIR0lVMnVfQnhEQ3ZhTFpjSUxFYzlENGJxaGY4Q1E2UkhjM3BrbFo5OGhJTUZwRVdkdTYwOEFNN3pCb2s2NDQwb1ZkaXJVZVFjSWY4OVpYVVZWbUMxTTdKRHVGR1ZqQlZia05TNDV3QTdnUnl6OVFwYjMxbnlUdjdDV2lNbEUxaXF3VG1HSnZJc3NmNEFDanBOYWNRR01TNUxkTm9FYg?oc=5",
-      "fuente": "Zee Business",
-      "fecha": "2026-12-09T17:11:00.000Z",
-      "tema": "\"virgin coconut oil\" production OR export",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
       "titulo": "Luong Quoi Coconut strengthens its position with key achievements in 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1FWdmFSazJ2SnRuTE56RmhIaThlZWk5US1LRDRTTjN1T291aU5pQmlnb3dXZHRjLW5KdVlhb2d0UXZsZEo2aFQzdkRMRC1jUDhtY3FueG0zWTRuNWt0M1R0Wno2OFRFdkZ5V19RVlU0YkZTTUVpaW1WQjZ2aEdxa1VYWF9BNkt6ZGxHYzhHT0dEaG1DSE02RS1Xck4tOUVhUjZndWJMbVFuOVlsMnhxNlZrLVJCbVQ5?oc=5",
-      "fuente": "The Malaysian Reserve",
-      "fecha": "2026-12-09T11:37:23.000Z",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDNvd29GYURLeF9sZkh4WVc0TGZhZ3pJX0lEQ0JHZk82M042N2QwZFloMEd5Rk1FaE5rOXB1V1A1a1VzQ29mVmdtSVlhT1pRdGNpVGtESlV6ZDJ0ODRBWDBkb1E4RjY2WjExSWI0dkh0VktHNnlQUFpFYTl1bjBmc0k3Y2MtMDJLR09BUzVXeUxFRldSZDVOTkF1RkhWdl9JX3c?oc=5",
+      "fuente": "Macau Business",
+      "fecha": "2026-12-09T10:42:25.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "La organización Peta pide boicotear la leche de coco enlatada de Tailandia por el uso de monos encadenados en la cosecha",
-      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdk5IZXhNT3ZHRjJiRTZnc2dHTy1MM0g3UjVvTnZFVVNJTXFWTHViZGNNNUlSWllwSUhRYU1jNkVtZVZzOE9iaWFPRzBYRG1oVDVyQUFTell4cG9JWUp6VnIzQkEyWHRwWWZXQlNMT3lyTkE0WnNYOUtFMXJpcE4zY1kwMFdQZ1Bja1dLcHdpaEpicV9ZMlpuS3NjYTczQkNxWjVOdWZvZHhKbHdlYTQ2X3VKcGxpUkxRNjV0ZUlWMy1WQ3BCb0dUeXU3VlRxb0FEN01RZFU2VlROV1g2MzFXN1RVdVAwREJhLVpvNDhST3g3bm1NTEtjZU1UbHdHVUXSAZoCQVVfeXFMTW9tY0hZeDF3OFpFUHpQRUpiUlRQa0R1SUg3aEhZODdvVUJEckZ6U3lEVC1jX3RaakF0S291c3VVemtXYW1mVjlZaEF4MHNFUzJjZjVISmJ4QU8zOGM4T1Z2cERrRVUwZnJCMFlVeUxiQVF1bHFubEtEb0xKQ0VTa0dWTmhyZ0F0Sm00MTRRaWFlbUs1aGZQbllvdVJiaWsyYmxsZTJRUVJvSGZwTWEyVHNYaUJXdmpkVjRQTlN3aVMxMFBQNDdzR1lxRE15clNhVHlfd0ZFVFV0b1gyaTJ0YUpkVVh6UkY2c25XU3VQeUxoUFV6LTkyN2NDU1Y3cGwzRGxiTGJGa0VaaHZfQllzMHAxTUR2T3hLMmVn?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-08T10:43:00.000Z",
-      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
-      "idioma": "es",
       "grupo": "mundo"
     },
     {
