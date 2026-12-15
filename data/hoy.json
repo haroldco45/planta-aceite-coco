@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T05:38:35-05:00",
+  "actualizado": "2026-12-15T03:17:34-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
@@ -27,15 +27,6 @@
       "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "colombia"
-    },
-    {
-      "titulo": "Liderazgo de Nora Hernández genera 35 empleos en el Bajo Cauca | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWlNQWngyNVJkSWhFcmlleGp0UWU4dzhLTDJsd3F0clFKVVBlYjd3NmZMemxsV1JrZEk4dGYtanNVMkJYWFZobVRmNXktWE1NZHdFX1pfcEp3U3Nwa3REVEp1UEl3YngtY1RlN2l6bEhUbWdvcFJLNzF3bGhJaDR5aDNvMGhVUV9iT2xEczBUQTdYRFdVM1ZicG9pcm5TT1RWblZOaXdpQ2JjRmxMOHZuMUJrN1Nka3hqVnJQT1NoZk50ZXJvdzZHdXdrNjN1cEN4N3d0YnN4Z1AxOF9USTY2R2hGNTA2QdIB6wFBVV95cUxQVFJ0LXU4R2JaR2d0WjlpMTNjWmNrV08xVkVhR25GTXUxbnU1MF9nNVJWWVNmR1dEZFlweWNnZmU4MGotSUUzUFkwaDg1WEZOZnJfd18tV2ZIWDhPZVFfaEFCcWJVQUlyZXNxV25VdnZsS0J0QWxoR1lpNVdNVTF6VUdaanNqNFpHdGYtczBQY3VkWFpSSGpaajdvc0FoMkNaLWFsMjFqUDY4bUJKQktCS2NjNmNSa28yVXA4QV9wNWhiazNTRzdIdl95UGhCTThwc3FCLWpYeGZqWFBqNXNjVVNZYzFqUVluNjQ0?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"",
-      "idioma": "es",
-      "grupo": "region"
     },
     {
       "titulo": "Yo quiero un Coco, que esté llenito y que no esté roto",
@@ -101,6 +92,15 @@
       "grupo": "colombia"
     },
     {
+      "titulo": "“El Fondo Milagro no se demoró”: gobernadora del Chocó, Nubia Córdoba",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWlPbFFRVE1sZFpDcjlCMDBhallGdDFzSXBXYzl3SFhHaUlVUkxuNjdwRm5zQWpsRkEyNFVPZXhmQ3libWJnWEEtSms3anotd09kUV9YcS03aG5qSi1waU54SGRzMW14S0J5LWEyRmRONzA5MlF4NzFUengtLTBYcWFiSDJ5bngwWUpKbnlURWdNZk8xWXRyU1YwbHlJTzVlcjh4MzRaek0yWkNBaFRF?oc=5",
+      "fuente": "La Silla Vacía",
+      "fecha": "2026-10-19T07:00:00.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
       "titulo": "El destino antioqueño donde el pescado, los camarones, el ceviche y el coco son imperdibles",
       "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV1pzZ2FtX213VjZ2M2F4NTB0MXpmQjA4Wmt4RjEwZEVEWUwtVDUyc01JVFhwV3cyNmp4ZHFOUlR3b05lZzdBNGtkR3BBc0xCdGFxbWJweXdqdC1XZGFuZmVEUGxHUnNUTkp3NThWTWY5QkVPT2NDVEtvMGRGR2NOX3RHNXpUZmNxeHlTOFYyV1lCbmRfUVM1N0pvUXBpWVJ1NXZHVzRyeU5lNzhpZFNNcUZEbzd1ZHRibl9CVEZYUWxFZTc2TEhDazRfYkJfYi1QVkxJ?oc=5",
       "fuente": "Revista Semana",
@@ -137,15 +137,6 @@
       "grupo": "region"
     },
     {
-      "titulo": "Golpe contundente a las economías ilícitas: autoridades inutilizaron maquinaria empleada para la extracción ilegal minera en El Bagre, Antioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORmJLRnVuV2FibXB2ZV8yS1JBOGJxaHdNVWw4alRMZDdvQURCUGlBTkFlTWsteHR3ckhrMmhtMmZrMXU4UmJRLWdzNFlCNHY5ek14UUJGQnY2NmFNaUYxeWE2QmtQVml0ZVZaU2FXRXVmaGNYLVUzQXlueW50cFBJeE9hN3NrWEZjMHJFUDhHU3ZMeGhIaTBYOXJ0S1cyUFJ6V3VHaUFIS1Z1b0JYaG9Qd2tsTHQ1TWFHaHpuT3JLWmkzZ1h2bmxpWDRtcllqQzI0U1RMRHgyZlNBLURYZTlZSnlRMHNyZ0M2VkZJOG5WRlhIcjFweTVMcjlR?oc=5",
-      "fuente": "Ejército Nacional de Colombia",
-      "fecha": "2026-09-28T07:00:00.000Z",
-      "tema": "\"Bajo Cauca\" Antioquia",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
       "titulo": "Después de 20 años, cuatro municipios del Bajo Cauca actualizarán sus planes de ordenamiento territorial",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXJBWWVpaXBtRGczdXZXR3d1RXFqUjhXWWxpeU0zSkQyNFl4NFUtcGVFRGw0ZEYxUl9rNDRLcWpIbmdJdWZHTTRpMm53NGZ2Zm5LVGFjTXItV0R0dDl1NEtXd3VhTWtRNHBpT3JpNjBzVzBoa20xXzktVnl0MkNodzVSdlRubVBZYTB1YTlGMTYxU25sOGR3VEZjaWY5ZnVZZW14WWRkaGpxeVBjZWMwYlNuNFlzVWhZMV9nREZfV09Ba2FmYUw0SFN5STRzdFczUW54MWk2U01GVHBFcjVpZzJaOGQyZ3BfZ3VFVjI4WQ?oc=5",
       "fuente": "Gobernación de Antioquia",
@@ -163,6 +154,15 @@
       "fecha": "2026-12-14T07:58:12.000Z",
       "tema": "\"coconut oil\" prices market",
       "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Balean a comerciante de coco en Chinú y un menor resulta herido durante el ataque",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0FGSkdfaHRuQlI5anNlemJBS3dtZHVUUzk3WERMU0tTWm9DNjBsYVhmYV84WXNxdE5qRHNNT2JBLXU5eGkwcWpTU0tSZ05lOVg0d3B6QzJtOGRESnUtTlNpYmNfekRxSHBvT3d1cnZFRUdyY3oyQlktWG8zMThjdWhFRkxIcFR5eXhEUWZHVWZLYTdtZkVwaUFpVExRU3d0eURGNDhZam3SAa4BQVVfeXFMT3lTdk1kTUdfeDE4Qjd6bWsteVc0Ym5mandTaHFrdnpqa2pmd3dxT2lCTG1CZC1JQnFpWkYxQTdYTy1adVY3OGczVkI1RFFVaEJBMXRlUl9reGdQVmdZQmtRWGVZN29tM0lYem1Ga1A5SzU4Z2NSM05naVRvWXpVU2YtYnhtbVNSQjRRQjBZSXhIOF95YnhGTUpoU2xPQkF2RW1JdHZyamVIWXRlbFhR?oc=5",
+      "fuente": "río noticias",
+      "fecha": "2026-12-13T19:40:19.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
+      "idioma": "es",
       "grupo": "mundo"
     },
     {
@@ -233,15 +233,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUU3V1lsUmltd2EtYUJrZFF5MElMd1NUb0QwVHp4dzJYaXI1NmtnNzdLMDNYWm9wdGswOGZYcTc0ZThXNTgwQk5UcDdZZWg5ZGE3WGZja2VtYmpaVkJQa3c1dF91R1FISnF1cFNsNGxpOVVNamVLWm1FUmlBWUdKYXktZEhpQ196enRYR00yS3FiTm4xdzFxaFFvVHN2ZlZuckZvcVdyaWxOQlQ1R2Z2WTA1QjREbzFiNmlwWlJpeWJiQ2VrREYxcWVHeUctOVd1NDlfQWJjVzk?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-12-10T15:06:03.000Z",
-      "tema": "\"virgin coconut oil\" production OR export",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Luong Quoi Coconut strengthens its position with key achievements in 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDNvd29GYURLeF9sZkh4WVc0TGZhZ3pJX0lEQ0JHZk82M042N2QwZFloMEd5Rk1FaE5rOXB1V1A1a1VzQ29mVmdtSVlhT1pRdGNpVGtESlV6ZDJ0ODRBWDBkb1E4RjY2WjExSWI0dkh0VktHNnlQUFpFYTl1bjBmc0k3Y2MtMDJLR09BUzVXeUxFRldSZDVOTkF1RkhWdl9JX3c?oc=5",
-      "fuente": "Macau Business",
-      "fecha": "2026-12-09T10:42:25.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
