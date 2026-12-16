@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T22:51:13-05:00",
+  "actualizado": "2026-12-16T10:04:33-05:00",
   "noticias": [
     {
       "titulo": "Fiestas del Coco 2023 en Necoclí, Antioquia",
@@ -33,9 +33,18 @@
       "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzlTN0tuQ1ZkeWNkc3NTbnc5ZmtnTlp1d0JiOVlrczczV3dKVWVsai0zV1VhalpLOTNoaGtzdjNycTJNRVJDMndJZ0ZHMEx3enRmU2lLR1htNm1tSWh0Z0VtR3lpM0NKRXFET0tQWFFweERPVFlta0llWEEzZUczQ0V1MGYwVG1XR0ZTYnAtVWlTenlaMFFWanktMmRzcks0RmE2eldrY1ZIRG5vd2gzdzhEUkRreFlfLVI5ZzZUY25GbHBDY0k5SUk2THM0TDM3Nld3QTh3Y0I5dWpvLWlZ?oc=5",
       "fuente": "ELHERALDO.CO",
       "fecha": "2026-11-27T08:00:00.000Z",
-      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
+      "tema": "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia",
       "idioma": "es",
       "grupo": "colombia"
+    },
+    {
+      "titulo": "Liderazgo de Nora Hernández genera 35 empleos en el Bajo Cauca | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWlNQWngyNVJkSWhFcmlleGp0UWU4dzhLTDJsd3F0clFKVVBlYjd3NmZMemxsV1JrZEk4dGYtanNVMkJYWFZobVRmNXktWE1NZHdFX1pfcEp3U3Nwa3REVEp1UEl3YngtY1RlN2l6bEhUbWdvcFJLNzF3bGhJaDR5aDNvMGhVUV9iT2xEczBUQTdYRFdVM1ZicG9pcm5TT1RWblZOaXdpQ2JjRmxMOHZuMUJrN1Nka3hqVnJQT1NoZk50ZXJvdzZHdXdrNjN1cEN4N3d0YnN4Z1AxOF9USTY2R2hGNTA2QdIB6wFBVV95cUxQVFJ0LXU4R2JaR2d0WjlpMTNjWmNrV08xVkVhR25GTXUxbnU1MF9nNVJWWVNmR1dEZFlweWNnZmU4MGotSUUzUFkwaDg1WEZOZnJfd18tV2ZIWDhPZVFfaEFCcWJVQUlyZXNxV25VdnZsS0J0QWxoR1lpNVdNVTF6VUdaanNqNFpHdGYtczBQY3VkWFpSSGpaajdvc0FoMkNaLWFsMjFqUDY4bUJKQktCS2NjNmNSa28yVXA4QV9wNWhiazNTRzdIdl95UGhCTThwc3FCLWpYeGZqWFBqNXNjVVNZYzFqUVluNjQ0?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-11-24T08:00:00.000Z",
+      "tema": "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"",
+      "idioma": "es",
+      "grupo": "region"
     },
     {
       "titulo": "Yo quiero un Coco, que esté llenito y que no esté roto",
@@ -87,6 +96,15 @@
       "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTkhVLXdnQ3RDZTBjVmFSSjh5Z00wT1pYQ055eE5ULTlBRERJUE9hSEszeWtONHVCZWVNMldmUUFic3N5dGNzZlhhZlVlVnpYQk9kbGNjYnluRzh2WTg1cmRMcm1SRVhzRnl6MW5IRENEUGhMbFUxcy12R25oUVMtNzhKc3JxaW9ySVBiOEN1MlZHdk56YUpWdHB2c1pqVy1ULTlqU09WUElienBCYjIzcmZNcnhyOHpOcENDT1VXLTgyckxfV2EyUWkxU241STQxUXVDT3FuNEx1RHVJbGpGWjZPUTNvN2UwcC1UWV9aMG9oNVlqRlFhcw?oc=5",
       "fuente": "Gobernación de Antioquia",
       "fecha": "2026-11-06T08:00:00.000Z",
+      "tema": "\"Bajo Cauca\" Antioquia",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
+      "titulo": "Nuevo golpe contra la explotación ilícita de yacimientos mineros en el Bajo Cauca antiqueño: Ejército Nacional inutilizó maquinaria e insumos en zona rural de Nechí",
+      "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQekpFOUVEWTFIcHRWcnFoZzMwSmMxYm4wbTgwY0hFMWxmRjJiYURucUpCZE82VjdLSTE5N0pTa1c4S2RyR3dldjNxQWxoNzVCRzVPU3pmYTNGM2ZRb1ZCWDNuWjcxNkVmMkxjX1MxME1hbHR0RGdpcFNJcjVFOS0xMXJtbXgxemRFdkw1NFo0ajNEYzd2NGU1VWVhcEluV3NJd0RiYTlLRzdOY1VjMVczMjlQcnpkLUN2ZERqRDlxVGZJSUpNRVJ3NUhUbHhqTU5qOTV1Qjk2TGExZnVRblhobU5lZGFOZTNuYWtJcWw5b0laNTBrTXppelg0d2xYUXhEbnZOMFZFYlFRYlNlNHVVSnAtVk9FUQ?oc=5",
+      "fuente": "Ejército Nacional de Colombia",
+      "fecha": "2026-10-28T07:00:00.000Z",
       "tema": "\"Bajo Cauca\" Antioquia",
       "idioma": "es",
       "grupo": "region"
@@ -160,7 +178,7 @@
       "titulo": "Accelerating the coconut industry (Part 2)",
       "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4aUtXRGN6dVVFLUVjcTBRQVgtMVk2VWhwbTZNTG5mZGptc2V0THNMU3hxZEN0d1JxQmozTFY2dXRjVnNPZmxjcWd5OVYwVTRvQnhqN1hqbDg1bl9PaURxVVRmNzRGTzB6MGtLSjMtMDRndENTTV96Yw?oc=5",
       "fuente": "Manila Bulletin",
-      "fecha": "2026-12-16T03:11:15.000Z",
+      "fecha": "2026-12-16T03:21:44.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
@@ -220,6 +238,15 @@
       "grupo": "mundo"
     },
     {
+      "titulo": "Fresh Coconut Suppliers & Prices in United States — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mai1keFpKeS1jNUJ3QjFuYnN3TE5GOTZmUFE4cUNJU3hOUEd1Y1FLQVZXamV6djJudU82WC1rOVpWZEZjaXhDTDJ6aW13bjN3UWF0b2JncjlwMWtRaGVmQW9TWnh5Zw?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-13T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "Los cocos vietnamitas apuntan a un mercado de 59 mil millones de dólares; ¿qué cambios deben implementar los agricultores?",
       "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHFFdDNabzZuY3NkRDNrLWU1VWdMMThpcW9qa2ZvMmxtQWQ1dFFPVHBTenprUVBmQnlDQVNkaXI3ZGNDVGI1OEg3WEl5dS1aWEdlOVdRUXBDcW4tVC1fTGJ0alU1QzBGeFpfbVJjUmNRWDBTNE1kSTJuM0xnSjJrNmF3S1FVUWo5S0tDZWZkQkN4bzh3?oc=5",
       "fuente": "Vietnam.vn",
@@ -234,15 +261,6 @@
       "fuente": "Tridge",
       "fecha": "2026-12-11T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Coconut Prices Steady in India, 11 Dec 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ0kxS29LaThlbHhuX2h3dDNoVjZIQ0d4LURPdmg1T0pvemVFVWJVSFVSc3RyZEdPdTQ3WmFZMTVia1VlSXcwX1RTVmpBTG9sV1BnV1dEWXFHQ0w0M01PSXFEQ0lZYThfRGRWSXRlMG5tQ0xfYzlacjZ4NEFUR2JrdGhzWWl4SmhRMXpEWHN0bjY?oc=5",
-      "fuente": "CMB News",
-      "fecha": "2026-12-11T07:34:57.000Z",
-      "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
     }
