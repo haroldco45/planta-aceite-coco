@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:41:28-05:00",
+  "actualizado": "2026-12-17T19:12:27-05:00",
   "noticias": [
     {
       "titulo": "Fiestas del Coco 2023 en Necoclí, Antioquia",
@@ -13,7 +13,7 @@
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3luZUpkQ0lWUzhBOFBUOHJ0d2xrNWhhbl92Y2wxd25SZ2lhZVFUN2x0eE1MWHRPU25UQ1dpdkI5UWNHNGJpMHgwekg2QUdheFRjblRfREl4XzRQVWlsRnNHQXpNNEZYb1VUM1EzTGc4aFNoZDlGYmNONVl5ZmREeE1ZU1NzM0l0aDNwYWxvNDBXd0xyVVBuS3EyM1oySTJFcFQxUVBYTWxzdEttYXA5RXBEM2syZmpPTWg5cF9uQ2lEWE11LVY4ai10MNIBywFBVV95cUxQWFBrQUNwN3JLb2V0cDRkZ1Ffa1FuX3dzV0NrRmxOQnpWMXdLZURwOGFINXZJQVRrNmJmT2pPeGlITlNZb2JzTDliSUlVbEFHUTQ4ZVFhWmFaWnFmX0dtdUtLTC1Rc05PQ09uZ3BKZFNWLVJGRHBKS2dSenk4WVlyVC0zc3hVdjJFTjJYeFoxTHctSGlGYnY2amFUV19xem5xeVpGcVZ3aWN2WG4xSTZOMk5XTVBRYnU3c2UtT1YtRXk1VVlZN3lRdG5UTQ?oc=5",
-      "fuente": "agronegocios",
+      "fuente": "Agronegocios",
       "fecha": "2026-12-09T21:14:14.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
@@ -74,6 +74,15 @@
       "grupo": "region"
     },
     {
+      "titulo": "Marca “De Coco” promueve la identidad cultural del Pacífico colombiano a través de moda inspirada en raíces ancestrales en Tumaco",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdDlTRklRWkN4SjlxYUNwYTJ4cUZvSmtUVmZOMFhlbWQ0cktyM3J6UkhZTjlld0Nqb3BuQm9DN2VSazB2MEVFdVgwNDNLR1FCX05rSFo1SUhfLUh5TWxtQVpkYXdId01RTGNyaEc1TGV0aXptemRLTHpzbGJsRmU5VVhQYTF2bHVZZjhIWFBsVnhDbjFjbm5UTUJ0aFVzeHkxZnYxbXE5NURIQ2NxeWUySUctYWc3UTVsSEk0Y3NTNUJ4NXZnVkRsY0s4VnU0OWxyZ3fSAdcBQVVfeXFMTXltY0w2SThOLTRZMnY2RVlEa0d2N2hOU1NDZWFaaWF2UkxXYTVJWTRvNUVzbjItX1E2cWF4Mm1hc3p0OTRCd01CYVctaHc3dElFYXVJZTl0YzZxU3JDa0VxMlVCTE9NN2I4bUl5TlRaYVB5SXFmQWxKaWpCcmgzUVFXUHhSU1IxNHk0aEZ6ek92Sl9QRkJKVE9TUVNSeC10NjFITGd2dUpSOTFwS0JyejBpY214V2N5SzdKVmIzWlRpQ2JyTjFzUHdDTVVrWVY4RllMX1AyRWM?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
       "titulo": "Bajo Cauca y Nordeste lideraron niveles de pobreza y déficit habitacional en Antioquia, reveló encuesta de percepción",
       "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZTRsNk5hSU1EZTFLZUlfbmZhXzd2NUtoYWFiOEM1OHJMTkJNNUhNdDRHdElTWVA3QzNPV0F6SHN5VWNvMWZvRVdnd3ZXTDFMb3VrNTA3U3lxV0xLTk0ySm1XeXNHZHBCZGx6VEJBTl95TE4wcXh5Nl90OFU2WXZoZ09keXI4ZEsxWDlhRUxOVFR3SG5IU3JaRThoVjIwdWlfcWlRYUxnUjFfVE01ZnowQXhZdFZsZV84UE1KQU5wLVgxSUxpUTlHVG9WM1JjWks3Q0pqV1lucEswdTJvclZwSHNGYlBxQQ?oc=5",
       "fuente": "IFM Noticias",
@@ -87,6 +96,15 @@
       "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTkhVLXdnQ3RDZTBjVmFSSjh5Z00wT1pYQ055eE5ULTlBRERJUE9hSEszeWtONHVCZWVNMldmUUFic3N5dGNzZlhhZlVlVnpYQk9kbGNjYnluRzh2WTg1cmRMcm1SRVhzRnl6MW5IRENEUGhMbFUxcy12R25oUVMtNzhKc3JxaW9ySVBiOEN1MlZHdk56YUpWdHB2c1pqVy1ULTlqU09WUElienBCYjIzcmZNcnhyOHpOcENDT1VXLTgyckxfV2EyUWkxU241STQxUXVDT3FuNEx1RHVJbGpGWjZPUTNvN2UwcC1UWV9aMG9oNVlqRlFhcw?oc=5",
       "fuente": "Gobernación de Antioquia",
       "fecha": "2026-11-06T08:00:00.000Z",
+      "tema": "\"Bajo Cauca\" Antioquia",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
+      "titulo": "Nuevo golpe contra la explotación ilícita de yacimientos mineros en el Bajo Cauca antiqueño: Ejército Nacional inutilizó maquinaria e insumos en zona rural de Nechí",
+      "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQekpFOUVEWTFIcHRWcnFoZzMwSmMxYm4wbTgwY0hFMWxmRjJiYURucUpCZE82VjdLSTE5N0pTa1c4S2RyR3dldjNxQWxoNzVCRzVPU3pmYTNGM2ZRb1ZCWDNuWjcxNkVmMkxjX1MxME1hbHR0RGdpcFNJcjVFOS0xMXJtbXgxemRFdkw1NFo0ajNEYzd2NGU1VWVhcEluV3NJd0RiYTlLRzdOY1VjMVczMjlQcnpkLUN2ZERqRDlxVGZJSUpNRVJ3NUhUbHhqTU5qOTV1Qjk2TGExZnVRblhobU5lZGFOZTNuYWtJcWw5b0laNTBrTXppelg0d2xYUXhEbnZOMFZFYlFRYlNlNHVVSnAtVk9FUQ?oc=5",
+      "fuente": "Ejército Nacional de Colombia",
+      "fecha": "2026-10-28T07:00:00.000Z",
       "tema": "\"Bajo Cauca\" Antioquia",
       "idioma": "es",
       "grupo": "region"
@@ -193,6 +211,15 @@
       "grupo": "mundo"
     },
     {
+      "titulo": "Balean a comerciante de coco en Chinú y un menor resulta herido durante el ataque",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0FGSkdfaHRuQlI5anNlemJBS3dtZHVUUzk3WERMU0tTWm9DNjBsYVhmYV84WXNxdE5qRHNNT2JBLXU5eGkwcWpTU0tSZ05lOVg0d3B6QzJtOGRESnUtTlNpYmNfekRxSHBvT3d1cnZFRUdyY3oyQlktWG8zMThjdWhFRkxIcFR5eXhEUWZHVWZLYTdtZkVwaUFpVExRU3d0eURGNDhZam3SAa4BQVVfeXFMT3lTdk1kTUdfeDE4Qjd6bWsteVc0Ym5mandTaHFrdnpqa2pmd3dxT2lCTG1CZC1JQnFpWkYxQTdYTy1adVY3OGczVkI1RFFVaEJBMXRlUl9reGdQVmdZQmtRWGVZN29tM0lYem1Ga1A5SzU4Z2NSM05naVRvWXpVU2YtYnhtbVNSQjRRQjBZSXhIOF95YnhGTUpoU2xPQkF2RW1JdHZyamVIWXRlbFhR?oc=5",
+      "fuente": "río noticias",
+      "fecha": "2026-12-13T19:40:19.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
+      "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "RBD Coconut Oil Price: 2.52 USD/kg (Dec 2026)",
       "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tYXlXRkpKN2UwdUEyVjNqcF9qZUtQSHJhc2hhcXpBY1Zmbms2bEM1LWdmTUREYjRHLWdZc19WN3hVRmNQWXVLMGx4NGIyVFQ1VHNPclRUZHdIenVILXlKZzQweC0?oc=5",
       "fuente": "Tridge",
@@ -223,16 +250,7 @@
       "titulo": "Coconut Flour Market 2026: Top Suppliers & Trends",
       "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SZG9RZTY3S0pPYW40SHhqa21LTkthMEQ3U3FING0wLUk2akZJalowbWpjeW43dmdBenZxVHV5NFZyTnJuM2pMZWt2aGkzNS03a2dtekx0SlZzS1FVd0RvZVpB?oc=5",
       "fuente": "Tridge",
-      "fecha": "2026-12-13T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Fresh Coconut Suppliers & Prices in United States — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mai1keFpKeS1jNUJ3QjFuYnN3TE5GOTZmUFE4cUNJU3hOUEd1Y1FLQVZXamV6djJudU82WC1rOVpWZEZjaXhDTDJ6aW13bjN3UWF0b2JncjlwMWtRaGVmQW9TWnh5Zw?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-13T08:00:00.000Z",
+      "fecha": "2026-12-11T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
       "idioma": "en",
       "grupo": "mundo"
