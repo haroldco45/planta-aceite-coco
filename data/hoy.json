@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T03:23:49-05:00",
+  "actualizado": "2026-12-21T13:05:23-05:00",
   "noticias": [
     {
       "titulo": "Fiestas del Coco 2023 en Necoclí, Antioquia",
@@ -61,6 +61,15 @@
       "fuente": "Portafolio.co",
       "fecha": "2026-11-18T08:00:00.000Z",
       "tema": "\"aceite de coco\" Colombia",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "'De Coco': La moda que transforma la memoria y el orgullo del Pacífico colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUdESVByMklqSW1fejM1ZThJejB6cDN4UTh4cG5VRXNMR1JmQWZTel9wYldVODZpZVN1Q2RyMEV2ZGdhS1NabVJtUVR4Z3ZoR2xjZk9neTdLQTc3dzE1TTd1ZEdyajEyTTZMZWlpMnh2d1JMNXlIS0xqRVlOWDBPRk1tTEdfZkduSEMyd2stUFJRTnNLVEJDcWdhbjltVFJUcmlHal9kcjRNUGxnMGJNeVFiNHNQRE9wb3hxeU5R?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -175,11 +184,11 @@
   ],
   "mundo": [
     {
-      "titulo": "Babasónicos estrena “Cocos”, el nuevo adelanto de Cuerpos Vol. 1",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTW4wYm5WZl9wQURMVEFFUnpwdVYtU3VLX0Q4cTEzY2VJUVlCM0pTUlBhbmZNVEhreWhpbGZMczJhcnBoUkl3Z2tTZGVBbDJFdVljTHJUblM5aEpUaFBxa1Y4R1UyYkIxSmg3a1BjekNCekJfWTVHQzhiZkxQTENoX0xkcDVZZ1BVdDlQOGpULTZrM1JqRi1XSWVxS3JQaTFRcHNzU1VB?oc=5",
-      "fuente": "Diario del Cauca",
-      "fecha": "2026-12-20T20:10:00.000Z",
-      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
+      "titulo": "Precios del coco bajan en India, 21 Dec 2026: EUR 2.07/kg FOB",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXIxRld3ZE1OQ2xpN28xMHZxZkJvM3JqX1NmcThXSXQ0ZGNDMHVHZVJXS1JjVlRpMUctMUxMTVlCTXhBNGRuX0ZpMTVkRWJnYnZZWTcwZEF3eVdpdmlMdkZjMWVpVjREVzI4NlI5blRfSVhBSWlOS2ZjWG1VSFRJRXRySTFNMG9jRlVLcjhPekhTQy1kbUROcUpUbExIZw?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-21T05:48:16.000Z",
+      "tema": "\"precio del coco\" OR \"aceite de coco\" mercado mundial",
       "idioma": "es",
       "grupo": "mundo"
     },
@@ -189,6 +198,15 @@
       "fuente": "Vietnam.vn",
       "fecha": "2026-12-20T04:10:33.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Coconut Oil Suppliers & Prices in United Kingdom — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuekNPa0tQa0s3d1ExMDg3dk42al9vaUIwZVZlanZMR0JPRjFiUm90dU5MR004ZzNZR2ZSM280RWlXQWl6cUYwOTBteDJuV095QmxZVFlIelprQ2xsdmcycFlrRQ?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-19T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
       "idioma": "en",
       "grupo": "mundo"
     },
@@ -253,15 +271,6 @@
       "fecha": "2026-12-13T19:40:19.000Z",
       "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Coconut Oil Suppliers & Prices in Kuwait — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rSldLOHB3VmYzenU1bW1XTGV2UGMzX0s0UkVpTm80OTZmcUJWNF9xMFBsMF94X0FLRTAwVVBXd2VzazNZV1B3MkhFWk53ZGtKVy1hNVlUbXYza25CaVBYVFJXQQ?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-13T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
       "grupo": "mundo"
     }
   ]
