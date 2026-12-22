@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T13:05:23-05:00",
+  "actualizado": "2026-12-21T19:56:21-05:00",
   "noticias": [
     {
       "titulo": "Fiestas del Coco 2023 en Necoclí, Antioquia",
@@ -173,6 +173,15 @@
       "grupo": "region"
     },
     {
+      "titulo": "SENA fortalece la producción de cacao en Tarazá con acompañamiento técnico a la asociación ACATA",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWGFaTWVRTlhnSzNYZFVZUk9ySlNrbTZpQTBBckpZaDNPNy13a2dIUDVDeFZqZXBSLWtsWklfYTFkV2NMcmhqZjRPOHVPNTh3LUM1aWZrcVdKMHZIeS1kTHBvQW92Ynd2a2ZpMUotVzZnTXFFZVkySEZyUnV0NTA0WTZuVkxDcUxtWDh0ZzJwcTVMelN1UEd0ZC00NkdqUUg4WWJGNTIxSHhJb050OXoxVnUyU1pPcnZlNDA0LU10ZXFURmRSb1k4cVRVS1lTUmkxbGFfTFA4RlIyUjFY?oc=5",
+      "fuente": "SENA",
+      "fecha": "2026-10-18T07:00:00.000Z",
+      "tema": "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
       "titulo": "Después de 20 años, cuatro municipios del Bajo Cauca actualizarán sus planes de ordenamiento territorial",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXJBWWVpaXBtRGczdXZXR3d1RXFqUjhXWWxpeU0zSkQyNFl4NFUtcGVFRGw0ZEYxUl9rNDRLcWpIbmdJdWZHTTRpMm53NGZ2Zm5LVGFjTXItV0R0dDl1NEtXd3VhTWtRNHBpT3JpNjBzVzBoa20xXzktVnl0MkNodzVSdlRubVBZYTB1YTlGMTYxU25sOGR3VEZjaWY5ZnVZZW14WWRkaGpxeVBjZWMwYlNuNFlzVWhZMV9nREZfV09Ba2FmYUw0SFN5STRzdFczUW54MWk2U01GVHBFcjVpZzJaOGQyZ3BfZ3VFVjI4WQ?oc=5",
       "fuente": "Gobernación de Antioquia",
@@ -184,6 +193,24 @@
   ],
   "mundo": [
     {
+      "titulo": "Coconut Prices Rise in Ghana, 21 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzJxRGUtMV82SG80dW0tSXBSQzVJX0cydXcySm5aandDRkd1bDNlaG11NUk2WjlYUnN3UGNqbXdVUjczdU1NcTdkU3VocEhxRDRGZ1QtSE44OWxOV05wMWNXM0JNcFVsV25lNmNzS0RNbVJpOFZCelJ2b0hSVl9nc3VkZGxtM3lCTmtCR1c4TlJSOVg1dWc?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-21T22:11:43.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Precios del coco suben en Ghana, 21 dic 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHJXMTdnX1NQY25tZmFvSGR6eWVYa3MyUG5GTXRkRER3YVZsajd2TEhSQVhzSmo4RjAzRU80b2tWMjRKVkp0QVQ2b1A3YjdCOF80bUZ6V21oN05BWEZuSGZMX1dja1VycXZLS3hsdHBCb3BDNnBzLXJ0bUhaR210c3F2RURpZG9hU2FEZXVQS1llOGs2d09jVzhWQTFETllPVlVscnFMNFM3Qlg0RkRqWnhR?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-21T22:11:43.000Z",
+      "tema": "\"precio del coco\" OR \"aceite de coco\" mercado mundial",
+      "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "Precios del coco bajan en India, 21 Dec 2026: EUR 2.07/kg FOB",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXIxRld3ZE1OQ2xpN28xMHZxZkJvM3JqX1NmcThXSXQ0ZGNDMHVHZVJXS1JjVlRpMUctMUxMTVlCTXhBNGRuX0ZpMTVkRWJnYnZZWTcwZEF3eVdpdmlMdkZjMWVpVjREVzI4NlI5blRfSVhBSWlOS2ZjWG1VSFRJRXRySTFNMG9jRlVLcjhPekhTQy1kbUROcUpUbExIZw?oc=5",
       "fuente": "CMB News",
@@ -193,17 +220,8 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "Luong Quoi Coconut: A pioneering National Brand enterprise elevating the Vietnamese coconut industry.",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMDM1UmJOQU9ubzdqcGVaQXJBWmFGY2xEejJTUzF3d202V19CX2o3SUdQUnk2X0tBa09LNExEMmYxTGtlRVdHRklUaS1TXzJoTDNMZWZ4NERvcV9laWN0dnRYTWZYekh0NFVPNXJOMGNYZ3BGMHl1NTdXTkZyYnFMWFhYQTJpcHNQX3VHNzhFWGVUOU5nYXhiSGlKSldrWDRaUFFlZThqdFpNa3lGQWc?oc=5",
-      "fuente": "Vietnam.vn",
-      "fecha": "2026-12-20T04:10:33.000Z",
-      "tema": "\"virgin coconut oil\" production OR export",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Coconut Oil Suppliers & Prices in United Kingdom — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuekNPa0tQa0s3d1ExMDg3dk42al9vaUIwZVZlanZMR0JPRjFiUm90dU5MR004ZzNZR2ZSM280RWlXQWl6cUYwOTBteDJuV095QmxZVFlIelprQ2xsdmcycFlrRQ?oc=5",
+      "titulo": "Coconut Cream Market Size & Top Exporters (2024)",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52YnlRSkpWbGV5R1J1MVV1Ni04eTRtMG9JVllpNjBwY2V6WGlGQmNjVWMxN3RSMTB6MGdTaVdDUnJzcXcxdnBHRF9ad2R4Nnh3Uk5lT1FfMWhaV2lFTnN5TlFn?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-19T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
@@ -262,15 +280,6 @@
       "fecha": "2026-12-14T07:58:12.000Z",
       "tema": "\"coconut oil\" prices market",
       "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Balean a comerciante de coco en Chinú y un menor resulta herido durante el ataque",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0FGSkdfaHRuQlI5anNlemJBS3dtZHVUUzk3WERMU0tTWm9DNjBsYVhmYV84WXNxdE5qRHNNT2JBLXU5eGkwcWpTU0tSZ05lOVg0d3B6QzJtOGRESnUtTlNpYmNfekRxSHBvT3d1cnZFRUdyY3oyQlktWG8zMThjdWhFRkxIcFR5eXhEUWZHVWZLYTdtZkVwaUFpVExRU3d0eURGNDhZam3SAa4BQVVfeXFMT3lTdk1kTUdfeDE4Qjd6bWsteVc0Ym5mandTaHFrdnpqa2pmd3dxT2lCTG1CZC1JQnFpWkYxQTdYTy1adVY3OGczVkI1RFFVaEJBMXRlUl9reGdQVmdZQmtRWGVZN29tM0lYem1Ga1A5SzU4Z2NSM05naVRvWXpVU2YtYnhtbVNSQjRRQjBZSXhIOF95YnhGTUpoU2xPQkF2RW1JdHZyamVIWXRlbFhR?oc=5",
-      "fuente": "río noticias",
-      "fecha": "2026-12-13T19:40:19.000Z",
-      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
-      "idioma": "es",
       "grupo": "mundo"
     }
   ]
