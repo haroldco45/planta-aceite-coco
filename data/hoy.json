@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:09:04-05:00",
+  "actualizado": "2026-12-23T02:38:10-05:00",
   "noticias": [
     {
       "titulo": "Fiestas del Coco 2023 en Necoclí, Antioquia",
@@ -24,7 +24,7 @@
       "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzlTN0tuQ1ZkeWNkc3NTbnc5ZmtnTlp1d0JiOVlrczczV3dKVWVsai0zV1VhalpLOTNoaGtzdjNycTJNRVJDMndJZ0ZHMEx3enRmU2lLR1htNm1tSWh0Z0VtR3lpM0NKRXFET0tQWFFweERPVFlta0llWEEzZUczQ0V1MGYwVG1XR0ZTYnAtVWlTenlaMFFWanktMmRzcks0RmE2eldrY1ZIRG5vd2gzdzhEUkRreFlfLVI5ZzZUY25GbHBDY0k5SUk2THM0TDM3Nld3QTh3Y0I5dWpvLWlZ0gH6AUFVX3lxTE9YcEUwV2dOUXlNd1N2TFJwS2tOdndtUmJ3VWR2Y2pSVHdxdW4xMFR3SWFHeGxjOXdCRDZYVGNmUUloSGZTVEs0anFZb24xZDR6dm82MTV2WHlncEZPeHhmTWROWlprNktGNDV6S1djM2xGdHZLWjNDYUdtVlJIUnFqU2pFUFRPc3k0X05pTXB3dXJlQmF2a3lHaHd5T2VLTHVmMlZ0aVU0NW04S2hkTWd4Q0JvaGVJLUdldndmcHluUDlobHNkcFMtTUtVX19KbTRYUDczZnlreGg3VVhSck9iR0wtMFE1MTk4TXRycmdXSzdVUXFoNEN1UXc?oc=5",
       "fuente": "ELHERALDO.CO",
       "fecha": "2026-11-27T08:00:00.000Z",
-      "tema": "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -61,6 +61,15 @@
       "fuente": "Portafolio.co",
       "fecha": "2026-11-18T08:00:00.000Z",
       "tema": "\"aceite de coco\" Colombia",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "'De Coco': La moda que transforma la memoria y el orgullo del Pacífico colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUdESVByMklqSW1fejM1ZThJejB6cDN4UTh4cG5VRXNMR1JmQWZTel9wYldVODZpZVN1Q2RyMEV2ZGdhS1NabVJtUVR4Z3ZoR2xjZk9neTdLQTc3dzE1TTd1ZEdyajEyTTZMZWlpMnh2d1JMNXlIS0xqRVlOWDBPRk1tTEdfZkduSEMyd2stUFJRTnNLVEJDcWdhbjltVFJUcmlHal9kcjRNUGxnMGJNeVFiNHNQRE9wb3hxeU5R?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -106,15 +115,6 @@
       "fuente": "Gobernación de Antioquia",
       "fecha": "2026-11-06T08:00:00.000Z",
       "tema": "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
-      "titulo": "Abelardo de la Espriella anunció la desarticulación de la estructura ‘Deep Gold’, que explotaba yacimientos mineros en el Bajo Cauca antioqueño",
-      "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNLWpTSXcycVN4MTlGZVlfd0V2azdrNWhDMzJlMkVCY3VfdWJOalBrQ0ZRZlNYUnFmcUl6V3NpQm9VVXA0R2FyQzZST3RXa0JLQmdLQ3RHQVpxU2xpS2ljQ093WktCbllxa1lrM1dhYnRyMUQ4QjdQQTBFV25KdW9Id0lQdndlT3pRV0Jkd21WOTFHMnpfTGc5ZW5NMUkxbWIwN3NDcWl3Q3FpdFh2ejA0S1BTS2xCYUlzejJCWlltald2c2lpVkhLSklLVUozMG1xWUsxUlFQMU1aV2xHWElkdW9QXy16eENMNTltQUxIQ1RpeHdjU3d4Z2xpY2FldVprd2l4Ykpkb1V2RnFoNEdtOHAzN1hoVmY1OFZmamJHMNIBugJBVV95cUxPc1p2dXV4b2FjdWsxZFFQenlHMmJQYmlIbFdlNXBBMGxIUGRjQllIN1FuUEkwZTNaRUFGcmdpUEhlMHhtYUtrc1NYcy1WSDlfdm42cWdWNGdrOGJHUmtlTnZINnhsOHZnSHJhM0lBQ0VpRW1CZ2h4SlRrbHFJeGEwNUFmM3NocG16NnRxYzJWQVlDWDEwaHlBY1JzdWl3Y1J2dFVOT29DZGUwdWNqaU1McER4LWZwZ2RSYmJHeGk1ZzRKRjNMTTdEVFo5aGpjaWEyUlR6ZGRDWHY5TlFoNFcyaXhuVUItRFBOY0xlNzJuMHhRTWVLWWhXT1FSXzNZYldxbFFseVQwenJLdUNiRzMzamN5RWY4dXBSSC1abHRfczZOaVJvVWxBSTA0RXF2ekVjeU93ckNKVDk2QQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-10-29T07:00:00.000Z",
-      "tema": "\"Bajo Cauca\" Antioquia",
       "idioma": "es",
       "grupo": "region"
     },
@@ -173,15 +173,6 @@
       "grupo": "region"
     },
     {
-      "titulo": "SENA fortalece la producción de cacao en Tarazá con acompañamiento técnico a la asociación ACATA",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWGFaTWVRTlhnSzNYZFVZUk9ySlNrbTZpQTBBckpZaDNPNy13a2dIUDVDeFZqZXBSLWtsWklfYTFkV2NMcmhqZjRPOHVPNTh3LUM1aWZrcVdKMHZIeS1kTHBvQW92Ynd2a2ZpMUotVzZnTXFFZVkySEZyUnV0NTA0WTZuVkxDcUxtWDh0ZzJwcTVMelN1UEd0ZC00NkdqUUg4WWJGNTIxSHhJb050OXoxVnUyU1pPcnZlNDA0LU10ZXFURmRSb1k4cVRVS1lTUmkxbGFfTFA4RlIyUjFY?oc=5",
-      "fuente": "SENA",
-      "fecha": "2026-10-18T07:00:00.000Z",
-      "tema": "El Bagre OR Cáceres OR Tarazá OR Zaragoza OR Nechí Antioquia productores",
-      "idioma": "es",
-      "grupo": "region"
-    },
-    {
       "titulo": "Después de 20 años, cuatro municipios del Bajo Cauca actualizarán sus planes de ordenamiento territorial",
       "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXJBWWVpaXBtRGczdXZXR3d1RXFqUjhXWWxpeU0zSkQyNFl4NFUtcGVFRGw0ZEYxUl9rNDRLcWpIbmdJdWZHTTRpMm53NGZ2Zm5LVGFjTXItV0R0dDl1NEtXd3VhTWtRNHBpT3JpNjBzVzBoa20xXzktVnl0MkNodzVSdlRubVBZYTB1YTlGMTYxU25sOGR3VEZjaWY5ZnVZZW14WWRkaGpxeVBjZWMwYlNuNFlzVWhZMV9nREZfV09Ba2FmYUw0SFN5STRzdFczUW54MWk2U01GVHBFcjVpZzJaOGQyZ3BfZ3VFVjI4WQ?oc=5",
       "fuente": "Gobernación de Antioquia",
@@ -229,15 +220,6 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "Babasónicos estrena “Cocos”, el nuevo adelanto de Cuerpos Vol. 1",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTW4wYm5WZl9wQURMVEFFUnpwdVYtU3VLX0Q4cTEzY2VJUVlCM0pTUlBhbmZNVEhreWhpbGZMczJhcnBoUkl3Z2tTZGVBbDJFdVljTHJUblM5aEpUaFBxa1Y4R1UyYkIxSmg3a1BjekNCekJfWTVHQzhiZkxQTENoX0xkcDVZZ1BVdDlQOGpULTZrM1JqRi1XSWVxS3JQaTFRcHNzU1VB?oc=5",
-      "fuente": "Diario del Cauca",
-      "fecha": "2026-12-20T20:10:00.000Z",
-      "tema": "coco Tumaco OR Nariño OR Cauca OR Chocó OR \"San Andrés\" OR Guapi",
-      "idioma": "es",
-      "grupo": "mundo"
-    },
-    {
       "titulo": "RBD Coconut Oil Prices & Trade in Zimbabwe — Market Overview 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByZkdoVF9tdWhzMFVXcnR0bW9zSnF6d0NPd2YwWGEzV3EtWkxnSktqZkVucHMwS2MyRTZidV9LaDVhRHpsT3FCREM5OFhOSlppTWFsQW5wTlZaam1aT3BtbnVsZzdweVcy?oc=5",
       "fuente": "Tridge",
@@ -279,6 +261,15 @@
       "fuente": "CMB News",
       "fecha": "2026-12-18T06:14:38.000Z",
       "tema": "\"precio del coco\" OR \"aceite de coco\" mercado mundial",
+      "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Noticias de Pumas hoy: precio de ‘Coco’ Carrasquilla, salida de Ruvalcaba y pelea por Fimbres",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTQyZmRVb1F6T19lZm52bE9hN1gzWEJ4djBaUXduZ1hVejJBQkVMbEZRemRqREtKbHFoQWplREgzUm9peFRKRDNXcDFHbHZINXJuSU5oTERFVjJpV1JGRTBxNXZmWi16TnRsS0NCZ0Z0UWVxMzlVTGVLbmxOUnY0bWJXTDZQdmF5bkNkaFpnVkloR3BEWFhZTWM2OGpsZnJDZTViMi0yWEFmcDd1SmlhbFZ2N1BMOUw0QTlj0gHAAUFVX3lxTFBiamlmOGV6NWJfS2tPRDg0Yy1lTUVkTmJxX0ZsMzhnQ1dCY2tXMHNOc1BOd19ockVEYzl5UVYxelRhSmRSV3QtbkJWRDFYeTN5VlhaWWpVZnRfTVgzeGduQjRGUHc3OEpqRzB0S2lnRTZfaEo5aTFTLW5TdUR4MWlMd0tpUmhRRE1FMXJNakR1TjhPOGN3NG1rZEFjc3BYOHVaeGxybkdKZ3M2d0NjWFE0TXFtckhUZGpXN0pJU1paeA?oc=5",
+      "fuente": "Bolavip México",
+      "fecha": "2026-12-16T14:51:31.000Z",
+      "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
       "grupo": "mundo"
     }
