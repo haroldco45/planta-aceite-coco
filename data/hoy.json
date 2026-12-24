@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T20:09:58-05:00",
+  "actualizado": "2026-12-24T02:42:03-05:00",
   "noticias": [
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
@@ -34,6 +34,15 @@
       "fuente": "HSB Noticias",
       "fecha": "2026-11-20T08:00:00.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "Yo quiero un Coco, que esté llenito y que no esté roto",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZi00cWxFdFVKX2E1dndJa01TUmpoRDJOamQ4cGdlMUdlVXF3anNhYnhtaXBLQmVlRVNkSHIzRU54SmJsRy1PSDNQUGV3aGwyMURBeXk4QUwxd3dlSnJBZXRIbXZjb003ZkU2WEJnYTFQc0hfb0FiTU1TNzBiZTBtaktzSXpjVFZNWkh0RTNwbw?oc=5",
+      "fuente": "Proclama del Pacífico",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "tema": "cocoteros OR \"palma de coco\" OR Fedecoco OR \"cadena del coco\" Colombia",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -148,10 +157,10 @@
   ],
   "mundo": [
     {
-      "titulo": "Give a coconut palm, grow a green future",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVlzd0V2LVVFMDN2YjVleUVvWHFQMzg1bmJLODMwODMxR21zSms2ekNqU3V2Ymp3TTROajNrVmJjYk1hWF9XQUFpNmJjYTNzUmlPQ2ZxWkFuQUkxaFJocUl4VTZnTGRXak9Wb2N3cUNtQVlYSnVMaTFFYzNtb21PYjBzVmhFOTlNSGhpMFZ0WHRxUGJyLXc0NQ?oc=5",
-      "fuente": "ABS-CBN",
-      "fecha": "2026-12-23T06:32:58.000Z",
+      "titulo": "31 Marinduque women eye new livelihood from coconut trees",
+      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVFNCWFd6X0M2UFJZR3EybDlTUzdBdVNGNkFVMkRMd3FiN2x3S1podkRtRUdEUVdVWGVOSnZBcVdBV25wMG9jZ0lDTTVCdVRxT0syRm1GYy1KRXJORWpaRW9zMnU4SFEwV2FTcVRaZTdZcXQ3N244SG1DWDN3ZkRGNlpaOWF4d2l4alE?oc=5",
+      "fuente": "Philippine Information Agency",
+      "fecha": "2026-12-24T05:48:56.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
@@ -162,6 +171,15 @@
       "fuente": "Manila Bulletin",
       "fecha": "2026-12-22T16:04:49.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Coconut Prices Rise in Ghana, 21 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzJxRGUtMV82SG80dW0tSXBSQzVJX0cydXcySm5aandDRkd1bDNlaG11NUk2WjlYUnN3UGNqbXdVUjczdU1NcTdkU3VocEhxRDRGZ1QtSE44OWxOV05wMWNXM0JNcFVsV25lNmNzS0RNbVJpOFZCelJ2b0hSVl9nc3VkZGxtM3lCTmtCR1c4TlJSOVg1dWc?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-21T22:11:43.000Z",
+      "tema": "\"coconut oil\" prices market",
       "idioma": "en",
       "grupo": "mundo"
     },
@@ -206,26 +224,8 @@
       "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuekNPa0tQa0s3d1ExMDg3dk42al9vaUIwZVZlanZMR0JPRjFiUm90dU5MR004ZzNZR2ZSM280RWlXQWl6cUYwOTBteDJuV095QmxZVFlIelprQ2xsdmcycFlrRQ?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-19T08:00:00.000Z",
-      "tema": "\"coconut oil\" prices market",
+      "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Coconut Prices Fall in India, 18 Dec 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1YzanNWUG5Ud1phaTlCUk1MVHd4Ul90ODFOeVphV0hENmxQRjZyU3NkT1dNVnNoVEdlU1FUbVlJTmJpeWZrX1ZTUFZ0Vnl4WU5VYXUtY0ZWN1NPX0dBaDd1WC1lcG9CSWNLM1pxREpRR0tXZ0s5am5Qc0NTcXMzTTZFMW5YT0xCWWdzdzIxVTUtUEg5cTVvR05Qbw?oc=5",
-      "fuente": "CMB News",
-      "fecha": "2026-12-18T06:14:38.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Precios del coco bajan en India, 18 Dec 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1pMUGU3bmRJN25kVXFEazBXaGZxMEs5amtyVFd3NnF2czFTNFpKOHVicV8wMWl0Z19GUW5vdmg0bDliYVZ2NlRyZTQzcUR0WmxWd1JUbGVUSVRhOUxOeTZQRXZWel9xSl9VOGtmeXgzSm5SYXpXUjF5WVZOQ01IRU5rVFY1bzNoYkpjUlY2dnhlNWVWTkNsVGo0eDA3UzMwNElJYQ?oc=5",
-      "fuente": "CMB News",
-      "fecha": "2026-12-18T06:14:38.000Z",
-      "tema": "\"precio del coco\" OR \"aceite de coco\" mercado mundial",
-      "idioma": "es",
       "grupo": "mundo"
     },
     {
@@ -235,6 +235,15 @@
       "fecha": "2026-12-16T14:51:31.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Accelerating the coconut industry (Part 2)",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4aUtXRGN6dVVFLUVjcTBRQVgtMVk2VWhwbTZNTG5mZGptc2V0THNMU3hxZEN0d1JxQmozTFY2dXRjVnNPZmxjcWd5OVYwVTRvQnhqN1hqbDg1bl9PaURxVVRmNzRGTzB6MGtLSjMtMDRndENTTV96Yw?oc=5",
+      "fuente": "Manila Bulletin",
+      "fecha": "2026-12-16T03:21:44.000Z",
+      "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
       "grupo": "mundo"
     }
   ]
