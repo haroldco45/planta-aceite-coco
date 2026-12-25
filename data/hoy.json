@@ -1,6 +1,15 @@
 {
-  "actualizado": "2026-12-24T15:47:47-05:00",
+  "actualizado": "2026-12-24T20:05:06-05:00",
   "noticias": [
+    {
+      "titulo": "“El Coco” lleva la música de las Altas Montañas a la defensa ambiental",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnNiMFJGNldmR1hON2hyZTVCMG5YMlViVzl3N0ZvRDh4YnRkUTFfMjVFSEJwWXdBb3dmY2p1eVJYZl9VeHYtVFdRbjd6R0JaOTVmSjE4NkNOaFVYODVsTVJndlEtYVpub3YxTWV6MEtMMTJmSFE0LWtXQk9xZ3o5NWRQQnUxUmJCellfaU1iSTlzSGhpR2NBSUtrLVFCQlppQ3JXSXYteFlBa0hjaFFvM0ZKMXllRGdSR2YwcDNHVktjMUkyNXZZSjNUREdDcGNiZmM3TU9yck9UMGg0TUlUZVJydkhSZw?oc=5",
+      "fuente": "El Sol de México",
+      "fecha": "2026-12-23T21:21:45.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
     {
       "titulo": "Ejército destruyó 14 unidades de minería ilegal en el Bajo Cauca: así fue el operativo | El Colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHkzRDllZGlDRExROXBjR1N1LUxPV0tlY3VQV1FVT001RmpMdzRjQjZZY2RmOUpkeEtsd2RnazZuWERQTndwWHFQZ2E4bC1nX2U1MnNEUUtJbUVUV1YtYnI5RzA0SHdabVFGRGhxeW1CWmgyQ2RhTXRQMmttMWJZZG5oWjVKSFdrTlFhUXlDNEZyY0JZOGM0bHhOONIBoAFBVV95cUxNaURNSVNoTVJscXZwXzJFTllISGhGelVfbmE4b0FXMG1vc1A5Z1RUeF9pX04xWmxBRTN5b01FRl85bk9XREx4NFBCYzNGSkJqS2dCU2pWWjB6WHZDbWVTQ3piLXlwWXQ4eW0tNHczWFFybjE0N1ZndjRueEd3VkVlaERhWWZBRENLTEV6aHRhd2hodmhpYS05SFIzYUtHeXZf?oc=5",
@@ -184,15 +193,6 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "Coconut Prices Rise in Ghana, 21 Dec 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzJxRGUtMV82SG80dW0tSXBSQzVJX0cydXcySm5aandDRkd1bDNlaG11NUk2WjlYUnN3UGNqbXdVUjczdU1NcTdkU3VocEhxRDRGZ1QtSE44OWxOV05wMWNXM0JNcFVsV25lNmNzS0RNbVJpOFZCelJ2b0hSVl9nc3VkZGxtM3lCTmtCR1c4TlJSOVg1dWc?oc=5",
-      "fuente": "CMB News",
-      "fecha": "2026-12-21T22:11:43.000Z",
-      "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
       "titulo": "Precios del coco suben en Ghana, 21 dic 2026",
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHJXMTdnX1NQY25tZmFvSGR6eWVYa3MyUG5GTXRkRER3YVZsajd2TEhSQVhzSmo4RjAzRU80b2tWMjRKVkp0QVQ2b1A3YjdCOF80bUZ6V21oN05BWEZuSGZMX1dja1VycXZLS3hsdHBCb3BDNnBzLXJ0bUhaR210c3F2RURpZG9hU2FEZXVQS1llOGs2d09jVzhWQTFETllPVlVscnFMNFM3Qlg0RkRqWnhR?oc=5",
       "fuente": "CMB News",
@@ -224,6 +224,15 @@
       "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VSEEyTThYb28ydmFzaklYSjJIOFdWUExHeFczc3AzVHhBaHhkeXpTclJhUndTZ1BrdklzQmYtRF9FbG5RdDJyWV92c2dULTNwTUtHMmdKZE1EYk5XMjhLTVJQQUtVSDI1VWNn?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-19T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Coconut Prices Fall in India, 18 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1YzanNWUG5Ud1phaTlCUk1MVHd4Ul90ODFOeVphV0hENmxQRjZyU3NkT1dNVnNoVEdlU1FUbVlJTmJpeWZrX1ZTUFZ0Vnl4WU5VYXUtY0ZWN1NPX0dBaDd1WC1lcG9CSWNLM1pxREpRR0tXZ0s5am5Qc0NTcXMzTTZFMW5YT0xCWWdzdzIxVTUtUEg5cTVvR05Qbw?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-18T06:14:38.000Z",
       "tema": "\"coconut oil\" prices market",
       "idioma": "en",
       "grupo": "mundo"
