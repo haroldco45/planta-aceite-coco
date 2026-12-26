@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T01:58:37-05:00",
+  "actualizado": "2026-12-26T09:03:01-05:00",
   "noticias": [
     {
       "titulo": "¿Agua de coco para curar el dengue? Médico explica qué tan efectiva es esta creencia popular",
@@ -22,7 +22,7 @@
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3luZUpkQ0lWUzhBOFBUOHJ0d2xrNWhhbl92Y2wxd25SZ2lhZVFUN2x0eE1MWHRPU25UQ1dpdkI5UWNHNGJpMHgwekg2QUdheFRjblRfREl4XzRQVWlsRnNHQXpNNEZYb1VUM1EzTGc4aFNoZDlGYmNONVl5ZmREeE1ZU1NzM0l0aDNwYWxvNDBXd0xyVVBuS3EyM1oySTJFcFQxUVBYTWxzdEttYXA5RXBEM2syZmpPTWg5cF9uQ2lEWE11LVY4ai10MNIBywFBVV95cUxQWFBrQUNwN3JLb2V0cDRkZ1Ffa1FuX3dzV0NrRmxOQnpWMXdLZURwOGFINXZJQVRrNmJmT2pPeGlITlNZb2JzTDliSUlVbEFHUTQ4ZVFhWmFaWnFmX0dtdUtLTC1Rc05PQ09uZ3BKZFNWLVJGRHBKS2dSenk4WVlyVC0zc3hVdjJFTjJYeFoxTHctSGlGYnY2amFUV19xem5xeVpGcVZ3aWN2WG4xSTZOMk5XTVBRYnU3c2UtT1YtRXk1VVlZN3lRdG5UTQ?oc=5",
-      "fuente": "agronegocios",
+      "fuente": "Agronegocios",
       "fecha": "2026-12-09T08:00:00.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
@@ -119,6 +119,15 @@
       "grupo": "region"
     },
     {
+      "titulo": "Abelardo de la Espriella anunció la desarticulación de la estructura ‘Deep Gold’, que explotaba yacimientos mineros en el Bajo Cauca antioqueño",
+      "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNLWpTSXcycVN4MTlGZVlfd0V2azdrNWhDMzJlMkVCY3VfdWJOalBrQ0ZRZlNYUnFmcUl6V3NpQm9VVXA0R2FyQzZST3RXa0JLQmdLQ3RHQVpxU2xpS2ljQ093WktCbllxa1lrM1dhYnRyMUQ4QjdQQTBFV25KdW9Id0lQdndlT3pRV0Jkd21WOTFHMnpfTGc5ZW5NMUkxbWIwN3NDcWl3Q3FpdFh2ejA0S1BTS2xCYUlzejJCWlltald2c2lpVkhLSklLVUozMG1xWUsxUlFQMU1aV2xHWElkdW9QXy16eENMNTltQUxIQ1RpeHdjU3d4Z2xpY2FldVprd2l4Ykpkb1V2RnFoNEdtOHAzN1hoVmY1OFZmamJHMNIBugJBVV95cUxPc1p2dXV4b2FjdWsxZFFQenlHMmJQYmlIbFdlNXBBMGxIUGRjQllIN1FuUEkwZTNaRUFGcmdpUEhlMHhtYUtrc1NYcy1WSDlfdm42cWdWNGdrOGJHUmtlTnZINnhsOHZnSHJhM0lBQ0VpRW1CZ2h4SlRrbHFJeGEwNUFmM3NocG16NnRxYzJWQVlDWDEwaHlBY1JzdWl3Y1J2dFVOT29DZGUwdWNqaU1McER4LWZwZ2RSYmJHeGk1ZzRKRjNMTTdEVFo5aGpjaWEyUlR6ZGRDWHY5TlFoNFcyaXhuVUItRFBOY0xlNzJuMHhRTWVLWWhXT1FSXzNZYldxbFFseVQwenJLdUNiRzMzamN5RWY4dXBSSC1abHRfczZOaVJvVWxBSTA0RXF2ekVjeU93ckNKVDk2QQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-10-29T07:00:00.000Z",
+      "tema": "\"Bajo Cauca\" Antioquia",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
       "titulo": "Nuevo golpe contra la explotación ilícita de yacimientos mineros en el Bajo Cauca antiqueño: Ejército Nacional inutilizó maquinaria e insumos en zona rural de Nechí",
       "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQekpFOUVEWTFIcHRWcnFoZzMwSmMxYm4wbTgwY0hFMWxmRjJiYURucUpCZE82VjdLSTE5N0pTa1c4S2RyR3dldjNxQWxoNzVCRzVPU3pmYTNGM2ZRb1ZCWDNuWjcxNkVmMkxjX1MxME1hbHR0RGdpcFNJcjVFOS0xMXJtbXgxemRFdkw1NFo0ajNEYzd2NGU1VWVhcEluV3NJd0RiYTlLRzdOY1VjMVczMjlQcnpkLUN2ZERqRDlxVGZJSUpNRVJ3NUhUbHhqTU5qOTV1Qjk2TGExZnVRblhobU5lZGFOZTNuYWtJcWw5b0laNTBrTXppelg0d2xYUXhEbnZOMFZFYlFRYlNlNHVVSnAtVk9FUQ?oc=5",
       "fuente": "Ejército Nacional de Colombia",
@@ -171,15 +180,6 @@
       "tema": "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"",
       "idioma": "es",
       "grupo": "region"
-    },
-    {
-      "titulo": "Después de 20 años, cuatro municipios del Bajo Cauca actualizarán sus planes de ordenamiento territorial",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXJBWWVpaXBtRGczdXZXR3d1RXFqUjhXWWxpeU0zSkQyNFl4NFUtcGVFRGw0ZEYxUl9rNDRLcWpIbmdJdWZHTTRpMm53NGZ2Zm5LVGFjTXItV0R0dDl1NEtXd3VhTWtRNHBpT3JpNjBzVzBoa20xXzktVnl0MkNodzVSdlRubVBZYTB1YTlGMTYxU25sOGR3VEZjaWY5ZnVZZW14WWRkaGpxeVBjZWMwYlNuNFlzVWhZMV9nREZfV09Ba2FmYUw0SFN5STRzdFczUW54MWk2U01GVHBFcjVpZzJaOGQyZ3BfZ3VFVjI4WQ?oc=5",
-      "fuente": "Gobernación de Antioquia",
-      "fecha": "2026-09-27T07:00:00.000Z",
-      "tema": "\"Bajo Cauca\" Antioquia",
-      "idioma": "es",
-      "grupo": "region"
     }
   ],
   "mundo": [
@@ -197,15 +197,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdktaT1hLWVgzM3hOODlNZVhZdlo5YmNzaU1pc1V3dE5Kd2RveWtiVEN6b0lSTFBBck5JZ3hoOEwwVEVfbFdkVXZ2SHRfS3Z1SmpYVGYwRWRvLXFhZThNZzlIaGo5RkNTZVljQlRiSkZPYWZpQUZrUWxvZ09jMTdxSnZ0Uk9XSUU?oc=5",
       "fuente": "Manila Bulletin",
       "fecha": "2026-12-22T16:04:49.000Z",
-      "tema": "\"virgin coconut oil\" production OR export",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "Give a coconut palm, grow a green future",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVlzd0V2LVVFMDN2YjVleUVvWHFQMzg1bmJLODMwODMxR21zSms2ekNqU3V2Ymp3TTROajNrVmJjYk1hWF9XQUFpNmJjYTNzUmlPQ2ZxWkFuQUkxaFJocUl4VTZnTGRXak9Wb2N3cUNtQVlYSnVMaTFFYzNtb21PYjBzVmhFOTlNSGhpMFZ0WHRxUGJyLXc0NQ?oc=5",
-      "fuente": "ABS-CBN",
-      "fecha": "2026-12-22T11:03:24.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
@@ -271,6 +262,15 @@
       "fecha": "2026-12-16T08:00:00.000Z",
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "9 reasons why coconut sector holds a special place in India’s economy",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejBIVXVrMzhhOHkxTGQ1cVQ0QlREdFl0czVjQjU2Q2tuLS1DTUdOam4ydWVtbWVNSlBaTGEzZTBtdWllVUhFUjB5OVFxWXVaQnhSb0d2TGhLc080cjVVUzh3ZkNGcEcwRVhFT1JRNjQ4MjdYVmloYUx4dEpuOGMzdkpJdy1iRl9Fck1zQVMtdlBKWjEybEdhVE9oRkU1VjNjNkdueEtnYTktaDFmWV90WEhWSzBXR0JnbjA0SEpEZzg?oc=5",
+      "fuente": "Zee Business",
+      "fecha": "2026-12-15T07:00:00.000Z",
+      "tema": "\"virgin coconut oil\" production OR export",
+      "idioma": "en",
       "grupo": "mundo"
     }
   ]
