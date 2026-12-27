@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T21:15:25-05:00",
+  "actualizado": "2026-12-27T04:12:26-05:00",
   "noticias": [
     {
       "titulo": "¿Agua de coco para curar el dengue? Médico explica qué tan efectiva es esta creencia popular",
@@ -7,6 +7,15 @@
       "fuente": "Infobae",
       "fecha": "2026-12-25T14:13:00.000Z",
       "tema": "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "“El Coco” lleva la música de las Altas Montañas a la defensa ambiental",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnNiMFJGNldmR1hON2hyZTVCMG5YMlViVzl3N0ZvRDh4YnRkUTFfMjVFSEJwWXdBb3dmY2p1eVJYZl9VeHYtVFdRbjd6R0JaOTVmSjE4NkNOaFVYODVsTVJndlEtYVpub3YxTWV6MEtMMTJmSFE0LWtXQk9xZ3o5NWRQQnUxUmJCellfaU1iSTlzSGhpR2NBSUtrLVFCQlppQ3JXSXYteFlBa0hjaFFvM0ZKMXllRGdSR2YwcDNHVktjMUkyNXZZSjNUREdDcGNiZmM3TU9yck9UMGg0TUlUZVJydkhSZw?oc=5",
+      "fuente": "El Sol de México",
+      "fecha": "2026-12-23T21:21:45.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -106,6 +115,15 @@
       "fuente": "Gobernación de Antioquia",
       "fecha": "2026-11-06T08:00:00.000Z",
       "tema": "Caucasia Antioquia emprendimiento OR agroindustria OR empresa OR planta",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
+      "titulo": "Abelardo de la Espriella anunció la desarticulación de la estructura ‘Deep Gold’, que explotaba yacimientos mineros en el Bajo Cauca antioqueño",
+      "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNLWpTSXcycVN4MTlGZVlfd0V2azdrNWhDMzJlMkVCY3VfdWJOalBrQ0ZRZlNYUnFmcUl6V3NpQm9VVXA0R2FyQzZST3RXa0JLQmdLQ3RHQVpxU2xpS2ljQ093WktCbllxa1lrM1dhYnRyMUQ4QjdQQTBFV25KdW9Id0lQdndlT3pRV0Jkd21WOTFHMnpfTGc5ZW5NMUkxbWIwN3NDcWl3Q3FpdFh2ejA0S1BTS2xCYUlzejJCWlltald2c2lpVkhLSklLVUozMG1xWUsxUlFQMU1aV2xHWElkdW9QXy16eENMNTltQUxIQ1RpeHdjU3d4Z2xpY2FldVprd2l4Ykpkb1V2RnFoNEdtOHAzN1hoVmY1OFZmamJHMNIBugJBVV95cUxPc1p2dXV4b2FjdWsxZFFQenlHMmJQYmlIbFdlNXBBMGxIUGRjQllIN1FuUEkwZTNaRUFGcmdpUEhlMHhtYUtrc1NYcy1WSDlfdm42cWdWNGdrOGJHUmtlTnZINnhsOHZnSHJhM0lBQ0VpRW1CZ2h4SlRrbHFJeGEwNUFmM3NocG16NnRxYzJWQVlDWDEwaHlBY1JzdWl3Y1J2dFVOT29DZGUwdWNqaU1McER4LWZwZ2RSYmJHeGk1ZzRKRjNMTTdEVFo5aGpjaWEyUlR6ZGRDWHY5TlFoNFcyaXhuVUItRFBOY0xlNzJuMHhRTWVLWWhXT1FSXzNZYldxbFFseVQwenJLdUNiRzMzamN5RWY4dXBSSC1abHRfczZOaVJvVWxBSTA0RXF2ekVjeU93ckNKVDk2QQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-10-29T07:00:00.000Z",
+      "tema": "\"Bajo Cauca\" Antioquia",
       "idioma": "es",
       "grupo": "region"
     },
