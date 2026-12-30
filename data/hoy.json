@@ -1,15 +1,6 @@
 {
-  "actualizado": "2026-12-30T06:33:27-05:00",
+  "actualizado": "2026-12-30T14:02:12-05:00",
   "noticias": [
-    {
-      "titulo": "República Dominicana impulsa su industria cocotera con primera cumbre",
-      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkx2OWx0TWtfRHZFQVRqTEVuOEJ4VjhPQ1pvYjdVYjdTYlNGUDJWd3JlWlk0OWJYRmZmZF95QVZxZ2lpak1UTnBEcTU2MjJBZVNYOGl6eHF1WXJWWFJGeFBKVk9EcENfUEVKMUhOU1prVG9teGhkTk81TjNOMGtCaDdYdTZReFJBZU1GdGtlUVBIRjBWaVU5MnhzUy0?oc=5",
-      "fuente": "Food News Latam",
-      "fecha": "2026-12-29T14:53:57.000Z",
-      "tema": "cocoteros OR \"palma de coco\" OR Fedecoco OR \"cadena del coco\" Colombia",
-      "idioma": "es",
-      "grupo": "colombia"
-    },
     {
       "titulo": "De la Espriella propone crear una Red Nacional de Agroindustrialización para transformar el campo colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTHFkZERHTmxwcGw5MUpuM2d4dEZhdnhndEtVZGdva0RJYWdwMmdaYzA3T2oxTHN6VlFWNWozb2pGVGMxVmJqdGdLM1B0blNjb1dDcFBBVWliXy1ELXB2bENvMkZ0cm1FYkNKUHJtZi1UQU1qWEVzTjBoYU1tVW9MUWhCYWVMLVpvYkZiX3dpcVpzVmJmdVBHZzBCUVBiclcyaTB2T0UyWjF4WEpBYmZTWkhoYXRzdk5qdHY0anlieWhtWEZBNmdnTy1pY3Y1Yk50dG5YOG9lQXpwbnpvVDdlOUVkOA?oc=5",
@@ -45,15 +36,6 @@
       "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "colombia"
-    },
-    {
-      "titulo": "Liderazgo de Nora Hernández genera 35 empleos en el Bajo Cauca | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWlNQWngyNVJkSWhFcmlleGp0UWU4dzhLTDJsd3F0clFKVVBlYjd3NmZMemxsV1JrZEk4dGYtanNVMkJYWFZobVRmNXktWE1NZHdFX1pfcEp3U3Nwa3REVEp1UEl3YngtY1RlN2l6bEhUbWdvcFJLNzF3bGhJaDR5aDNvMGhVUV9iT2xEczBUQTdYRFdVM1ZicG9pcm5TT1RWblZOaXdpQ2JjRmxMOHZuMUJrN1Nka3hqVnJQT1NoZk50ZXJvdzZHdXdrNjN1cEN4N3d0YnN4Z1AxOF9USTY2R2hGNTA2QdIB6wFBVV95cUxQVFJ0LXU4R2JaR2d0WjlpMTNjWmNrV08xVkVhR25GTXUxbnU1MF9nNVJWWVNmR1dEZFlweWNnZmU4MGotSUUzUFkwaDg1WEZOZnJfd18tV2ZIWDhPZVFfaEFCcWJVQUlyZXNxV25VdnZsS0J0QWxoR1lpNVdNVTF6VUdaanNqNFpHdGYtczBQY3VkWFpSSGpaajdvc0FoMkNaLWFsMjFqUDY4bUJKQktCS2NjNmNSa28yVXA4QV9wNWhiazNTRzdIdl95UGhCTThwc3FCLWpYeGZqWFBqNXNjVVNZYzFqUVluNjQ0?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"",
-      "idioma": "es",
-      "grupo": "region"
     },
     {
       "titulo": "Yo quiero un Coco, que esté llenito y que no esté roto",
@@ -168,7 +150,7 @@
       "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHFVN0FrWEFaNEFqc1BXeG5pMG9PQ014MnhsWEI4R19zTmg1bmM3eURzTDdfSjNSLUdiWlNTU0h3TDhVWXVXeHAxSnZZOXVXdHVkeGFqN2phSTdDcDlQaUF3dnRqS0d4WEJmbEtqazRnUFp4MG5DQVBqR2J1Yks5VEl0bXJLNXZBQnlvRlBzTVY4dkNzVXl2UHJUSm13QktMQ2hySklNc25iUUdBaHJEZ055TFAtRy1JUEN3T1pfYThPUXpMRDhlUzJxT3BCU1NLcmVEdA?oc=5",
       "fuente": "CONtexto ganadero",
       "fecha": "2026-10-19T07:00:00.000Z",
-      "tema": "\"Bajo Cauca\" agro OR campesinos OR cultivos OR \"proyectos productivos\"",
+      "tema": "\"Bajo Cauca\" Antioquia",
       "idioma": "es",
       "grupo": "region"
     },
@@ -185,9 +167,9 @@
   "mundo": [
     {
       "titulo": "Accelerating the Philippine coconut industry (Part 4)",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXZqa3pITmY0eWpzZk9CWVJYRHI0aU1WamJYLWwwN2ZOaDVBNGd6dWJFOFExQW9nX2htNEthV0hoaGc2T2xsWmxhUERBeFl4Y0VUdVczOHEzelFpQ3JpWmpIQTZkNXBYSVFNWmlsYklsV0JvUXpmS3cweUtyUTFJRjdpd0RaeV90SEJYLXIxTERJbHB3SmhDb0o2U0NSMWVTeW1fUDRoNFFnRkJ0WDlr?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS25ORUdjVDlWODBpV2xqV0VveFlsQTRPU0JqcXYtRmk5eko3UEVZaUlSR3lpandaa0t4UE5tbjhfaGRDYUFHcDJQY05CRXFNV2ljNUZvZmVoQm1iZ1ZodkJaUjM2a3NacGdRaHEteUJ5eGV3QmJEaDMwNXgtOVVLVnJOM296cVU?oc=5",
       "fuente": "Manila Bulletin",
-      "fecha": "2026-12-29T16:17:43.000Z",
+      "fecha": "2026-12-30T04:31:36.000Z",
       "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
@@ -238,6 +220,15 @@
       "grupo": "mundo"
     },
     {
+      "titulo": "Coconut Prices Rise in Ghana, 21 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzJxRGUtMV82SG80dW0tSXBSQzVJX0cydXcySm5aandDRkd1bDNlaG11NUk2WjlYUnN3UGNqbXdVUjczdU1NcTdkU3VocEhxRDRGZ1QtSE44OWxOV05wMWNXM0JNcFVsV25lNmNzS0RNbVJpOFZCelJ2b0hSVl9nc3VkZGxtM3lCTmtCR1c4TlJSOVg1dWc?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-21T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
+      "grupo": "mundo"
+    },
+    {
       "titulo": "Precios del coco bajan en India, 21 Dec 2026: EUR 2.07/kg FOB",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXIxRld3ZE1OQ2xpN28xMHZxZkJvM3JqX1NmcThXSXQ0ZGNDMHVHZVJXS1JjVlRpMUctMUxMTVlCTXhBNGRuX0ZpMTVkRWJnYnZZWTcwZEF3eVdpdmlMdkZjMWVpVjREVzI4NlI5blRfSVhBSWlOS2ZjWG1VSFRJRXRySTFNMG9jRlVLcjhPekhTQy1kbUROcUpUbExIZw?oc=5",
       "fuente": "CMB News",
@@ -261,15 +252,6 @@
       "fuente": "IMARC Group",
       "fecha": "2026-12-17T08:00:00.000Z",
       "tema": "\"coconut oil\" prices market",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
-      "titulo": "9 reasons why coconut sector holds a special place in India’s economy",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejBIVXVrMzhhOHkxTGQ1cVQ0QlREdFl0czVjQjU2Q2tuLS1DTUdOam4ydWVtbWVNSlBaTGEzZTBtdWllVUhFUjB5OVFxWXVaQnhSb0d2TGhLc080cjVVUzh3ZkNGcEcwRVhFT1JRNjQ4MjdYVmloYUx4dEpuOGMzdkpJdy1iRl9Fck1zQVMtdlBKWjEybEdhVE9oRkU1VjNjNkdueEtnYTktaDFmWV90WEhWSzBXR0JnbjA0SEpEZzg?oc=5",
-      "fuente": "Zee Business",
-      "fecha": "2026-12-15T08:00:00.000Z",
-      "tema": "\"virgin coconut oil\" production OR export",
       "idioma": "en",
       "grupo": "mundo"
     }
