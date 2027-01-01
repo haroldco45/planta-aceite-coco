@@ -1,6 +1,15 @@
 {
-  "actualizado": "2026-12-31T16:47:32-05:00",
+  "actualizado": "2026-12-31T21:26:54-05:00",
   "noticias": [
+    {
+      "titulo": "¿Agua de coco para curar el dengue? Médico explica qué tan efectiva es esta creencia popular",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFOb2N0c0NSRW1ha0ZEbEJXLWFiN21oMTgtVDZaOHNNMmtDMFlhRk5rdmg5eFJQUC1DM3lSdFl0U3lHNFZjQmhfOElpRTlsb3NjVlBMTklQbi1DS0xfWXdNZ0cxUllMOFkwcU50aVBJXzA0UGJpRmxfRmFNRDdXVmxkZUViTTlvMFYwejBlaElZTXlncGwzMHp2YVprQTRZc04xNU5EZDg0TXBpaEdEb2Q3NmhNRmltNWxoVVpRclMxclMxdmE3UHlqc9IB5gFBVV95cUxOYWx4RTdINnkyOE1zcXpWQllLMldHZ24zekZlaGNqaEdEZ2s3QnVZZjBJMF9yNEh0ZWlDNDNuT2pIWHR2MnR4TTlqM0lLWGNxXzdhQWRtTjBWTzNPczZReWdYbnhYVGpaV0NZaHJqLXd5aWlleEJjd1BCUy1RenpiZlJGV2NfeDV0OXNNN0QwTWtHVGdoMWxMXzN3c1ZxbTZFaTJ4dmJKZ3Q5RWtwNWpxb0NHNm1teXl5bVFJY2V4MVZNNjRhX3lFdDZrdFp0MzgwaHpRMnc0WWVTSFlNbklRZFAwckphUQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-25T14:13:00.000Z",
+      "tema": "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
     {
       "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3luZUpkQ0lWUzhBOFBUOHJ0d2xrNWhhbl92Y2wxd25SZ2lhZVFUN2x0eE1MWHRPU25UQ1dpdkI5UWNHNGJpMHgwekg2QUdheFRjblRfREl4XzRQVWlsRnNHQXpNNEZYb1VUM1EzTGc4aFNoZDlGYmNONVl5ZmREeE1ZU1NzM0l0aDNwYWxvNDBXd0xyVVBuS3EyM1oySTJFcFQxUVBYTWxzdEttYXA5RXBEM2syZmpPTWg5cF9uQ2lEWE11LVY4ai10MNIBywFBVV95cUxQWFBrQUNwN3JLb2V0cDRkZ1Ffa1FuX3dzV0NrRmxOQnpWMXdLZURwOGFINXZJQVRrNmJmT2pPeGlITlNZb2JzTDliSUlVbEFHUTQ4ZVFhWmFaWnFmX0dtdUtLTC1Rc05PQ09uZ3BKZFNWLVJGRHBKS2dSenk4WVlyVC0zc3hVdjJFTjJYeFoxTHctSGlGYnY2amFUV19xem5xeVpGcVZ3aWN2WG4xSTZOMk5XTVBRYnU3c2UtT1YtRXk1VVlZN3lRdG5UTQ?oc=5",
@@ -184,15 +193,6 @@
       "grupo": "mundo"
     },
     {
-      "titulo": "\"I ran off-stage\": Emily in Paris star Ashley Park speaks about mortifying bathroom emergency she had mid-performance after drinking coconut oil",
-      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNXJxb2FWRGJWTWFJWW54NHU4WlFHNWJkWUFXbnd1SnVHTDF1dzNKX2htdjVRVTNNNVVBbl9aM19lVFF4UDB1d0hpdnZhX1diaE5ETEZ4a25JN1JvMWxBTzVCVms0Z250VGUzMW85SUUzTjJnM1BMaWNJOEhKcmUwWDMxWjlYXzVzb0JqM3JzZ1djSnJNSGtMRm9QNmlIMC15aE5QZFBYaUZvTWZvOHA2VTNfY0FwYTR5T1pKa2NQdXY3dHJXdkhkSHJPblZnS19fMkl1MFZISHpNNDFNQkFRcVBnQ3ZCMHZOSm1Yb1pSYzY5cW1IUjRqRXBKaS1vMDV4eFpv?oc=5",
-      "fuente": "primetimer.com",
-      "fecha": "2026-12-29T04:53:00.000Z",
-      "tema": "\"virgin coconut oil\" production OR export",
-      "idioma": "en",
-      "grupo": "mundo"
-    },
-    {
       "titulo": "Coconut Prices Steady in Asia, 28 Dec 2026: EUR 4.85/kg FOB",
       "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVhadlFKNm1SMFJJS0JMQllWMzdzUmNuUlFTWGp1QXVTOXNudkY4ckhsYy0zRDZwajhLS05WaklxNGRfNlZDNE5yRkc3bkRtaW5TZUQ2bE95WmRobV9fcWJoTEJ1WmtENzVubzhLN2V1MV9TTE95QmUzaXQxRnh6dndjVEVudnlRODdacUh6MA?oc=5",
       "fuente": "CMB News",
@@ -235,6 +235,15 @@
       "fecha": "2026-12-21T22:11:43.000Z",
       "tema": "\"precio del coco\" OR \"aceite de coco\" mercado mundial",
       "idioma": "es",
+      "grupo": "mundo"
+    },
+    {
+      "titulo": "Coconut Prices Rise in Ghana, 21 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzJxRGUtMV82SG80dW0tSXBSQzVJX0cydXcySm5aandDRkd1bDNlaG11NUk2WjlYUnN3UGNqbXdVUjczdU1NcTdkU3VocEhxRDRGZ1QtSE44OWxOV05wMWNXM0JNcFVsV25lNmNzS0RNbVJpOFZCelJ2b0hSVl9nc3VkZGxtM3lCTmtCR1c4TlJSOVg1dWc?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-21T08:00:00.000Z",
+      "tema": "\"coconut oil\" prices market",
+      "idioma": "en",
       "grupo": "mundo"
     }
   ]
