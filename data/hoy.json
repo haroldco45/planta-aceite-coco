@@ -1,12 +1,30 @@
 {
-  "actualizado": "2026-12-31T21:26:54-05:00",
+  "actualizado": "2027-01-01T05:03:26-05:00",
   "noticias": [
+    {
+      "titulo": "De la Espriella propone crear una Red Nacional de Agroindustrialización para transformar el campo colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTHFkZERHTmxwcGw5MUpuM2d4dEZhdnhndEtVZGdva0RJYWdwMmdaYzA3T2oxTHN6VlFWNWozb2pGVGMxVmJqdGdLM1B0blNjb1dDcFBBVWliXy1ELXB2bENvMkZ0cm1FYkNKUHJtZi1UQU1qWEVzTjBoYU1tVW9MUWhCYWVMLVpvYkZiX3dpcVpzVmJmdVBHZzBCUVBiclcyaTB2T0UyWjF4WEpBYmZTWkhoYXRzdk5qdHY0anlieWhtWEZBNmdnTy1pY3Y1Yk50dG5YOG9lQXpwbnpvVDdlOUVkOA?oc=5",
+      "fuente": "Diario La Libertad",
+      "fecha": "2026-12-28T23:45:37.000Z",
+      "tema": "agroindustria Colombia planta transformación campesinos asociación",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
     {
       "titulo": "¿Agua de coco para curar el dengue? Médico explica qué tan efectiva es esta creencia popular",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFOb2N0c0NSRW1ha0ZEbEJXLWFiN21oMTgtVDZaOHNNMmtDMFlhRk5rdmg5eFJQUC1DM3lSdFl0U3lHNFZjQmhfOElpRTlsb3NjVlBMTklQbi1DS0xfWXdNZ0cxUllMOFkwcU50aVBJXzA0UGJpRmxfRmFNRDdXVmxkZUViTTlvMFYwejBlaElZTXlncGwzMHp2YVprQTRZc04xNU5EZDg0TXBpaEdEb2Q3NmhNRmltNWxoVVpRclMxclMxdmE3UHlqc9IB5gFBVV95cUxOYWx4RTdINnkyOE1zcXpWQllLMldHZ24zekZlaGNqaEdEZ2s3QnVZZjBJMF9yNEh0ZWlDNDNuT2pIWHR2MnR4TTlqM0lLWGNxXzdhQWRtTjBWTzNPczZReWdYbnhYVGpaV0NZaHJqLXd5aWlleEJjd1BCUy1RenpiZlJGV2NfeDV0OXNNN0QwTWtHVGdoMWxMXzN3c1ZxbTZFaTJ4dmJKZ3Q5RWtwNWpxb0NHNm1teXl5bVFJY2V4MVZNNjRhX3lFdDZrdFp0MzgwaHpRMnc0WWVTSFlNbklRZFAwckphUQ?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-25T14:13:00.000Z",
       "tema": "\"agua de coco\" OR \"coco deshidratado\" OR \"harina de coco\" Colombia",
+      "idioma": "es",
+      "grupo": "colombia"
+    },
+    {
+      "titulo": "Fiestas del Coco 2023 en Necoclí, Antioquia",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWGFYTV9lSGN6bXh2NW84TGJxTzkzMENnME1CeE5RM0ZhdUdFVndvdlBEcDI3SzdMS0l1a21RTzVrVFFtTWlQczNjOHRNSk9JcnpCQzMybE1EdTI3VlNIWjJQNVlUMjdLV1MxWnIxNGhUWlc1T3p2WlMxaXhqbVZEcFBUZ1ZkVGZKWVJfeVZrcw?oc=5",
+      "fuente": "Viaja por Colombia",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "colombia"
     },
@@ -18,15 +36,6 @@
       "tema": "coco Colombia productores OR cultivo OR cosecha OR precio",
       "idioma": "es",
       "grupo": "colombia"
-    },
-    {
-      "titulo": "Minagricultura le trajo buenas noticias a los ganaderos, arroceros y yuqueros de Sucre",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUm4yWXNoNEhCWXB1YllVZ084MndBRUdaRGpTRjN6Vldiem9MV0dPQVFuRDBFMi14NVN1VThvdlkwaFlPcGxWdm9tQmhRcEdXU0NDS2R5ajROOFFDYnZ5UWd2RjM2Nl9DbjVMdVRqZVdKalBXZkk5am1YYXZBSjh5VkljRGtxdVNfX3dhV0d0M0ZXanhEMklrUGRKSnprcnpOSUxEc2I5VGxrRG5ld0tBTmVwQTMzQjdGOUxzWml3bjNjRE82U2FpMFdsc9IB5gFBVV95cUxOT2xueVB3QS1qR2xfTEFLeFE2V3o2RDI1V1RUV0ZjWGtBaWFOM0liSE45NWhhX3NuQTBZdXI1TmNFRFNxNnY0TXF6cTRhNy1iVjJmSHhhOFRPQlIzcUpGc2NlTVYwaGFoY2gwblRpOU1WQVpORnN4bmFZREpvWm11dFVlSGxPY2ViamxGOHJOZEl0MkcwNUhmYVRRcW5GeUZyRk8zNTAwaVh0OVB1ekR2Y1dYelhQSTlubFQzYXZsVDl6RW9MSVZObTBYcXF0TWxhVXZSLVlMTkV5ekR3YmhsaHNad2FhZw?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-04T08:00:00.000Z",
-      "tema": "Urabá OR Sucre productores agro proyecto productivo",
-      "idioma": "es",
-      "grupo": "region"
     },
     {
       "titulo": "Liderazgo de Nora Hernández genera 35 empleos en el Bajo Cauca | El Colombiano",
@@ -106,6 +115,15 @@
       "fuente": "Ejército Nacional de Colombia",
       "fecha": "2026-10-28T07:00:00.000Z",
       "tema": "\"Bajo Cauca\" Antioquia",
+      "idioma": "es",
+      "grupo": "region"
+    },
+    {
+      "titulo": "#EnVideo📹| La Expo Sucre Productivo 2026 se consolida como un punto de encuentro clave para el desarrollo comercial, que reúne a emprendedores, marcas consolidadas y propuestas innovadoras en sectores como el agroalimentario, chocolatería artesa",
+      "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVUEybUpCdVZ2S25qN3BSVXMxT19TZUdSLWZESjlPaHAtVUhLUzN5TVM5UEk3WXNGOFJZYkpMcUxmN0dlNVFpQ1VlaDNnN3g4ZWl0UG1R?oc=5",
+      "fuente": "Instagram",
+      "fecha": "2026-10-23T07:00:00.000Z",
+      "tema": "coco Córdoba OR Urabá OR Sucre OR Morrosquillo OR Moñitos",
       "idioma": "es",
       "grupo": "region"
     },
